@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T10:56:18.208Z",
-  "queued_count": 223,
-  "rejected_count": 36,
+  "generated_at": "2026-12-17T13:47:02.983Z",
+  "queued_count": 218,
+  "rejected_count": 37,
   "candidates": [
     {
       "key": "v2ex:https://v2ex.com/t/1265528",
@@ -139,42 +139,6 @@
       "review_status": "rejected"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122685",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122685",
-      "title": "10 亿 DeepSeek-V4.1-Flash-1210 Token 免费领取及反代方法",
-      "summary": "简单说就是把腾讯的小程序成长计划赠送的10 亿 Token 和 10 万张 AI 生图，把它反代出来 腾讯对微信小程序的扶持力度很大，模型也是全量版 步骤： Magpie 搜索插件：cloudbase-bridge 安装并启动 用邮箱注册小程序，然后参与小程序成长计划 免费获得 6 个月的云环境个人版与 6 个月 AI 资源包 进入腾讯云 cloudbase → AI → 新建API Key 新建云函数 → 普通云函数，上传 aiPro…",
-      "published_at": "2026-12-17T06:23:35.000Z",
-      "expires_at": null,
-      "relevance_score": 100,
-      "risk_score": 45,
-      "risk_flags": [
-        "account_abuse"
-      ],
-      "reasons": [
-        "命中高风险或不受支持的交易/软件规则"
-      ],
-      "review_status": "rejected"
-    },
-    {
-      "key": "slickdeals:https://slickdeals.net/f/20545071-select-accounts-24-pk-8-oz-dole-100-pineapple-juice-cans-9-35-w-s-s?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "source_id": "slickdeals",
-      "source_name": "Slickdeals Frontpage",
-      "source_url": "https://slickdeals.net/f/20545071-select-accounts-24-pk-8-oz-dole-100-pineapple-juice-cans-9-35-w-s-s?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "title": "Select Accounts: 24-Pk 8-Oz Dole 100% Pineapple Juice Cans $9.35 w/ S&S",
-      "summary": "Amazon [amazon.com] has *24-Pack 8-Oz Dole 100% Pineapple Juice* on sale for $16.98 - 40% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via Subscribe & Save =...",
-      "published_at": "2026-12-17T05:37:20.000Z",
-      "expires_at": null,
-      "relevance_score": 100,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "优惠相关性达到公开候选阈值"
-      ],
-      "review_status": "queued"
-    },
-    {
       "key": "v2ex:https://v2ex.com/t/1265205",
       "source_id": "v2ex",
       "source_name": "V2EX 推广",
@@ -182,6 +146,25 @@
       "title": "免费送 gpt 额度",
       "summary": "发现一个中转站，签到就送 100 元 gpt 的兑换券，抓紧蹭 签到",
       "published_at": "2026-12-16T07:59:04.000Z",
+      "expires_at": null,
+      "relevance_score": 88,
+      "risk_score": 45,
+      "risk_flags": [
+        "unverified_reseller"
+      ],
+      "reasons": [
+        "命中高风险或不受支持的交易/软件规则"
+      ],
+      "review_status": "rejected"
+    },
+    {
+      "key": "nodeseek:https://nodeseek.com/post-1137120-1",
+      "source_id": "nodeseek",
+      "source_name": "NodeSeek 福利情报",
+      "source_url": "https://nodeseek.com/post-1137120-1",
+      "title": "11R出一个115盘原石号81T 非VIP号",
+      "summary": "降价促销就一个之前买的原石号，参加了周年庆活动，领取了空间，现在空间是81T。需提供手机号换绑。或者我提供给你验证码换绑。领取需绑定+86手机号，且不能是虚拟号提前说明：原石号不是会员，后续如需高速上传/下载仍需开通VIP。有需要的可私信或通过签名TG联系。",
+      "published_at": "2026-12-17T13:42:50.000Z",
       "expires_at": null,
       "relevance_score": 88,
       "risk_score": 45,
@@ -207,6 +190,25 @@
       "risk_flags": [
         "account_abuse",
         "unverified_reseller"
+      ],
+      "reasons": [
+        "命中高风险或不受支持的交易/软件规则"
+      ],
+      "review_status": "rejected"
+    },
+    {
+      "key": "v2ex:https://v2ex.com/t/1265535",
+      "source_id": "v2ex",
+      "source_name": "V2EX 推广",
+      "source_url": "https://v2ex.com/t/1265535",
+      "title": "AI 网吧全新升级，提供 Claude Team 席位，访问 aicafe.work，给 V 友送 10 个免费试用名额，先到先得",
+      "summary": "AI 网吧的地址：aicafe.work，提供新加坡家庭网络环境和 ClaudeCode 运行环境，像网吧一样开机即用，支持按小时付费，领先的技术，敢包售后。 另外我们极度重视你的数据安全，敏感数据不落地：私钥留在你的电脑上，代码留在你信任的服务器上，工作区只需运行 Claude Code 即可完成你所需的一切功能。 在页面上联系网管报名可以开机试用，先到先得。",
+      "published_at": "2026-12-17T11:11:52.000Z",
+      "expires_at": null,
+      "relevance_score": 76,
+      "risk_score": 45,
+      "risk_flags": [
+        "credential_theft"
       ],
       "reasons": [
         "命中高风险或不受支持的交易/软件规则"
@@ -389,6 +391,25 @@
       "review_status": "rejected"
     },
     {
+      "key": "v2ex:https://v2ex.com/t/1265536",
+      "source_id": "v2ex",
+      "source_name": "V2EX 推广",
+      "source_url": "https://v2ex.com/t/1265536",
+      "title": "AWS 亚马逊云账号 / 谷歌云账号免绑卡极速开号，支持 USDT 充美金！",
+      "summary": "做开发、跑业务或者做跨境电商的朋友都知道，想顺利用上 AWS（亚马逊云）、Google Cloud（谷歌云/GCP） 这些海外大厂的服务器，门槛一直很高——双币卡经常被拒付、虚拟卡容易触发二审、换个 IP 登录就可能封号，结算和报销也麻烦。 现在提供一套省心稳定的国际云上云方案，专为不想折腾外币卡、注重隐私或多账号隔离的用户准备： 免费极速开号：无需自己准备海外邮箱、接码和繁琐资料，快速下号，拿到就能直接开 EC2 / Compute Engine 等实例。 免绑卡 & 免实名：不用提交个人身份信息，也不必绑定自己的信用卡，彻底杜绝异常扣费和隐私泄露风险。 USDT 直接充美金：支持 USDT（TRC20 等主流网络）兑换充值美金余",
+      "published_at": "2026-12-17T11:14:18.000Z",
+      "expires_at": null,
+      "relevance_score": 38,
+      "risk_score": 45,
+      "risk_flags": [
+        "account_abuse"
+      ],
+      "reasons": [
+        "命中高风险或不受支持的交易/软件规则"
+      ],
+      "review_status": "rejected"
+    },
+    {
       "key": "v2ex:https://v2ex.com/t/1265272",
       "source_id": "v2ex",
       "source_name": "V2EX 推广",
@@ -427,13 +448,13 @@
       "review_status": "rejected"
     },
     {
-      "key": "slickdeals:https://slickdeals.net/f/20542278-canon-eos-r6-mark-iii-mirrorless-camera-body-1999?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "source_id": "slickdeals",
-      "source_name": "Slickdeals Frontpage",
-      "source_url": "https://slickdeals.net/f/20542278-canon-eos-r6-mark-iii-mirrorless-camera-body-1999?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "title": "Canon EOS R6 Mark III Mirrorless Camera (Body Only) $1999 + Free S&H",
-      "summary": "Greentoe Now limited daily deal for mirrorless cameras. New all time low, by a lot. US market body, full manufacturer warranty. https://www.greentoe.com/product/...a_7084C002",
-      "published_at": "2026-12-17T05:48:45.000Z",
+      "key": "linuxdo:https://linux.do/t/topic/3377803",
+      "source_id": "linuxdo",
+      "source_name": "LINUX DO 福利羊毛",
+      "source_url": "https://linux.do/t/topic/3377803",
+      "title": "【已领完】【福利】Muse 账号赠送，自带独立查码页（第 1 批 53 个）",
+      "summary": "",
+      "published_at": "2026-12-17T04:56:39.000Z",
       "expires_at": null,
       "relevance_score": 38,
       "risk_score": 0,
@@ -444,13 +465,13 @@
       "review_status": "queued"
     },
     {
-      "key": "slickdeals:https://slickdeals.net/f/20540667-woot-stanley-hydro-flask-cups-32oz-hydro-flask-bottle-pink-15-99-more-f-s-with-prime?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "key": "slickdeals:https://slickdeals.net/f/20542566-costco-55-tcl-qm6k-pro-qled-mini-led-4k-hdr-144hz-smart-google-tv-418?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
       "source_id": "slickdeals",
       "source_name": "Slickdeals Frontpage",
-      "source_url": "https://slickdeals.net/f/20540667-woot-stanley-hydro-flask-cups-32oz-hydro-flask-bottle-pink-15-99-more-f-s-with-prime?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "title": "Woot! STANLEY & Hydro Flask: 32-Oz Hydro Flask Water Bottle (Pink) $16 & More + Free S&H w/ Prime",
-      "summary": "Woot [woot.com] is offering *Woot! STANLEY & Hydro Flask Cups: Starting from $15.99* Log in with your Prime account to receive free shipping, otherwise it is a $6 flat fee. Note: * Use code...",
-      "published_at": "2026-12-17T05:37:55.000Z",
+      "source_url": "https://slickdeals.net/f/20542566-costco-55-tcl-qm6k-pro-qled-mini-led-4k-hdr-144hz-smart-google-tv-418?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "title": "Costco Members: 55\" TCL QM6K Pro Series QD-Mini LED 4K 144Hz Smart Google TV $420 + Free S&H",
+      "summary": "Costco [costco.com] has TCL 55\" Class - QM6K Pro Series - 4K UHD QD-Mini LED Smart TV for $418 through 12/17/26. - *now $419.99* Specs: Resolution: 4K Ultra HD (3840 x 2160) Refresh Rate: 144Hz...",
+      "published_at": "2026-12-17T08:06:34.000Z",
       "expires_at": null,
       "relevance_score": 38,
       "risk_score": 0,
@@ -461,13 +482,13 @@
       "review_status": "queued"
     },
     {
-      "key": "slickdeals:https://slickdeals.net/f/20528232-sonic-racing-crossworlds-launch-edition-ps5-19-99-best-buy?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "key": "slickdeals:https://slickdeals.net/f/20541240-fanflix-50-paramount-digital-movies-45?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
       "source_id": "slickdeals",
       "source_name": "Slickdeals Frontpage",
-      "source_url": "https://slickdeals.net/f/20528232-sonic-racing-crossworlds-launch-edition-ps5-19-99-best-buy?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "title": "Sonic Racing: CrossWorlds Launch Edition (PS5) $20 + Free S&H",
-      "summary": "Free store pick up or shipping https://www.bestbuy.com/product/s...J7JHG4K6X6",
-      "published_at": "2026-12-17T05:34:41.000Z",
+      "source_url": "https://slickdeals.net/f/20541240-fanflix-50-paramount-digital-movies-45?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "title": "Paramount Build Your Own Bundle Mix/Match (4K/HD Digital Films) 50 for $50 or Less & Many More",
+      "summary": "https://fanflix.co/c/1mma5of47kfe...-50-for-50 HOLIDAY10 FOR 10% OFF Mission Impossible UHD The Naked Gun: From The Files Of Police Squad! UHD The Truman Show UHD Pretty in Pink UHD Friday...",
+      "published_at": "2026-12-17T08:03:11.000Z",
       "expires_at": null,
       "relevance_score": 38,
       "risk_score": 0,
@@ -478,13 +499,30 @@
       "review_status": "queued"
     },
     {
-      "key": "slickdeals:https://slickdeals.net/f/20529231-olight-pl-3r-valkyrie-1500-lumen-rechargeable-rail-mount-tactical-light-69-99-free-shipping?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "key": "slickdeals:https://slickdeals.net/f/20546622-metal-gear-solid-master-collection-vol-2-ps5-or-switch-1-2-25-free-s-h?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
       "source_id": "slickdeals",
       "source_name": "Slickdeals Frontpage",
-      "source_url": "https://slickdeals.net/f/20529231-olight-pl-3r-valkyrie-1500-lumen-rechargeable-rail-mount-tactical-light-69-99-free-shipping?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "title": "OLIGHT PL-3R Valkyrie 1500 Lumens Rechargeable Rail Mount Flashlight $70 + Free S&H",
-      "summary": "OLIGHT USA via Amazon [amazon.com] has *OLIGHT PL-3R Valkyrie 1500-Lumen Rechargeable Rail-Mount Tactical Light* on sale for *$69.99*. *Shipping is free*. *Compiled From Merchant's Product...",
-      "published_at": "2026-12-17T05:26:41.000Z",
+      "source_url": "https://slickdeals.net/f/20546622-metal-gear-solid-master-collection-vol-2-ps5-or-switch-1-2-25-free-s-h?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "title": "Metal Gear Solid: Master Collection Vol.2 (PS5 or Switch 1/2) $25 + Free S&H",
+      "summary": "free store pick up or shipping Nintendo Switch 2 https://www.bestbuy.com/product/m...ku/6671909 PlayStation 5 https://www.bestbuy.com/product/m...ku/6671908 Nintendo Switch...",
+      "published_at": "2026-12-17T07:52:34.000Z",
+      "expires_at": null,
+      "relevance_score": 38,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "优惠相关性达到公开候选阈值"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "slickdeals:https://slickdeals.net/f/20449074-open-box-55-onn-55s4v1-4k-uhd-vizio-smart-tv-119-60-free-s-h-ebay?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "source_id": "slickdeals",
+      "source_name": "Slickdeals Frontpage",
+      "source_url": "https://slickdeals.net/f/20449074-open-box-55-onn-55s4v1-4k-uhd-vizio-smart-tv-119-60-free-s-h-ebay?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "title": "Open Box: 55\" Onn 4K 60Hz LCD Smart TV (55S4V1) $119.60 + Free S&H",
+      "summary": "vipoutlet via eBay * 55\" Onn 55S4V1 4K UHD Vizio Smart TV [ebay.com] (Open Box) * *$119.60* w/ code VIPDEC2026SAVE8 * Optional: 1-Year Allstate Warranty add-on available for $10.99 ...",
+      "published_at": "2026-12-17T07:42:00.000Z",
       "expires_at": null,
       "relevance_score": 38,
       "risk_score": 0,
@@ -614,6 +652,23 @@
       "review_status": "queued"
     },
     {
+      "key": "nodeloc:https://nodeloc.com/t/122702",
+      "source_id": "nodeloc",
+      "source_name": "NodeLoc 中文羊毛与 VPS",
+      "source_url": "https://nodeloc.com/t/122702",
+      "title": "请教本论坛任务怎么做？",
+      "summary": "我感觉任务奖励是随机的，不一定啥时候发帖或者回帖给了“完成任务”的奖励，奖励额度还有时候多有时候少。是这样的吗？",
+      "published_at": "2026-12-17T07:54:22.000Z",
+      "expires_at": null,
+      "relevance_score": 22,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "内容更像资讯、问答、测评或普通软件更新"
+      ],
+      "review_status": "queued"
+    },
+    {
       "key": "ghxi:https://ghxi.com/mtools.html",
       "source_id": "ghxi",
       "source_name": "果核剥壳",
@@ -682,19 +737,36 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo:https://linux.do/t/topic/3377025",
-      "source_id": "linuxdo",
-      "source_name": "LINUX DO 福利羊毛",
-      "source_url": "https://linux.do/t/topic/3377025",
-      "title": "Minecraft降价，57.74",
-      "summary": "",
-      "published_at": "2026-12-17T03:09:11.000Z",
+      "key": "nodeloc:https://nodeloc.com/t/122752",
+      "source_id": "nodeloc",
+      "source_name": "NodeLoc 中文羊毛与 VPS",
+      "source_url": "https://nodeloc.com/t/122752",
+      "title": "忍无可忍，无需再忍！ 出手联通用户最强🐔！ 400块5年，一年80￥",
+      "summary": "阿里云CDT HK，联通用户最强🐔，没有之一，一个月200G，400可以用5年。省心省事。 开通教程如下，可以直接让AI操作，方便快捷！ 【教程】阿里云ECS/CDT月均5元低成本开通，无需开通OSS，非抢占式实例 通过新用户 7.5 折叠加 5 年 3.8 折优惠低成本开通 ECS，并借助 iPXE 社区镜像安装 Alpine Linux。 价格参考（5年最低3.8 折） 地域 5年折后价 月均 叠加新用户 7.5 折后 月均 东京 …",
+      "published_at": "2026-12-17T13:41:26.000Z",
       "expires_at": null,
-      "relevance_score": 12,
+      "relevance_score": 20,
       "risk_score": 0,
       "risk_flags": [],
       "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
+        "内容更像资讯、问答、测评或普通软件更新"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeloc:https://nodeloc.com/t/122751",
+      "source_id": "nodeloc",
+      "source_name": "NodeLoc 中文羊毛与 VPS",
+      "source_url": "https://nodeloc.com/t/122751",
+      "title": "忍无可忍，无需再忍！ 出手联通用户最强🐔！ 400块5年，一年80￥",
+      "summary": "阿里云CDT HK，联通用户最强🐔，没有之一，一个月200G，400可以用5年。省心省事。 开通教程如下，可以直接让AI操作，方便快捷！ 【教程】阿里云ECS/CDT月均5元低成本开通，无需开通OSS，非抢占式实例 通过新用户 7.5 折叠加 5 年 3.8 折优惠低成本开通 ECS，并借助 iPXE 社区镜像安装 Alpine Linux。 价格参考（5年最低3.8 折） 地域 5年折后价 月均 叠加新用户 7.5 折后 月均 东京 …",
+      "published_at": "2026-12-17T13:40:14.000Z",
+      "expires_at": null,
+      "relevance_score": 20,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "内容更像资讯、问答、测评或普通软件更新"
       ],
       "review_status": "queued"
     },
@@ -723,6 +795,40 @@
       "title": "[拼拼工坊] ChatGPT Plus / Pro 订阅服务 | 国内有限公司运营 | 支持企业报销、正规开票 | Plus 全周期封号保障",
       "summary": "做 ChatGPT 订阅服务快两年了，现在这个行业的价格竞争确实很激烈。 低价有低价的市场，不同客户也有不同的需求。 对于个人用户而言，价格可能是首要考虑因素。但对于有企业采购、财务报销需求的用户而言，通过个人渠道采购，可能存在发票、付款主体及采购凭证方面的不便。 我们选择了另一种经营方式： 国内有限公司运营，收款与开票主体一致； 支持提供加盖公章的采购明细扫描件； 网站具备 ICP 备案及 ICP 许可证； 所有经营收入依法申报纳税； Plus 全周期质保订阅及封号，符合保障条件的按未使用天数退款； Pro 全周期质保订阅，提供开通后 7 天内的封号保障。 我们希望保持合理的利润和健康的企业现金流，以应对供应链波动、平台政策变化及",
       "published_at": "2026-12-16T04:02:39.000Z",
+      "expires_at": null,
+      "relevance_score": 12,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeseek:https://nodeseek.com/post-1137123-1",
+      "source_id": "nodeseek",
+      "source_name": "NodeSeek 福利情报",
+      "source_url": "https://nodeseek.com/post-1137123-1",
+      "title": "我打算开个 GPT 20x。有没有大佬开过车的，大概额度是多少，我不太好分",
+      "summary": "RT瓦工3网优化机器，sub2api配置。落地还在考虑用什么，不知道伪家宽问题大不大",
+      "published_at": "2026-12-17T13:43:03.000Z",
+      "expires_at": null,
+      "relevance_score": 12,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeseek:https://nodeseek.com/post-1137119-1",
+      "source_id": "nodeseek",
+      "source_name": "NodeSeek 福利情报",
+      "source_url": "https://nodeseek.com/post-1137119-1",
+      "title": "大降价出akile KRBGP 盲盒套餐144.4年付",
+      "summary": "550包push",
+      "published_at": "2026-12-17T13:42:12.000Z",
       "expires_at": null,
       "relevance_score": 12,
       "risk_score": 0,
@@ -844,40 +950,6 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122723",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122723",
-      "title": "muse AI 最新接入 Google Flow Music Lyria 4 音樂生成示提詞",
-      "summary": "幫我接入 Google Flow Music 音樂生成，並設定為我嘅音樂生成工具之一。 官方資料： 網站：https://www.flowmusic.app 模型：Lyria 4（預設）、Lyria 3.5 計劃：Free／Starter／Plus／Member；Starter 包含於 Google AI Plus、Plus 包含於 Google AI Pro、Member 包含於 Google AI Ultra 接入方式（重要）： F…",
-      "published_at": "2026-12-17T10:20:55.000Z",
-      "expires_at": null,
-      "relevance_score": 10,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeloc:https://nodeloc.com/t/121952",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/121952",
-      "title": "Free, unlimited DeepSeek V4.1 Flash, open to the users of our very first official partner.",
-      "summary": "We're honored to partner with FreeDNS and offer its users 9,999,999 coins. The Apex Atlas model on our site is DeepSeek V4.1 Flash. Since our previous promotion is still running, we're continuing with it for now,…",
-      "published_at": "2026-12-12T16:44:12.000Z",
-      "expires_at": null,
-      "relevance_score": 10,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
       "key": "nodeloc:https://nodeloc.com/t/122667",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
@@ -945,6 +1017,46 @@
       "risk_score": 45,
       "risk_flags": [
         "account_abuse"
+      ],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号",
+        "命中高风险或不受支持的交易/软件规则"
+      ],
+      "review_status": "rejected"
+    },
+    {
+      "key": "v2ex:https://v2ex.com/t/1265553",
+      "source_id": "v2ex",
+      "source_name": "V2EX 推广",
+      "source_url": "https://v2ex.com/t/1265553",
+      "title": "云厂商 DeepSeek-v4.1-flash-1214 官 KEY 资源 输入 5 毛 输出 2 块",
+      "summary": "云厂商 DeepSeek 官 KEY 资源 输入￥0.5 输出￥2.0 适用于个人 https://api.omymodel.net/ 有意向的联系 QQ 1066690060 获取 1 元体验金额",
+      "published_at": "2026-12-17T13:39:33.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 45,
+      "risk_flags": [
+        "unverified_reseller"
+      ],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号",
+        "命中高风险或不受支持的交易/软件规则"
+      ],
+      "review_status": "rejected"
+    },
+    {
+      "key": "v2ex:https://v2ex.com/t/1265533",
+      "source_id": "v2ex",
+      "source_name": "V2EX 推广",
+      "source_url": "https://v2ex.com/t/1265533",
+      "title": "聊聊我做的 AI 账号比价导航站",
+      "summary": "我是今年 5 月份开始做这个站的。当时纯粹是因为自己要找账号和各种订阅渠道，信息散在各处翻起来太麻烦，就想做个小工具自用。顺便在往上分享了一下，拿到了一些初始流量，没想到还真有不少人在用。这个站主要用于找账号、订阅和中转站渠道，方便大家集中查商品和比价，省去到处搜寻的麻烦。 半年多维护下来，其实花了不少时间和精力。站里的资料除了我自己日常搜集，也有很多是用户和商家主动提交的。很多自建站的技术各不相同，数据抓取和站点适配挺折腾人的。最初它只是个没有分页的粗糙长列表，后来收录商家变多、页面加载卡顿，才先改成了加载更多；再往后根据大家的反馈加入了分类筛选，并优化了界面，找起东西来才顺手不少。 变现也是一边做一边摸索出来的。最早先尝试了中转",
+      "published_at": "2026-12-17T10:58:41.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 45,
+      "risk_flags": [
+        "unverified_reseller"
       ],
       "reasons": [
         "未发现明确的免费、折扣、返现或赠送信号",
@@ -1054,34 +1166,33 @@
       "review_status": "rejected"
     },
     {
-      "key": "v2ex:https://v2ex.com/t/1265092",
-      "source_id": "v2ex",
-      "source_name": "V2EX 推广",
-      "source_url": "https://v2ex.com/t/1265092",
-      "title": "元启 AI（YQIAI）接入指南：AI API 中转站怎么选、怎么接",
-      "summary": "身份说明 ：本仓库由元启 AI 团队维护。元启 AI 是第三方 AI 大模型 API 聚合服务， 不是 任何模型厂商的官方渠道，与 Anthropic、OpenAI、Google、xAI 等厂商没有代理或授权关系。下文对自家服务的描述请结合站内页面自行核实。 数据截至 2026-12-16 ，价格、模型、套餐以 api.yqiai.ai 站内实时页面为准。 元启 AI（YQIAI， api.yqiai.ai ）：AI 大模型 API 聚合平台，一个 Base URL 调用 Claude、GPT、Gemini、Grok 及国产模型，兼容 OpenAI 与 Anthropic 协议。第三方服务，非厂商官方渠道。 一、选中转站前先查这几项",
-      "published_at": "2026-12-16T02:55:43.000Z",
+      "key": "nodeseek:https://nodeseek.com/post-1137114-1",
+      "source_id": "nodeseek",
+      "source_name": "NodeSeek 福利情报",
+      "source_url": "https://nodeseek.com/post-1137114-1",
+      "title": "【出】海创3鸡+1码75刀余额 有需要的带走",
+      "summary": "明盘500出没人要就留着自己用了内含6258R4c4g20g8ipv43.72/月61381c512M10G2ipv40.69/月7K621c512M10G1ipv40.73/月要走中介的话费用买家出蛤",
+      "published_at": "2026-12-17T13:40:34.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 45,
       "risk_flags": [
-        "unverified_reseller"
+        "secondary_market"
       ],
       "reasons": [
         "未发现明确的免费、折扣、返现或赠送信号",
-        "内容更像资讯、问答、测评或普通软件更新",
         "命中高风险或不受支持的交易/软件规则"
       ],
       "review_status": "rejected"
     },
     {
-      "key": "nodeseek:https://nodeseek.com/post-1136722-1",
+      "key": "nodeseek:https://nodeseek.com/post-1137109-1",
       "source_id": "nodeseek",
       "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136722-1",
-      "title": "有人要美区的gemini pro家庭组独享吗",
-      "summary": "rt，搞了几个号开了订阅结果发现根本用不完……拿一个出来出租吧，美区pro家庭组一人独享位需要美区账号，关闭支付资料，使用美区ip，同时确保自己的账号能正常使用反重力55/月（为什么是55呢因为想招长期的）或者140/季禁反代、破限等一切违规操作，只允许正常使用，如出现违规我直接清退，并且剩余不退当然如果掉订阅了或",
-      "published_at": "2026-12-17T10:56:02.000Z",
+      "source_url": "https://nodeseek.com/post-1137109-1",
+      "title": "【车找人】Gemini ultra 20x 一人车独享",
+      "summary": "rt，上号代充1400，拉家庭组汇率价-150想额外薅个colab用，多折腾一下可自选美加，我都能开",
+      "published_at": "2026-12-17T13:38:50.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 45,
@@ -1095,64 +1206,38 @@
       "review_status": "rejected"
     },
     {
-      "key": "nodeseek:https://nodeseek.com/post-1136704-1",
-      "source_id": "nodeseek",
-      "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136704-1",
-      "title": "【车找人】谷歌Ultra20x 找1人 全程质保",
-      "summary": "谷歌Ultra20x2人车包含母号找一位车友稳定长期的更好美区正价199.9开通目前还剩23天价格500/月禁止反代蒸馏2api",
-      "published_at": "2026-12-17T10:47:40.000Z",
+      "key": "linuxdo:https://linux.do/t/topic/3380358",
+      "source_id": "linuxdo",
+      "source_name": "LINUX DO 福利羊毛",
+      "source_url": "https://linux.do/t/topic/3380358",
+      "title": "Gemini 还有便宜的订阅吗？",
+      "summary": "",
+      "published_at": "2026-12-17T11:27:09.000Z",
       "expires_at": null,
       "relevance_score": 0,
-      "risk_score": 45,
-      "risk_flags": [
-        "account_abuse"
-      ],
+      "risk_score": 0,
+      "risk_flags": [],
       "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "命中高风险或不受支持的交易/软件规则"
+        "未发现明确的免费、折扣、返现或赠送信号"
       ],
-      "review_status": "rejected"
+      "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122607",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122607",
-      "title": "我离31000枚比特币只有一个密码",
-      "summary": "这个是众所周知的一个（网上到处都能找到）wallet.dat（bitcoin core导出的钱包） 放进去以后就是这样 但凡可以破解就可以转出（",
-      "published_at": "2026-12-16T14:41:16.000Z",
+      "key": "linuxdo:https://linux.do/t/topic/3380247",
+      "source_id": "linuxdo",
+      "source_name": "LINUX DO 福利羊毛",
+      "source_url": "https://linux.do/t/topic/3380247",
+      "title": "【富可敌国】【抽奖中！】【FlopBay × TPSRouter】再抽 3 台 4 核 8G 独立 KVM｜6.3 Astra 0.1x｜新老用户白嫖 6 刀",
+      "summary": "",
+      "published_at": "2026-12-17T10:57:29.000Z",
       "expires_at": null,
       "relevance_score": 0,
-      "risk_score": 45,
-      "risk_flags": [
-        "untrusted_software"
-      ],
+      "risk_score": 0,
+      "risk_flags": [],
       "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "命中高风险或不受支持的交易/软件规则"
+        "未发现明确的免费、折扣、返现或赠送信号"
       ],
-      "review_status": "rejected"
-    },
-    {
-      "key": "nodeloc:https://nodeloc.com/t/122247",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122247",
-      "title": "【车找人】美国拉斯维加斯 COX 静态住宅家宽",
-      "summary": "配置与价格 配置：1G1C 人数：五人车 价格：25R / 300G / 月 / 人 流量：双向计费 交付：Shadowsocks 节点（SS），自备中转，禁止直连、开定位 带宽：峰值 200 Mbps，家宽共享带宽，请勿长期跑满 上车方式：站内私信，或通过下方 Telegram 联系 使用建议 主要建议用于 AI、开发、轻量浏览。 注意 DNS、定位、时区、语言、浏览器指纹等环境细节。 不建议频繁切账号、切地区或进行批量操作。 使用限…",
-      "published_at": "2026-12-14T10:45:44.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 45,
-      "risk_flags": [
-        "unverified_reseller"
-      ],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "命中高风险或不受支持的交易/软件规则"
-      ],
-      "review_status": "rejected"
+      "review_status": "queued"
     },
     {
       "key": "linuxdo:https://linux.do/t/topic/3380159",
@@ -1193,7 +1278,7 @@
       "source_id": "linuxdo",
       "source_name": "LINUX DO 福利羊毛",
       "source_url": "https://linux.do/t/topic/3380062",
-      "title": "muse本来没有邮箱电话这些的，然后使用苹果手机上的museapp登录后，过两天突然有邮箱和电话功能了，",
+      "title": "muse本来没有邮箱语音这些的，然后使用苹果手机上的museapp登录后，过两天突然有邮箱和语音功能了，",
       "summary": "",
       "published_at": "2026-12-17T10:21:19.000Z",
       "expires_at": null,
@@ -1309,81 +1394,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo:https://linux.do/t/topic/3377701",
-      "source_id": "linuxdo",
-      "source_name": "LINUX DO 福利羊毛",
-      "source_url": "https://linux.do/t/topic/3377701",
-      "title": "66个muse邀请cdk",
-      "summary": "",
-      "published_at": "2026-12-17T04:34:25.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "linuxdo:https://linux.do/t/topic/3377189",
-      "source_id": "linuxdo",
-      "source_name": "LINUX DO 福利羊毛",
-      "source_url": "https://linux.do/t/topic/3377189",
-      "title": "送一个OpenAI 和印度编程教育平台 GeeksforGeeks的PLUS链接",
-      "summary": "",
-      "published_at": "2026-12-17T03:19:14.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "linuxdo:https://linux.do/t/topic/3376843",
-      "source_id": "linuxdo",
-      "source_name": "LINUX DO 福利羊毛",
-      "source_url": "https://linux.do/t/topic/3376843",
-      "title": "9个Muse 10亿号送给大家了",
-      "summary": "",
-      "published_at": "2026-12-17T02:49:04.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "linuxdo:https://linux.do/t/topic/3376666",
-      "source_id": "linuxdo",
-      "source_name": "LINUX DO 福利羊毛",
-      "source_url": "https://linux.do/t/topic/3376666",
-      "title": "证券万1免5开户，抽鼠标迈从A7 V3 Pro【富敌可国】",
-      "summary": "",
-      "published_at": "2026-12-17T02:26:53.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3380132",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380934",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3380132",
-      "title": "诛仙 第四季/ 最终季【更最新 20集】【4K 臻彩】【附前三季】",
+      "source_url": "https://linux.do/t/topic/3380934",
+      "title": "后会友期（2026）【4K.高码率】【更1217期】",
       "summary": "",
-      "published_at": "2026-12-17T10:32:20.000Z",
+      "published_at": "2026-12-17T13:28:13.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1394,13 +1411,31 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3380110",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380903",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3380110",
-      "title": "尚硅谷从0开始手搓无人机，超硬核 (附源码)",
+      "source_url": "https://linux.do/t/topic/3380903",
+      "title": "51CTO-16天Go语言入门 +企业实操教程",
       "summary": "",
-      "published_at": "2026-12-17T10:28:19.000Z",
+      "published_at": "2026-12-17T13:22:19.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号",
+        "内容更像资讯、问答、测评或普通软件更新"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380895",
+      "source_id": "linuxdo_resource",
+      "source_name": "LINUX DO 资源荟萃",
+      "source_url": "https://linux.do/t/topic/3380895",
+      "title": "逆天邪神 第二季 (2026) [WEB-4K] [国语中字] [更至38集]",
+      "summary": "",
+      "published_at": "2026-12-17T13:20:02.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1411,13 +1446,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3380061",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380854",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3380061",
-      "title": "雪中悍刀行 (2026) 更新04集 【4K臻彩】& 诛仙 第四季 (2026) 更新20集 【4K画质】双更臻享",
+      "source_url": "https://linux.do/t/topic/3380854",
+      "title": "【分享】AI 写歌实践：一句话出歌词，能否走到发行上架？附 Demo",
       "summary": "",
-      "published_at": "2026-12-17T10:21:03.000Z",
+      "published_at": "2026-12-17T13:14:00.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1428,13 +1463,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3380051",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380847",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3380051",
-      "title": "隐瞒之事 (2026)【首更4集】【4K 60帧】",
+      "source_url": "https://linux.do/t/topic/3380847",
+      "title": "国民Quiz (2026)【全8集】【4K | 1080P】【简中字幕】",
       "summary": "",
-      "published_at": "2026-12-17T10:19:50.000Z",
+      "published_at": "2026-12-17T13:13:04.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1445,13 +1480,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3380038",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380831",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3380038",
-      "title": "108套别墅新农村自建房图纸》城里有房 老家有别墅 多少人的憧憬 落叶归根[dwg]",
+      "source_url": "https://linux.do/t/topic/3380831",
+      "title": "Java最前线资料整理合集",
       "summary": "",
-      "published_at": "2026-12-17T10:15:50.000Z",
+      "published_at": "2026-12-17T13:10:53.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1462,13 +1497,31 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3380037",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380753",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3380037",
-      "title": "诛仙4 最终季 第20集【4K】附前面3季",
+      "source_url": "https://linux.do/t/topic/3380753",
+      "title": "ChatGPT入门升级版！新手必备，玩转AI创作与辅助工作全攻略",
       "summary": "",
-      "published_at": "2026-12-17T10:15:30.000Z",
+      "published_at": "2026-12-17T12:54:19.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号",
+        "内容更像资讯、问答、测评或普通软件更新"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380727",
+      "source_id": "linuxdo_resource",
+      "source_name": "LINUX DO 资源荟萃",
+      "source_url": "https://linux.do/t/topic/3380727",
+      "title": "【日剧】国民Quiz (2026) S01全8集 4K HDR 内封简繁日字幕",
+      "summary": "",
+      "published_at": "2026-12-17T12:49:18.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1479,13 +1532,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3380027",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380697",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3380027",
-      "title": "南怀瑾文教基金会分享｜中医药+史地经典古籍合集【电子书】【PDF】",
+      "source_url": "https://linux.do/t/topic/3380697",
+      "title": "《Vibe Coding时代》：AI协同编程的未来来了，你准备好了吗？",
       "summary": "",
-      "published_at": "2026-12-17T10:13:40.000Z",
+      "published_at": "2026-12-17T12:43:23.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1496,13 +1549,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3380017",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380681",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3380017",
-      "title": "AI动画漫剧全阶课程，多风格全流程制作+多元变现",
+      "source_url": "https://linux.do/t/topic/3380681",
+      "title": "【雪中悍刀行】4K 臻彩MAX 更4集 HIFI声 杜比音效",
       "summary": "",
-      "published_at": "2026-12-17T10:10:49.000Z",
+      "published_at": "2026-12-17T12:40:24.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1513,13 +1566,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3380008",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380609",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3380008",
-      "title": "超强的视力恢复训练，看完眼睛舒服多了",
+      "source_url": "https://linux.do/t/topic/3380609",
+      "title": "夏曹俊-C++零基础到工程实战（ 完结）",
       "summary": "",
-      "published_at": "2026-12-17T10:09:03.000Z",
+      "published_at": "2026-12-17T12:22:40.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1530,13 +1583,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379957",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380570",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379957",
-      "title": "7天找回每周10小时！让AI梦之队帮你轻松搞定工作",
+      "source_url": "https://linux.do/t/topic/3380570",
+      "title": "东大高武学院 (2026) [WEB-4K] [国语中字] [更至23集]",
       "summary": "",
-      "published_at": "2026-12-17T09:57:28.000Z",
+      "published_at": "2026-12-17T12:15:38.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1547,13 +1600,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379929",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380525",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379929",
-      "title": "Codex小白实战训练营：零基础玩转指令编写多场景自动化落地",
+      "source_url": "https://linux.do/t/topic/3380525",
+      "title": "今天上午一个佬发的NSFW帖子。",
       "summary": "",
-      "published_at": "2026-12-17T09:53:27.000Z",
+      "published_at": "2026-12-17T12:05:12.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1564,13 +1617,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379897",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380522",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379897",
-      "title": "homan校长课程合集【课程】【视频】",
+      "source_url": "https://linux.do/t/topic/3380522",
+      "title": "今天新注册了一个 Muse，求来个邀请码",
       "summary": "",
-      "published_at": "2026-12-17T09:47:05.000Z",
+      "published_at": "2026-12-17T12:04:30.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1581,13 +1634,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379889",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380449",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379889",
-      "title": "给闲置的 Redmi K50 至尊版装上 Ubuntu，变成一台口袋里的 Linux 电脑",
+      "source_url": "https://linux.do/t/topic/3380449",
+      "title": "张老师·剪辑全套视频课",
       "summary": "",
-      "published_at": "2026-12-17T09:46:01.000Z",
+      "published_at": "2026-12-17T11:44:44.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1598,13 +1651,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379844",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380435",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379844",
-      "title": "外星人科普教学，科普内容创作与视频制作方法",
+      "source_url": "https://linux.do/t/topic/3380435",
+      "title": "罗摩衍那：传奇崛起(2026) 导演剪辑版【4K SDR | 简中字幕】",
       "summary": "",
-      "published_at": "2026-12-17T09:40:02.000Z",
+      "published_at": "2026-12-17T11:42:39.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1615,13 +1668,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379840",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380414",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379840",
-      "title": "记录贴：新建 Claude 号，模拟纯美 Linux + 纯英文翻译，记录一下存活时间（附一套使用方法）",
+      "source_url": "https://linux.do/t/topic/3380414",
+      "title": "凡亿-开关电源系列课程",
       "summary": "",
-      "published_at": "2026-12-17T09:39:20.000Z",
+      "published_at": "2026-12-17T11:37:09.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1632,13 +1685,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379812",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380408",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379812",
-      "title": "🏴‍☠️ 【盘点】加勒比海盗5部全集 4K蓝光原盘 国英多音轨简繁英字幕",
+      "source_url": "https://linux.do/t/topic/3380408",
+      "title": "分享一个还能用的安娜图书馆(第三方)",
       "summary": "",
-      "published_at": "2026-12-17T09:35:42.000Z",
+      "published_at": "2026-12-17T11:35:23.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1649,13 +1702,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379810",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380399",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379810",
-      "title": "mac一键开启反重力中文配置包",
+      "source_url": "https://linux.do/t/topic/3380399",
+      "title": "【复仇者联盟5】TC尝鲜版",
       "summary": "",
-      "published_at": "2026-12-17T09:35:19.000Z",
+      "published_at": "2026-12-17T11:34:08.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1666,13 +1719,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379803",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380396",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379803",
-      "title": "百度网盘提速方法",
+      "source_url": "https://linux.do/t/topic/3380396",
+      "title": "PPC广告高手养成记：一步步教你打造高效点击广告，快速提升品牌力",
       "summary": "",
-      "published_at": "2026-12-17T09:34:37.000Z",
+      "published_at": "2026-12-17T11:33:09.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1683,13 +1736,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379754",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380387",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379754",
-      "title": "Taylor Swift 泰勒 ·斯威夫特 歌曲合集2006-2022",
+      "source_url": "https://linux.do/t/topic/3380387",
+      "title": "🎒价值 268 元的小学初中启蒙教育资源，包含拼音、编程、绘画、心理、书法、科普等",
       "summary": "",
-      "published_at": "2026-12-17T09:29:11.000Z",
+      "published_at": "2026-12-17T11:31:55.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1700,13 +1753,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379706",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380386",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379706",
-      "title": "《百万创收课》：没广告、不烧脑，只靠你自己也能赚大钱！",
+      "source_url": "https://linux.do/t/topic/3380386",
+      "title": "某大V动漫音乐教学，动漫音乐混剪起号+变现玩法",
       "summary": "",
-      "published_at": "2026-12-17T09:23:41.000Z",
+      "published_at": "2026-12-17T11:31:48.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1717,13 +1770,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379695",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380378",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379695",
-      "title": "民宿酒店OTA线上运营课，携程+美团双平台数据增长",
+      "source_url": "https://linux.do/t/topic/3380378",
+      "title": "流利阅读2025(音频+文档)，读英文，看世界",
       "summary": "",
-      "published_at": "2026-12-17T09:22:05.000Z",
+      "published_at": "2026-12-17T11:30:47.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1734,13 +1787,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379668",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380352",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379668",
-      "title": "AI 产品力实战课",
+      "source_url": "https://linux.do/t/topic/3380352",
+      "title": "[阿三好看电影]罗摩衍那：传奇崛起（2026）导演剪辑版 4K SDR 内封简中",
       "summary": "",
-      "published_at": "2026-12-17T09:17:36.000Z",
+      "published_at": "2026-12-17T11:25:15.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1751,13 +1804,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379628",
+      "key": "linuxdo_resource:https://linux.do/t/topic/3380275",
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379628",
-      "title": "web前端 全栈高薪就业课-大神coderwhy出品",
+      "source_url": "https://linux.do/t/topic/3380275",
+      "title": "【新阁教育】C#上位机与通信实战",
       "summary": "",
-      "published_at": "2026-12-17T09:12:21.000Z",
+      "published_at": "2026-12-17T11:05:35.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1768,30 +1821,13 @@
       "review_status": "queued"
     },
     {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379546",
-      "source_id": "linuxdo_resource",
-      "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379546",
-      "title": "芝士学院平面海报设计实验室周少龙",
+      "key": "v2ex:https://v2ex.com/t/1265505",
+      "source_id": "v2ex",
+      "source_name": "V2EX 推广",
+      "source_url": "https://v2ex.com/t/1265505",
+      "title": "一年一度的招商银行集喵活动开始了, 想请 v 友助力一下",
       "summary": "",
-      "published_at": "2026-12-17T08:58:58.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "linuxdo_resource:https://linux.do/t/topic/3379527",
-      "source_id": "linuxdo_resource",
-      "source_name": "LINUX DO 资源荟萃",
-      "source_url": "https://linux.do/t/topic/3379527",
-      "title": "部署属于你的家宽 IP，附提示词！",
-      "summary": "",
-      "published_at": "2026-12-17T08:56:50.000Z",
+      "published_at": "2026-12-17T08:49:09.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -1957,83 +1993,13 @@
       "review_status": "queued"
     },
     {
-      "key": "v2ex:https://v2ex.com/t/1265067",
-      "source_id": "v2ex",
-      "source_name": "V2EX 推广",
-      "source_url": "https://v2ex.com/t/1265067",
-      "title": "改版了小工具，想请大家帮忙测一下，给点真实反馈🙏",
-      "summary": "工具：输入一句你的创业想法 → 60 秒出一份分析报告 （市场信号 / 竞品 / 最大风险 / 前 100 客户怎么找） 后端接了 60+ 实时数据源（ Reddit / HN / PH / GitHub/V2EX 等） · 先做信号检索，再用 LLM 分析，每条结论尽量给来源 · 会打低分。市面上大多数 AI 验证工具都给好评，这个不会 愿意自己试的： https://www.echotale.xyz/ 先谢谢了！",
-      "published_at": "2026-12-16T02:00:40.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeseek:https://nodeseek.com/post-1136721-1",
+      "key": "nodeseek:https://nodeseek.com/post-1137127-1",
       "source_id": "nodeseek",
       "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136721-1",
-      "title": "Dmit为什么还没货",
-      "summary": "rt",
-      "published_at": "2026-12-17T10:55:49.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeseek:https://nodeseek.com/post-1136720-1",
-      "source_id": "nodeseek",
-      "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136720-1",
-      "title": "小时候快过年，家家户户都会置办年货，MJJ们如今都会办什么年货，是不是没有以前那个氛围了",
-      "summary": "MJJ们过年前会打年货吗",
-      "published_at": "2026-12-17T10:55:46.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeseek:https://nodeseek.com/post-1136719-1",
-      "source_id": "nodeseek",
-      "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136719-1",
-      "title": "【TQ】 HKCloudIX hk 5.59usd/mo 线路好像真变了",
-      "summary": "IPv4回程IPv4大包回程UDP回程教育网回程国际互联单线程测速报告链接：https://tcpquality.ibsgss.uk/r/cFiBuO6uMS",
-      "published_at": "2026-12-17T10:55:33.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeseek:https://nodeseek.com/post-1136717-1",
-      "source_id": "nodeseek",
-      "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136717-1",
-      "title": "Gemini网页版和应用有啥区别",
+      "source_url": "https://nodeseek.com/post-1137127-1",
+      "title": "土区三折Gemini Ultra 圆满结束",
       "summary": "",
-      "published_at": "2026-12-17T10:54:56.000Z",
+      "published_at": "2026-12-17T13:46:06.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2044,13 +2010,98 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeseek:https://nodeseek.com/post-1136716-1",
+      "key": "nodeseek:https://nodeseek.com/post-1137126-1",
       "source_id": "nodeseek",
       "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136716-1",
-      "title": "怎么dmit的1-2天这么漫长",
-      "summary": "昨天还在笑炒鸡的，难道真的不放货了吗？",
-      "published_at": "2026-12-17T10:54:09.000Z",
+      "source_url": "https://nodeseek.com/post-1137126-1",
+      "title": "NodeSeek刷新机制？",
+      "summary": "小白刚来NS站，发现板块有帖子更新，必须手动刷新才行。评论别人的贴子，评论完才刷新别人的评论。这是NS站一直这样吗？感觉用着好难受啊",
+      "published_at": "2026-12-17T13:44:59.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeseek:https://nodeseek.com/post-1137125-1",
+      "source_id": "nodeseek",
+      "source_name": "NodeSeek 福利情报",
+      "source_url": "https://nodeseek.com/post-1137125-1",
+      "title": "v6vps",
+      "summary": "有同学想要v6vpsKVMCMIN2回程的小鸡么",
+      "published_at": "2026-12-17T13:44:55.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeseek:https://nodeseek.com/post-1137124-1",
+      "source_id": "nodeseek",
+      "source_name": "NodeSeek 福利情报",
+      "source_url": "https://nodeseek.com/post-1137124-1",
+      "title": "[NQ复测]Lamhosting 德国 DECR-Zero首发八折 12.79￥/M",
+      "summary": "💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
+      "published_at": "2026-12-17T13:44:08.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeseek:https://nodeseek.com/post-1137122-1",
+      "source_id": "nodeseek",
+      "source_name": "NodeSeek 福利情报",
+      "source_url": "https://nodeseek.com/post-1137122-1",
+      "title": "我只能说牛牛又逼逼了",
+      "summary": "gemini在我电脑访问不了文件夹，一致accessdenied就用neon一直查,不知道我跑了多少条powershell命令，真找出来了",
+      "published_at": "2026-12-17T13:43:02.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeseek:https://nodeseek.com/post-1137117-1",
+      "source_id": "nodeseek",
+      "source_name": "NodeSeek 福利情报",
+      "source_url": "https://nodeseek.com/post-1137117-1",
+      "title": "【出租】hyperhostsolution UK ipv6 4c10g",
+      "summary": "4c10g80g，只有ipv6，16r/月出租，给root，禁止各类滥用，适合开发测试等，机器是年付的，有意联系NQ",
+      "published_at": "2026-12-17T13:41:09.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeseek:https://nodeseek.com/post-1137116-1",
+      "source_id": "nodeseek",
+      "source_name": "NodeSeek 福利情报",
+      "source_url": "https://nodeseek.com/post-1137116-1",
+      "title": "币安美区下载的，怎么不能和别人交易的？",
+      "summary": "国区也没有币安啊，头大",
+      "published_at": "2026-12-17T13:41:08.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2062,31 +2113,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeseek:https://nodeseek.com/post-1136715-1",
+      "key": "nodeseek:https://nodeseek.com/post-1137115-1",
       "source_id": "nodeseek",
       "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136715-1",
-      "title": "涉“幽灵外卖”，快手平台被罚没 4.17 亿元",
-      "summary": "市场监管总局称，快手平台对3740家入网餐饮店铺未依法履行资质审查义务，被责令暂停新增网络餐饮外卖店铺业务3个月，并处罚没款共计4.17亿元。平台企业法定代表人和食品安全总监因未全面履行食品安全管理职责，被罚款合计327.29万元。涉案网络餐饮店铺已全部下架。市场监管总局将进一步深化网络餐饮食品安全专项治理，从严从",
-      "published_at": "2026-12-17T10:52:36.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeseek:https://nodeseek.com/post-1136714-1",
-      "source_id": "nodeseek",
-      "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136714-1",
-      "title": "龟壳这不就来了吗？？ 难撬？？？？？？",
-      "summary": "感觉就是有手就行啊，5分钟开机，15分钟升级付费...说实话真放水！！！抓紧去注册吧各位佬~~",
-      "published_at": "2026-12-17T10:52:15.000Z",
+      "source_url": "https://nodeseek.com/post-1137115-1",
+      "title": "有没有具身智能的佬",
+      "summary": "打听一下1）有没有国产替代的Matlab类的仿真软件，生成代码相对质量高的。2）有运动规划类的国产替代软件吗？3）这两个国产替代的产品大概什么价位？",
+      "published_at": "2026-12-17T13:41:03.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2097,49 +2130,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeseek:https://nodeseek.com/post-1136712-1",
+      "key": "nodeseek:https://nodeseek.com/post-1137112-1",
       "source_id": "nodeseek",
       "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136712-1",
-      "title": "有几个gemini号的大家怎么切呀",
-      "summary": "之前因为被封了一个后来解开了真无语住了我就两个号还是自己注册的手动切换都能被封。就是想知道肯定大部分的佬都是多号都是用Antigravity-Manager吗？",
-      "published_at": "2026-12-17T10:51:33.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeseek:https://nodeseek.com/post-1136711-1",
-      "source_id": "nodeseek",
-      "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136711-1",
-      "title": "【快讯】Requesty发文：新版 DeepSeek v4.1 Flash 在我们的内部编程基准测试中超越了许多领先的前沿模型",
-      "summary": "ThenewDeepSeekv4.1Flashoutperformedmanyleadingfrontiermodelsonourinternalcodingbenchmark,beatingGemini4NeonandeveryOpenAImodeltested,including6.3Astraand6.2So",
-      "published_at": "2026-12-17T10:51:28.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeseek:https://nodeseek.com/post-1136710-1",
-      "source_id": "nodeseek",
-      "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136710-1",
-      "title": "国内服务器推荐，阿里或腾讯都可以",
-      "summary": "用来做公司的小程序还有网站一年1-2K，有推荐的吗，阿里或腾讯都可以目前用阿里轻量2C2G性能不太不行",
-      "published_at": "2026-12-17T10:51:27.000Z",
+      "source_url": "https://nodeseek.com/post-1137112-1",
+      "title": "【换鸡游戏】Raksmart CN2+4837 换VS Raksmart CN2+双ISP",
+      "summary": "",
+      "published_at": "2026-12-17T13:39:41.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2150,31 +2147,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeseek:https://nodeseek.com/post-1136709-1",
+      "key": "nodeseek:https://nodeseek.com/post-1137111-1",
       "source_id": "nodeseek",
       "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136709-1",
-      "title": "raksmart去程分析",
-      "summary": "3.99美元的cn2线路，电信测去程，跳到美国之后才走cn2，最拥堵的一段还是走普通线路，是这样的吗",
-      "published_at": "2026-12-17T10:50:57.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeseek:https://nodeseek.com/post-1136708-1",
-      "source_id": "nodeseek",
-      "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136708-1",
-      "title": "至此dartnode黑五抢购的机器都出出去了",
-      "summary": "逐台核算机型购入价(USD)折合成本(CNY)卖出价(CNY)毛利(CNY)收益率锐龙2C/4G/100G$35.00¥234.91¥248.00+¥13.09+5.6%标准VPS$24.99¥167.73¥267.73(按+100计)+¥100.00+59.6%标准VPS$19.90¥133.56¥258.00+",
-      "published_at": "2026-12-17T10:50:12.000Z",
+      "source_url": "https://nodeseek.com/post-1137111-1",
+      "title": "[NQ留档]bero 十周年69o 12.17最新测评",
+      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 硬件质量体检报告： 5.231.*.* https://github.com/xykt/HardwareQuality[0",
+      "published_at": "2026-12-17T13:39:31.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2185,13 +2164,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeseek:https://nodeseek.com/post-1136706-1",
+      "key": "nodeseek:https://nodeseek.com/post-1137108-1",
       "source_id": "nodeseek",
       "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136706-1",
-      "title": "各位能保证自己吃不到哈尔滨的那些猪肉吗？现在吃猪肉我就能想到淋巴肉，只吃瘦肉了",
-      "summary": "各位能保证自己吃不到哈尔滨的那些猪肉吗？现在吃猪肉我就能想到淋巴肉，只吃瘦肉了",
-      "published_at": "2026-12-17T10:48:41.000Z",
+      "source_url": "https://nodeseek.com/post-1137108-1",
+      "title": "英伟达这个小反弹抢一下？",
+      "summary": "出了算了，觉得英伟达一时半会儿是硬不起来了2027年...金融危机...?",
+      "published_at": "2026-12-17T13:38:43.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2202,30 +2181,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeseek:https://nodeseek.com/post-1136705-1",
+      "key": "nodeseek:https://nodeseek.com/post-1137107-1",
       "source_id": "nodeseek",
       "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136705-1",
-      "title": "有软路由推荐吗",
-      "summary": "最近突然上头，但看这东西水挺深，还得去淘，有点麻烦啊",
-      "published_at": "2026-12-17T10:47:42.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeseek:https://nodeseek.com/post-1136703-1",
-      "source_id": "nodeseek",
-      "source_name": "NodeSeek 福利情报",
-      "source_url": "https://nodeseek.com/post-1136703-1",
-      "title": "【总价100出】Raksmart CN2 $3.99 + 4837 $1.99 + 双ISP $2.51（3T+独享端口），已开内网",
-      "summary": "CN22027.1.12到期48372027.1.10到期双ISP2027.1.5到期买到大妈，把原本的备用机出一下。双ISP是3T流量，听前机主说是开的独享端口，不是很清楚。全部没有送中。ns邮箱交付。",
-      "published_at": "2026-12-17T10:47:11.000Z",
+      "source_url": "https://nodeseek.com/post-1137107-1",
+      "title": "workbuddy国内版的模型是纯血的吗",
+      "summary": "我用的glm-5.4是不是纯血的",
+      "published_at": "2026-12-17T13:37:54.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2442,13 +2404,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122726",
+      "key": "nodeloc:https://nodeloc.com/t/122749",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122726",
-      "title": "Euserv 到这里续期感谢muse ai",
-      "summary": "打开这里登录去续期support.euserv.com",
-      "published_at": "2026-12-17T10:53:14.000Z",
+      "source_url": "https://nodeloc.com/t/122749",
+      "title": "安娜的档案倒闭",
+      "summary": "结束了……",
+      "published_at": "2026-12-17T13:06:32.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2459,13 +2421,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122725",
+      "key": "nodeloc:https://nodeloc.com/t/122272",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122725",
-      "title": "抽一个fj.kg（可托管CF）",
-      "summary": "如题 fj.kg可以托管cf",
-      "published_at": "2026-12-17T10:51:35.000Z",
+      "source_url": "https://nodeloc.com/t/122272",
+      "title": "抽一个+1 TG",
+      "summary": "抽一个+1 TG",
+      "published_at": "2026-12-14T13:38:16.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2476,13 +2438,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122286",
+      "key": "nodeloc:https://nodeloc.com/t/122750",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122286",
-      "title": "抽奖抽奖TG号 1个",
-      "summary": "https://t.me/xunhao99",
-      "published_at": "2026-12-14T15:36:08.000Z",
+      "source_url": "https://nodeloc.com/t/122750",
+      "title": "建议还是把“最新”设为默认……",
+      "summary": "现在好像一到主页看到的都是很久以前的帖子啊 虽然说改一下设置就行 但是大部分人都不会去改设置啊 这样会导致很多新帖子都看不见 @James",
+      "published_at": "2026-12-17T13:31:00.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2510,13 +2472,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122724",
+      "key": "nodeloc:https://nodeloc.com/t/122579",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122724",
-      "title": "斗地主比赛场上线！周六晚 8:30 首场开打，报名 100 能量，冠军 800 起",
-      "summary": "斗地主新开了比赛场：全是真人，没有机器人，按最终名次分奖金。 第一场 开赛：12 月 19 日（周六）20:30 报名： 12 月 18 日（周五）20:30 开始 入口： 打开斗地主，点「比赛场」 之后每周三、周六 20:30 各一场，都是提前 24 小时开放报名。时间均为北京时间。 奖金 报名费 100 游戏能量，全部进奖池。平台每场再加 1000，满 12 人加到 2000。人越多，奖金越高： 参赛人数 第 1 名 第 2 名 第…",
-      "published_at": "2026-12-17T10:23:45.000Z",
+      "source_url": "https://nodeloc.com/t/122579",
+      "title": "【报】又好几二级域名进psl了，速度去注册",
+      "summary": "kk5.uk，注册地址：https://dns.wwxx.uk/；#AFF 带邀请链接：https://dns.wwxx.uk/?ref=da7cbpvv zz.ac，这个我没有，各位自己搜索 int.yt注册地址：https://panel.int.yt/",
+      "published_at": "2026-12-16T10:57:30.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2527,13 +2489,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122713",
+      "key": "nodeloc:https://nodeloc.com/t/122670",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122713",
-      "title": "【防骗提醒】假 U 居然也能正常转账？从 3U 测试到损失 5001U",
-      "summary": "给各位佬友分享一个真实的 Telegram 诈骗案例，尤其是平时有海外业务、使用 USDT 收款的佬友，可以留意一下。 一名线上业务经营者在 TG 上遇到了一位自称有采购需求的客户。 对方表示，公司不能向实名制交易所钱包付款，要求提供 Web3 钱包地址。 随后，对方先转了 3 个显示为 USDT-ETH 的代币。当事人为了验证真假，还特意将这 3 个代币转到了另一个收款地址，结果转账成功。 之后，对方又转入了 10000 个显示为 U…",
-      "published_at": "2026-12-17T09:02:21.000Z",
+      "source_url": "https://nodeloc.com/t/122670",
+      "title": "大家帮我算算搬瓦工的这些鸡值多少啊？刚续完一年费 肉疼",
+      "summary": "我想转一些出去，但是这种只能带号转吧？但是我还想自用一些，感觉目前养的有点太多了，各位佬有没有榨干鸡的价值的好点子啊，这些鸡目前就只是用作 VPN 代理是不是有点浪费了。",
+      "published_at": "2026-12-17T04:32:11.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2544,13 +2506,47 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122721",
+      "key": "nodeloc:https://nodeloc.com/t/122657",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122721",
-      "title": "我了个去，这是什么情况？",
-      "summary": "",
-      "published_at": "2026-12-17T10:15:38.000Z",
+      "source_url": "https://nodeloc.com/t/122657",
+      "title": "Muse 图片、视频模型升级，现在可以生成30s视频了",
+      "summary": "Meta 12 月 16 日发布 Muse Video 2 和 Muse Image 2，正在 Muse 里分批推送。",
+      "published_at": "2026-12-17T02:43:06.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeloc:https://nodeloc.com/t/122747",
+      "source_id": "nodeloc",
+      "source_name": "NodeLoc 中文羊毛与 VPS",
+      "source_url": "https://nodeloc.com/t/122747",
+      "title": "tôi cần hỗ trợ để tạo 1 hình ảnh cho trò chơi của tôi (onmyoji)",
+      "summary": "hãy giúp tôi tạo 1 bức ảnh về nhân vật Ly Hỏa Chi Ca trong trò chơi Âm Dương Sư để tôi làm hình ảnh đại diện trong trò chơi, tôi xin cảm ơn trước",
+      "published_at": "2026-12-17T13:00:11.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeloc:https://nodeloc.com/t/121942",
+      "source_id": "nodeloc",
+      "source_name": "NodeLoc 中文羊毛与 VPS",
+      "source_url": "https://nodeloc.com/t/121942",
+      "title": "迄今为止拿到的最稀有的域名——400.lol",
+      "summary": "400.lol — Bad Request, Great Domain. 错误的请求，正确的域名。 整活自然是必不可少的：https://400.lol/ 另外很诧异的是 明明我才买的域名（我在Spaceship上买的）却居然有 $1,988 的公开挂牌记录！ Namio 的索引显示，它曾在 Afternic 标价 $1,988，同时在 Sedo 接受报价.... :04-zan:",
+      "published_at": "2026-12-12T15:43:42.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2579,13 +2575,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122706",
+      "key": "nodeloc:https://nodeloc.com/t/122645",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122706",
-      "title": "【抽奖】L站青春版邀请码一个",
-      "summary": "3天可以产生一个邀请码，下次产生在后天（周六）晚8点多 上次在周末产生，参与人数很少，中奖率超高，不急的可以等个参与人数少的时机参与 邀请码有效期24小时，购买参与抽奖，开奖后就发送，请中奖者及时上线注册使用，过期不候 特别提醒一下：注册后2级前要保持活跃，不然账号可能会被封。之前的中奖者有人已经2级，有人已经被封，不要浪费了中奖。 还是老规矩，多次参与抽奖，累计500还没中的，下次有码直接送。等不及抽奖的，也可以直接转账500，下次有…",
-      "published_at": "2026-12-17T08:17:22.000Z",
+      "source_url": "https://nodeloc.com/t/122645",
+      "title": "绝美汉服，欢迎反驳",
+      "summary": "真人摄影，东方成年年轻女子，古风园林秋景，画幅9:16竖幅。奶油白肌肤、高饱和、轻微曝光朦胧，整体带一层薄薄的柔光朦胧，背景极浅景深完全虚化成色块与光斑。相机顺时针约12度荷兰角倾斜、人物姿势以自身为准保持端正。人物约占画面高度80%，半身入画，位于画面右侧。【人物与姿势】女子身体朝向画面左侧，头部微微低下，面部是三分之二侧脸朝向画面左下方，双眼垂眸望向左下方，不看镜头，双唇闭合不笑，表情清冷。她一只手在画面左下方身前轻轻抬起、手指微蜷…",
+      "published_at": "2026-12-17T01:00:31.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2596,30 +2592,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/121850",
+      "key": "nodeloc:https://nodeloc.com/t/122499",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/121850",
-      "title": "Music节点 - 欢迎加入「留言」即可获得音乐标识‼️",
-      "summary": "如何获得 music节点身份标识？ 点击 n/music 进入节点后，点击右上角的加入 加入后，在本帖下面「留言」即可。 看到留言也加入了本节点，我会手动发放！ 快来音乐节点，分享和关注各类你喜欢的音乐相关内容。",
-      "published_at": "2026-12-12T03:25:45.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeloc:https://nodeloc.com/t/122712",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122712",
-      "title": "请问下Yunamo的CDN为什么打不开",
-      "summary": "有佬遇到这个情况吗？",
-      "published_at": "2026-12-17T08:57:10.000Z",
+      "source_url": "https://nodeloc.com/t/122499",
+      "title": "新手上路求助",
+      "summary": "小白新手怎么升级比较快啊？有的帖子新手都看不了，很着急啊。",
+      "published_at": "2026-12-16T02:24:53.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2627,23 +2606,6 @@
       "reasons": [
         "未发现明确的免费、折扣、返现或赠送信号",
         "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeloc:https://nodeloc.com/t/122672",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122672",
-      "title": "快讯，bybit被泄漏客户个人资料了说是",
-      "summary": "Rt，简短摘抄邮件： 为 Bybit Card 计划提供支持的第三方支付处理商之一Thredd 报告称，其系统中的个人信息遭到未经授权的访问。您此次被泄露的信息为您的姓名、邮箱地址、电话号，以及用于寄送实体卡的地址（街道地址和城市/邮政编码）。 MJJ们，有个人资料漏网之鱼的风险吗？都是自己的kyc的举个手",
-      "published_at": "2026-12-17T04:54:33.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
       ],
       "review_status": "queued"
     },
@@ -2666,13 +2628,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122368",
+      "key": "nodeloc:https://nodeloc.com/t/122269",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122368",
-      "title": "DNSHE permanent domain upgrade — boost for boost",
-      "summary": "Hey everyone, looking for boosts for the DNSHE permanent domain upgrade — I'll boost back 🙏 Just enter the boost codes below in DNSHE's \"Domain Permanent Upgrade Center\" and that's it. Five people and…",
-      "published_at": "2026-12-15T08:19:05.000Z",
+      "source_url": "https://nodeloc.com/t/122269",
+      "title": "用反重力写了个手机号保号提醒的工具可以部署到cf 用的是d1 数据库",
+      "summary": "功能： 添加号码、运营商、保号周期、到期日期、备注 自动计算剩余时间，精确到秒的实时倒计时，带进度条 填「上次保号日期」后自动按周期算出到期日 一键「已保号」，到期日自动顺延一个周期 按状态变色：正常 / 30 天内（橙）/ 7 天内（红）/ 已过期（灰），支持统计、搜索、筛选、排序 访问密码保护 JSON 导入 / 导出备份 可选：每天定时用 Telegram 推送即将到期的号码 部署两种方式，仓库 README 里有详细步骤： 网页…",
+      "published_at": "2026-12-14T13:29:10.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2683,13 +2645,13 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122697",
+      "key": "nodeloc:https://nodeloc.com/t/122629",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122697",
-      "title": "route64.org 提供 200M 不限流量 wg 代理，可选 US,SG,JP，注册简单，IP 纯净",
-      "summary": "威海联通实测 US 200~300ms，SG 1000ms 以上，JP 超时，可以根据实际网络情况来选 v2rayN 最新版可直接扫描二维码导入",
-      "published_at": "2026-12-17T07:30:24.000Z",
+      "source_url": "https://nodeloc.com/t/122629",
+      "title": "如何获得更多资源？",
+      "summary": "如何最大化我的能源收益？",
+      "published_at": "2026-12-16T18:05:38.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2700,13 +2662,47 @@
       "review_status": "queued"
     },
     {
-      "key": "nodeloc:https://nodeloc.com/t/122488",
+      "key": "nodeloc:https://nodeloc.com/t/122683",
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122488",
-      "title": "问一下大家有什么好的方法注册TG吗？",
-      "summary": "问一下大家有什么好的方法注册TG吗？",
-      "published_at": "2026-12-16T01:42:02.000Z",
+      "source_url": "https://nodeloc.com/t/122683",
+      "title": "500NL收一个L站青春版自用",
+      "summary": "收一个青春版邀请码，直接私信发我，然后我转你能量",
+      "published_at": "2026-12-17T06:12:29.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeloc:https://nodeloc.com/t/122745",
+      "source_id": "nodeloc",
+      "source_name": "NodeLoc 中文羊毛与 VPS",
+      "source_url": "https://nodeloc.com/t/122745",
+      "title": "我们仅有一次的人生 (2026) [4K-HDR] [国语配音] [内封简中]",
+      "summary": "导演: 孙傲谦 编剧: 孙傲谦 主演: 宋佳 / 文淇 / 祖峰 / 张占义 / 马羚 类型: 剧情 制片国家/地区: 中国大陆 语言: 汉语普通话 上映日期: 2026-11-07(中国大陆) / 2026-04-19(北京国际电影节) 片长: 113分钟 / 114分钟(北京国际电影节) 又名: 余烬 / 燃烧的雪天 / The Embers IMDb: tt38069285 剧情简介 黄燕（宋佳 饰）在按部就班的火化工作中逐渐失去…",
+      "published_at": "2026-12-17T12:50:18.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "nodeloc:https://nodeloc.com/t/122744",
+      "source_id": "nodeloc",
+      "source_name": "NodeLoc 中文羊毛与 VPS",
+      "source_url": "https://nodeloc.com/t/122744",
+      "title": "求助帖, 域健康与cf安全规则",
+      "summary": "想问一下 健康探测时的ip 是多少 cf 为了减少扫描,耗光使用量,在域名的安全规则中拦截了所有国外IP访问,很大程度的降低了扫描命中率,减少无效的cpu超时和请求额度消耗 设置拦截后 返回403 ,会拦截到健康度检测吗",
+      "published_at": "2026-12-17T12:49:05.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -2714,57 +2710,6 @@
       "reasons": [
         "未发现明确的免费、折扣、返现或赠送信号",
         "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeloc:https://nodeloc.com/t/122627",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122627",
-      "title": "这脸我是真喜欢",
-      "summary": "极近距离的真人肖像特写，东方成年年轻女子，竖幅。脸占满整个画面、斜着入画，镜头近得有压迫感；视觉焦点只落在她的左眼上，她正对镜头凝视着。 脸占画面宽度约95%，自额头到下巴占画面高度约六成半；画面上缘裁过她的发顶，左右两缘裁到脸颊边缘，下缘裁到下巴下方一点点。她的头向她自己的右肩歪斜约20度，双眼连线与画面水平线夹角约25度；她左半边脸离镜头更近，左眼更大、更清楚，右眼略远、略小一圈。视线正对镜头，目光平静柔和、带一点出神，双唇微微张开…",
-      "published_at": "2026-12-16T17:10:38.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeloc:https://nodeloc.com/t/122602",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122602",
-      "title": "送本节点成员一个订阅，月抛60G流量！（第三波！）",
-      "summary": "RT. 家人们，第一波当天无了，第二波这么温柔了吗，第三波又来了喔！如果下一波（时间不公开喔！）时2-3这两波流量还有，那就不再发新的咯喔！ 当然，壕哥哥姐姐们可随时PM偶用钞能力直接买断专属服务，只服务您一人喔！❤ 好啦废话有点多哈，下面是订阅喔↓↓↓ 这部分内容仅节点成员可见 老规矩，留个赞再走喔！ ↑↑↑神墨？你看不到？那你是没掌握正确的方法喔！ (PS:虽然这么说，大家还是温柔点哈，不要为了用光流量而太暴力喔！)",
-      "published_at": "2026-12-16T14:09:30.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "nodeloc:https://nodeloc.com/t/122636",
-      "source_id": "nodeloc",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_url": "https://nodeloc.com/t/122636",
-      "title": "loc.cc上油管了,還有一萬播放量(我只是看到 發布者不是我)",
-      "summary": "https://www.youtube.com/watch?v=udrA8ycx68k",
-      "published_at": "2026-12-16T23:06:50.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
       ],
       "review_status": "queued"
     },
@@ -3033,6 +2978,74 @@
       "review_status": "queued"
     },
     {
+      "key": "slickdeals:https://slickdeals.net/f/20544120-official-xbox-25th-anniversary-magazine-116-pages-14-99-shipping-at-xbox-gear?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "source_id": "slickdeals",
+      "source_name": "Slickdeals Frontpage",
+      "source_url": "https://slickdeals.net/f/20544120-official-xbox-25th-anniversary-magazine-116-pages-14-99-shipping-at-xbox-gear?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "title": "Xbox: The 25th Anniversary Years of Play Collectible Magazine $15 + S&H",
+      "summary": "The official Xbox 25th Anniversary Magazine is now available directly from Xbox Gear for $14.99. This special collector's edition celebrates 25 years of Xbox history (2001–2026), featuring...",
+      "published_at": "2026-12-17T12:41:50.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "slickdeals:https://slickdeals.net/f/20546577-amazon-grocery-canned-whole-kernel-corn-15-25-oz-0-50-with-s-s-amazon-buy-4-save-more?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "source_id": "slickdeals",
+      "source_name": "Slickdeals Frontpage",
+      "source_url": "https://slickdeals.net/f/20546577-amazon-grocery-canned-whole-kernel-corn-15-25-oz-0-50-with-s-s-amazon-buy-4-save-more?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "title": "15.25-Oz Amazon Grocery Canned Whole Kernel Corn $0.50 or less w/ S&S",
+      "summary": "https://www.amazon.com/Amazon-Fresh-Canned-Whole-Kernel/dp/B0BZJPXBL7/ref=sr_1_1_ffob_sspa?crid=3Q8S... [amazon.com]",
+      "published_at": "2026-12-17T11:57:25.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "slickdeals:https://slickdeals.net/f/20541570-night-gallery-the-complete-series-1970-sd-digital-tv-show-4-99-via-appletv?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "source_id": "slickdeals",
+      "source_name": "Slickdeals Frontpage",
+      "source_url": "https://slickdeals.net/f/20541570-night-gallery-the-complete-series-1970-sd-digital-tv-show-4-99-via-appletv?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "title": "Night Gallery: The Complete Series (1970) (SD Digital TV Show) $5",
+      "summary": "AppleTV For those interested Note, TV show/series are not Movies Anywhere (*MA*) compatible. Available only in SD format [LIST][*]Night Gallery: The Complete Series [apple.com] (1970) (SD...",
+      "published_at": "2026-12-17T10:57:39.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "slickdeals:https://slickdeals.net/f/20527431-15-amz-national-geographic-stem-science-kit-for-kids-age-8-12-with-45-experiments-45-gross-science-experiments?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "source_id": "slickdeals",
+      "source_name": "Slickdeals Frontpage",
+      "source_url": "https://slickdeals.net/f/20527431-15-amz-national-geographic-stem-science-kit-for-kids-age-8-12-with-45-experiments-45-gross-science-experiments?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "title": "National Geographic: Super Gross Chemistry Lab Stem Kit w/ 45 Experiments $15",
+      "summary": "https://www.amazon.com/dp/B08VDDKVL5?lv",
+      "published_at": "2026-12-17T09:58:06.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
       "key": "slickdeals:https://slickdeals.net/f/20543118-apple-tv-30-rock-the-complete-series-25?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
       "source_id": "slickdeals",
       "source_name": "Slickdeals Frontpage",
@@ -3084,23 +3097,6 @@
       "review_status": "queued"
     },
     {
-      "key": "slickdeals:https://slickdeals.net/f/20538132-lego-the-hobbit-pc-steam-1-69?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "source_id": "slickdeals",
-      "source_name": "Slickdeals Frontpage",
-      "source_url": "https://slickdeals.net/f/20538132-lego-the-hobbit-pc-steam-1-69?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "title": "LEGO: The Hobbit (PCDD/Steam Key) $1.70",
-      "summary": "Loaded has *LEGO The Hobbit (PC/Steam) for $1.69* Steam is required. https://www.loaded.com/lego-the-hobbit-pc-cd-key",
-      "published_at": "2026-12-17T08:27:33.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
       "key": "slickdeals:https://slickdeals.net/f/20538771-newsradio-the-complete-series-9-99-at-fandango-at-home?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
       "source_id": "slickdeals",
       "source_name": "Slickdeals Frontpage",
@@ -3135,47 +3131,13 @@
       "review_status": "queued"
     },
     {
-      "key": "slickdeals:https://slickdeals.net/f/20543322-eshop-astroneer-nintendo-switch-digital-2-99?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "source_id": "slickdeals",
-      "source_name": "Slickdeals Frontpage",
-      "source_url": "https://slickdeals.net/f/20543322-eshop-astroneer-nintendo-switch-digital-2-99?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "title": "Astroneer (Nintendo Switch Digital Download) $3",
-      "summary": "Nintendo eShop has *Astroneer (Nintendo Switch Digital) for $2.99* https://www.nintendo.com/us/store...er-switch/",
-      "published_at": "2026-12-17T08:07:35.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "slickdeals:https://slickdeals.net/f/20544411-gold-bond-softening-cashmere-cream-body-lotion-vanilla-dream-scent-24-hour-hydration-with-shea-butter-and-cocoa-butter-14-oz-4-72?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "source_id": "slickdeals",
-      "source_name": "Slickdeals Frontpage",
-      "source_url": "https://slickdeals.net/f/20544411-gold-bond-softening-cashmere-cream-body-lotion-vanilla-dream-scent-24-hour-hydration-with-shea-butter-and-cocoa-butter-14-oz-4-72?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "title": "14-Oz Gold Bond 24-Hour Hydrating Body Lotion (Cherry or Vanilla) $4.75 w/ S&S",
-      "summary": "Gold Bond Softening Cashmere Cream Body Lotion, Vanilla Dream Scent, 24-Hour Hydration with Shea Butter and Cocoa Butter, 14 oz. 3 Discounted Scents: - Vanilla - Cherry Crush - Island Peach...",
-      "published_at": "2026-12-17T06:19:41.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/tonen",
+      "key": "producthunt:https://producthunt.com/products/infino-ai",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/tonen",
-      "title": "Tonen",
-      "summary": "<p> Comments directly on your websites and prototypes </p> <p> <a href=\"https://www.producthunt.com/products/tonen?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364911?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-16T09:16:34.000Z",
+      "source_url": "https://producthunt.com/products/infino-ai",
+      "title": "Infino for OpenSearch",
+      "summary": "<p> OpenSearch at 1/10th the cost. Same APIs, no Lucene </p> <p> <a href=\"https://www.producthunt.com/products/infino-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1360323?app_id=339\">Link</a> </p",
+      "published_at": "2026-12-14T06:30:40.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3186,13 +3148,13 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/asa-calendar",
+      "key": "producthunt:https://producthunt.com/products/ateve",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/asa-calendar",
-      "title": "Asa: Calendar",
-      "summary": "<p> A calm calendar for iCloud, Google and Outlook </p> <p> <a href=\"https://www.producthunt.com/products/asa-calendar?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365023?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-16T10:11:37.000Z",
+      "source_url": "https://producthunt.com/products/ateve",
+      "title": "Ateve",
+      "summary": "<p> Search built for AI Agents for a fraction of the cost of Exa </p> <p> <a href=\"https://www.producthunt.com/products/ateve?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363308?app_id=339\">Link</a",
+      "published_at": "2026-12-15T14:12:03.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3203,13 +3165,13 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/evalrouter-by-kimpton-2",
+      "key": "producthunt:https://producthunt.com/products/perfai-security-for-vibe-coded-apps",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/evalrouter-by-kimpton-2",
-      "title": "EvalRouter by Kimpton",
-      "summary": "<p> One platform to run, compare and automate AI evals </p> <p> <a href=\"https://www.producthunt.com/products/evalrouter-by-kimpton-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363916?app_id=339\"",
-      "published_at": "2026-12-15T20:13:54.000Z",
+      "source_url": "https://producthunt.com/products/perfai-security-for-vibe-coded-apps",
+      "title": "Security Testing for Replit, Claude Code",
+      "summary": "<p> 1-Prompt Security + Fixes for Replit (and other vibe tools) </p> <p> <a href=\"https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/",
+      "published_at": "2026-12-10T17:02:46.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3220,13 +3182,13 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/clueso",
+      "key": "producthunt:https://producthunt.com/products/google-maps-driving-simulator",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/clueso",
-      "title": "Clueso AI",
-      "summary": "<p> Edit any video by chatting </p> <p> <a href=\"https://www.producthunt.com/products/clueso?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365450?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-16T14:23:43.000Z",
+      "source_url": "https://producthunt.com/products/google-maps-driving-simulator",
+      "title": "Google Maps Driving Simulator",
+      "summary": "<p> Drive cars and trains anywhere on Earth in your browser </p> <p> <a href=\"https://www.producthunt.com/products/google-maps-driving-simulator?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366350?",
+      "published_at": "2026-12-17T01:04:35.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3237,30 +3199,13 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/context-dev",
+      "key": "producthunt:https://producthunt.com/products/vibe-buddy",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/context-dev",
-      "title": "Search Everything by Context.dev",
-      "summary": "<p> One API for web, papers, news, people, and companies </p> <p> <a href=\"https://www.producthunt.com/products/context-dev?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366611?app_id=339\">Link</a> ",
-      "published_at": "2026-12-17T05:10:39.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/hermes-4",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/hermes-4",
-      "title": "Hermes Mobile",
-      "summary": "<p> The official Hermes Agent app for iOS and Android </p> <p> <a href=\"https://www.producthunt.com/products/hermes-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366436?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-17T02:43:15.000Z",
+      "source_url": "https://producthunt.com/products/vibe-buddy",
+      "title": "Vibe Buddy",
+      "summary": "<p> The desk robot that keeps an eye on your AI </p> <p> <a href=\"https://www.producthunt.com/products/vibe-buddy?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1356803?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-12T00:51:14.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3288,13 +3233,115 @@
       "review_status": "queued"
     },
     {
+      "key": "producthunt:https://producthunt.com/products/vocci",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/vocci",
+      "title": "Vocci",
+      "summary": "<p> Turn conversations into tasks for Claude or Codex </p> <p> <a href=\"https://www.producthunt.com/products/vocci?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364391?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-16T03:22:52.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/clueso",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/clueso",
+      "title": "Clueso AI",
+      "summary": "<p> Edit any video by chatting </p> <p> <a href=\"https://www.producthunt.com/products/clueso?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365450?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-16T14:23:43.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/zplayer",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/zplayer",
+      "title": "ZPLAYER",
+      "summary": "<p> Zune HD-inspired Spotify player for Windows, Android and TV </p> <p> <a href=\"https://www.producthunt.com/products/zplayer?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365541?app_id=339\">Link</",
+      "published_at": "2026-12-16T15:28:29.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/metergraph",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/metergraph",
+      "title": "Metergraph Fine Tuned Models",
+      "summary": "<p> Fine-tune open-weight models on your production traces </p> <p> <a href=\"https://www.producthunt.com/products/metergraph?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366370?app_id=339\">Link</a>",
+      "published_at": "2026-12-17T01:31:27.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/asa-calendar",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/asa-calendar",
+      "title": "Asa: Calendar",
+      "summary": "<p> A calm calendar for iCloud, Google and Outlook </p> <p> <a href=\"https://www.producthunt.com/products/asa-calendar?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365023?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-16T10:11:37.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/infercloud",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/infercloud",
+      "title": "InferCloud",
+      "summary": "<p> Provisioning and connecting local AI inference </p> <p> <a href=\"https://www.producthunt.com/products/infercloud?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365737?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-16T17:16:09.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
       "key": "producthunt:https://producthunt.com/products/google",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
       "source_url": "https://producthunt.com/products/google",
-      "title": "Gemini Live 1 & Gemini Live Duplex 1",
-      "summary": "<p> Real-time AI that sees, listens and speaks simultaneously </p> <p> <a href=\"https://www.producthunt.com/products/google?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366819?app_id=339\">Link</a> ",
-      "published_at": "2026-12-17T07:15:33.000Z",
+      "title": "Google Lyria 4",
+      "summary": "<p> Make, edit and remix songs with stems and a song plan </p> <p> <a href=\"https://www.producthunt.com/products/google?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363736?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-15T18:02:16.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3339,109 +3386,6 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/mailspring",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/mailspring",
-      "title": "Mailspring 2.0",
-      "summary": "<p> An email client you can reshape with a sentence </p> <p> <a href=\"https://www.producthunt.com/products/mailspring?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365673?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-16T16:40:35.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号",
-        "内容更像资讯、问答、测评或普通软件更新"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/google-maps-driving-simulator",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/google-maps-driving-simulator",
-      "title": "Google Maps Driving Simulator",
-      "summary": "<p> Drive cars and trains anywhere on Earth in your browser </p> <p> <a href=\"https://www.producthunt.com/products/google-maps-driving-simulator?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366350?",
-      "published_at": "2026-12-17T01:04:35.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/perfai-security-for-vibe-coded-apps",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/perfai-security-for-vibe-coded-apps",
-      "title": "Perfai Security for Replit Apps",
-      "summary": "<p> 1-Prompt Pentesting for Replit (and other vibe tools) </p> <p> <a href=\"https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1354",
-      "published_at": "2026-12-10T17:02:46.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/maptera",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/maptera",
-      "title": "Maptera",
-      "summary": "<p> A map of places chosen by people you trust </p> <p> <a href=\"https://www.producthunt.com/products/maptera?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363289?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-15T14:01:46.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/infercloud",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/infercloud",
-      "title": "InferCloud",
-      "summary": "<p> Provisioning and connecting local AI inference </p> <p> <a href=\"https://www.producthunt.com/products/infercloud?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365737?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-16T17:16:09.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/vocci",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/vocci",
-      "title": "Vocci",
-      "summary": "<p> Turn conversations into tasks for Claude or Codex </p> <p> <a href=\"https://www.producthunt.com/products/vocci?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364391?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-16T03:22:52.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
       "key": "producthunt:https://producthunt.com/products/dune-4",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
@@ -3449,108 +3393,6 @@
       "title": "Aina Ring",
       "summary": "<p> AI ring that knows what you need. Control apps, agents, Mac. </p> <p> <a href=\"https://www.producthunt.com/products/dune-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364719?app_id=339\">Link</",
       "published_at": "2026-12-16T07:36:15.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/metergraph",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/metergraph",
-      "title": "Metergraph Fine Tuned Models",
-      "summary": "<p> Fine-tune open-weight models on your production traces </p> <p> <a href=\"https://www.producthunt.com/products/metergraph?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366370?app_id=339\">Link</a>",
-      "published_at": "2026-12-17T01:31:27.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/infino-ai",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/infino-ai",
-      "title": "Infino for OpenSearch",
-      "summary": "<p> OpenSearch at 1/10th the cost. Same APIs, no Lucene </p> <p> <a href=\"https://www.producthunt.com/products/infino-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1360323?app_id=339\">Link</a> </p",
-      "published_at": "2026-12-14T06:30:40.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/zplayer",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/zplayer",
-      "title": "ZPLAYER",
-      "summary": "<p> Zune HD-inspired Spotify player for Windows, Android and TV </p> <p> <a href=\"https://www.producthunt.com/products/zplayer?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365541?app_id=339\">Link</",
-      "published_at": "2026-12-16T15:28:29.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/madiroom-studio",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/madiroom-studio",
-      "title": "Madiroom Studio",
-      "summary": "<p> AI multitrack MIDI studio for DAWs, Synth V & Suno Cover </p> <p> <a href=\"https://www.producthunt.com/products/madiroom-studio?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1355196?app_id=339\">L",
-      "published_at": "2026-12-11T03:48:42.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/vibe-buddy",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/vibe-buddy",
-      "title": "Vibe Buddy",
-      "summary": "<p> The desk robot that keeps an eye on your AI </p> <p> <a href=\"https://www.producthunt.com/products/vibe-buddy?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1356803?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-12T00:51:14.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/keyplar",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/keyplar",
-      "title": "Keyplar",
-      "summary": "<p> License keys, downloads & a customer portal for Stripe </p> <p> <a href=\"https://www.producthunt.com/products/keyplar?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1359360?app_id=339\">Link</a> </",
-      "published_at": "2026-12-13T15:14:41.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3579,13 +3421,133 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/ateve",
+      "key": "producthunt:https://producthunt.com/products/mailspring",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/ateve",
-      "title": "Ateve",
-      "summary": "<p> Search built for AI Agents for a fraction of the cost of Exa </p> <p> <a href=\"https://www.producthunt.com/products/ateve?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363308?app_id=339\">Link</a",
-      "published_at": "2026-12-15T14:12:03.000Z",
+      "source_url": "https://producthunt.com/products/mailspring",
+      "title": "Mailspring 2.0",
+      "summary": "<p> An email client you can reshape with a sentence </p> <p> <a href=\"https://www.producthunt.com/products/mailspring?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365673?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-16T16:40:35.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号",
+        "内容更像资讯、问答、测评或普通软件更新"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/evalrouter-by-kimpton-2",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/evalrouter-by-kimpton-2",
+      "title": "EvalRouter by Kimpton",
+      "summary": "<p> One platform to run, compare and automate AI evals </p> <p> <a href=\"https://www.producthunt.com/products/evalrouter-by-kimpton-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363916?app_id=339\"",
+      "published_at": "2026-12-15T20:13:54.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/hermes-4",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/hermes-4",
+      "title": "Hermes Mobile",
+      "summary": "<p> The official Hermes Agent app for iOS and Android </p> <p> <a href=\"https://www.producthunt.com/products/hermes-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366436?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-17T02:43:15.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/context-dev",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/context-dev",
+      "title": "Search Everything by Context.dev",
+      "summary": "<p> One API for web, papers, news, people, and companies </p> <p> <a href=\"https://www.producthunt.com/products/context-dev?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366611?app_id=339\">Link</a> ",
+      "published_at": "2026-12-17T05:10:39.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/tonen",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/tonen",
+      "title": "Tonen",
+      "summary": "<p> Comments directly on your websites and prototypes </p> <p> <a href=\"https://www.producthunt.com/products/tonen?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364911?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-16T09:16:34.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/keyplar",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/keyplar",
+      "title": "Keyplar",
+      "summary": "<p> License keys, downloads & a customer portal for Stripe </p> <p> <a href=\"https://www.producthunt.com/products/keyplar?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1359360?app_id=339\">Link</a> </",
+      "published_at": "2026-12-13T15:14:41.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/madiroom-studio",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/madiroom-studio",
+      "title": "Madiroom Studio",
+      "summary": "<p> AI multitrack MIDI studio for DAWs, Synth V & Suno Cover </p> <p> <a href=\"https://www.producthunt.com/products/madiroom-studio?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1355196?app_id=339\">L",
+      "published_at": "2026-12-11T03:48:42.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/maptera",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/maptera",
+      "title": "Maptera",
+      "summary": "<p> A map of places chosen by people you trust </p> <p> <a href=\"https://www.producthunt.com/products/maptera?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363289?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-15T14:01:46.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3613,6 +3575,23 @@
       "review_status": "queued"
     },
     {
+      "key": "producthunt:https://producthunt.com/products/willow-voice",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/willow-voice",
+      "title": "Willow Notetaker",
+      "summary": "<p> Take meeting notes without inviting a bot </p> <p> <a href=\"https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364381?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-16T03:12:05.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
       "key": "producthunt:https://producthunt.com/products/kea-by-heard-labs",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
@@ -3630,13 +3609,81 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/willow-voice",
+      "key": "producthunt:https://producthunt.com/products/viewtower-ai",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/willow-voice",
-      "title": "Willow Notetaker",
-      "summary": "<p> Take meeting notes without inviting a bot </p> <p> <a href=\"https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364381?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-16T03:12:05.000Z",
+      "source_url": "https://producthunt.com/products/viewtower-ai",
+      "title": "viewtower.ai",
+      "summary": "<p> Manage and Sync AI Agent Skills across your team and agents. </p> <p> <a href=\"https://www.producthunt.com/products/viewtower-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1361399?app_id=339\">",
+      "published_at": "2026-12-14T16:13:36.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/aws",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/aws",
+      "title": "AWS Amplify",
+      "summary": "<p> Fast Hosting, Postgres, and auth for web apps on AWS. </p> <p> <a href=\"https://www.producthunt.com/products/aws?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1362285?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-15T04:33:11.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/geekflare-api",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/geekflare-api",
+      "title": "Geekflare Crawl API",
+      "summary": "<p> Crawl a whole website into Markdown with one API call </p> <p> <a href=\"https://www.producthunt.com/products/geekflare-api?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363145?app_id=339\">Link</",
+      "published_at": "2026-12-15T12:54:34.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/freesolo-gym",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/freesolo-gym",
+      "title": "Freesolo Gym",
+      "summary": "<p> Turn your AI product into a model you own </p> <p> <a href=\"https://www.producthunt.com/products/freesolo-gym?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1357421?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-12T10:53:46.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "producthunt:https://producthunt.com/products/blip-ai-for-linux",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt",
+      "source_url": "https://producthunt.com/products/blip-ai-for-linux",
+      "title": "Blip AI for Linux",
+      "summary": "<p> Speech-to-text that works in every Linux app </p> <p> <a href=\"https://www.producthunt.com/products/blip-ai-for-linux?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1354874?app_id=339\">Link</a> </",
+      "published_at": "2026-12-10T21:19:35.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3665,13 +3712,13 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/insta-360",
+      "key": "producthunt:https://producthunt.com/products/captable-by-lovie",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/insta-360",
-      "title": "Insta360 Toast",
-      "summary": "<p> A tiny color E Ink photo frame you can update from anywhere </p> <p> <a href=\"https://www.producthunt.com/products/insta-360?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364487?app_id=339\">Link",
-      "published_at": "2026-12-16T05:07:47.000Z",
+      "source_url": "https://producthunt.com/products/captable-by-lovie",
+      "title": "Cap Table by Lovie",
+      "summary": "<p> Your cap table, MCP first. Built from the SAFEs you signed. </p> <p> <a href=\"https://www.producthunt.com/products/captable-by-lovie?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1358116?app_id=3",
+      "published_at": "2026-12-12T20:06:03.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3682,132 +3729,13 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/aws",
+      "key": "producthunt:https://producthunt.com/products/motionmallow",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/aws",
-      "title": "AWS Amplify",
-      "summary": "<p> Fast Hosting, Postgres, and auth for web apps on AWS. </p> <p> <a href=\"https://www.producthunt.com/products/aws?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1362285?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-15T04:33:11.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/validere",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/validere",
-      "title": "Validere",
-      "summary": "<p> Environmental Operations Software </p> <p> <a href=\"https://www.producthunt.com/products/validere?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363387?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-15T15:01:27.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/geekflare-api",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/geekflare-api",
-      "title": "Geekflare Crawl API",
-      "summary": "<p> Crawl a whole website into Markdown with one API call </p> <p> <a href=\"https://www.producthunt.com/products/geekflare-api?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363145?app_id=339\">Link</",
-      "published_at": "2026-12-15T12:54:34.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/zots",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/zots",
-      "title": "Zots",
-      "summary": "<p> The agent-to-agent layer for your coding agents </p> <p> <a href=\"https://www.producthunt.com/products/zots?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1360534?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-14T08:23:57.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/viewtower-ai",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/viewtower-ai",
-      "title": "viewtower.ai",
-      "summary": "<p> Manage and Sync AI Agent Skills across your team and agents. </p> <p> <a href=\"https://www.producthunt.com/products/viewtower-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1361399?app_id=339\">",
-      "published_at": "2026-12-14T16:13:36.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/ridemypark",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/ridemypark",
-      "title": "RideMyPark",
-      "summary": "<p> Find skateparks, street spots and pump tracks near you </p> <p> <a href=\"https://www.producthunt.com/products/ridemypark?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1354921?app_id=339\">Link</a>",
-      "published_at": "2026-12-10T22:18:51.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/freesolo-gym",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/freesolo-gym",
-      "title": "Freesolo Gym",
-      "summary": "<p> Turn your AI product into a model you own </p> <p> <a href=\"https://www.producthunt.com/products/freesolo-gym?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1357421?app_id=339\">Link</a> </p>",
-      "published_at": "2026-12-12T10:53:46.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "producthunt:https://producthunt.com/products/opendive-2",
-      "source_id": "producthunt",
-      "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/opendive-2",
-      "title": "Opendive",
-      "summary": "<p> Open-source Skydive alternative for Windows and macOS </p> <p> <a href=\"https://www.producthunt.com/products/opendive-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364459?app_id=339\">Link</a> ",
-      "published_at": "2026-12-16T04:42:39.000Z",
+      "source_url": "https://producthunt.com/products/motionmallow",
+      "title": "Motionmallow",
+      "summary": "<p> The video editor for people who hate editing </p> <p> <a href=\"https://www.producthunt.com/products/motionmallow?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1356564?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-11T19:33:04.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3835,13 +3763,13 @@
       "review_status": "queued"
     },
     {
-      "key": "producthunt:https://producthunt.com/products/blip-ai-for-linux",
+      "key": "producthunt:https://producthunt.com/products/clypy",
       "source_id": "producthunt",
       "source_name": "Product Hunt",
-      "source_url": "https://producthunt.com/products/blip-ai-for-linux",
-      "title": "Blip AI for Linux",
-      "summary": "<p> Speech-to-text that works in every Linux app </p> <p> <a href=\"https://www.producthunt.com/products/blip-ai-for-linux?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1354874?app_id=339\">Link</a> </",
-      "published_at": "2026-12-10T21:19:35.000Z",
+      "source_url": "https://producthunt.com/products/clypy",
+      "title": "Clypy Teams",
+      "summary": "<p> Saved replies for your whole team, on every device </p> <p> <a href=\"https://www.producthunt.com/products/clypy?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364586?app_id=339\">Link</a> </p>",
+      "published_at": "2026-12-16T06:20:19.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3873,60 +3801,9 @@
       "source_id": "telegram_freegames",
       "source_name": "Telegram 免费游戏情报",
       "source_url": "https://t.me/freegamesnews/13784",
-      "title": "[STOVE] (Game) 우리들의 4분 33초 & Infinite Road & Tasty Love + DLC If - Hangout with Meeyoung & Scenario pack 🏷️ Previously Given｜Until 2027 Jan 03 14:59 UTC https://store.onstove.com/",
-      "summary": "[STOVE] (Game) 우리들의 4분 33초 & Infinite Road & Tasty Love + DLC If - Hangout with Meeyoung & Scenario pack 🏷️ Previously Given｜Until 2027 Jan 03 14:59 UTC https://store.onstove.com/en/games/4343 https://store.onstove.com/en/games/104137 https://store.onstove.com/en/games/994 https://store.onstove.com/en/games/3042 https",
+      "title": "[STOVE] (Game) 우리들의 4분 33초 & Infinite Road & Tasty Love + DLC If - Hangout with Meeyoung & Scenario pack 🏷️ Previously Given｜ 🆕 Infinity Road｜Until 2027 Jan 03 14:59 UTC https://",
+      "summary": "[STOVE] (Game) 우리들의 4분 33초 & Infinite Road & Tasty Love + DLC If - Hangout with Meeyoung & Scenario pack 🏷️ Previously Given｜ 🆕 Infinity Road｜Until 2027 Jan 03 14:59 UTC https://store.onstove.com/en/games/4343 https://store.onstove.com/en/games/104137 https://store.onstove.com/en/games/994 https://store.onstove.com/e",
       "published_at": "2026-12-17T07:30:26.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "telegram_cn_deals:https://t.me/zaihuapd/45820",
-      "source_id": "telegram_cn_deals",
-      "source_name": "Telegram 中文科技与羊毛",
-      "source_url": "https://t.me/zaihuapd/45820",
-      "title": "Bybit 第三方支付处理商 Thredd 发生安全事件，部分 Bybit Card 用户个人信息泄露 Bybit 今日向受影响用户发送邮件称，为 Bybit Card 计划提供支持的第三方支付处理商之一 Thredd 发生安全事件，其系统中的个人信息遭到未经授权的访问，导致部分当前或此前持有 Bybit Card 用户的个人信息泄露。不同用户受影响的具体信",
-      "summary": "Bybit 第三方支付处理商 Thredd 发生安全事件，部分 Bybit Card 用户个人信息泄露 Bybit 今日向受影响用户发送邮件称，为 Bybit Card 计划提供支持的第三方支付处理商之一 Thredd 发生安全事件，其系统中的个人信息遭到未经授权的访问，导致部分当前或此前持有 Bybit Card 用户的个人信息泄露。不同用户受影响的具体信息项存在差异，涉及姓名、实体卡寄送地址、邮箱或手机号等。 Bybit 表示，此次事件仅影响通过 Thredd 提供的部分 Bybit Card 服务，Thredd 系统与 Bybit 核心账户和资产托管基础设施相互独立，账户密码、用户 ID、交易记录和账户余额信息从未与 Thre",
-      "published_at": "2026-12-16T17:51:35.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "telegram_cn_deals:https://t.me/zaihuapd/45821",
-      "source_id": "telegram_cn_deals",
-      "source_name": "Telegram 中文科技与羊毛",
-      "source_url": "https://t.me/zaihuapd/45821",
-      "title": "中国科研团队刷新超导转变温度纪录，两项成果同期登《自然》 近日，吉林大学物理学院刘广韬和黄晓丽两个团队在氢基超导领域取得进展，分别独立观测到 270K 及以上超导转变，刷新此前纪录，两篇独立论文同期发表于《自然》。 基于马琰铭院士设计思路与刘寒雨教授的理论预测，刘广韬团队在高压下制备出笼型富氢化合物 LaSc₂H₂₄，在十余组样品中重复观测到 270K 以上",
-      "summary": "中国科研团队刷新超导转变温度纪录，两项成果同期登《自然》 近日，吉林大学物理学院刘广韬和黄晓丽两个团队在氢基超导领域取得进展，分别独立观测到 270K 及以上超导转变，刷新此前纪录，两篇独立论文同期发表于《自然》。 基于马琰铭院士设计思路与刘寒雨教授的理论预测，刘广韬团队在高压下制备出笼型富氢化合物 LaSc₂H₂₄，在十余组样品中重复观测到 270K 以上超导转变。黄晓丽团队则证实立方结构 La-Sc-H 体系在高压下同样实现 270K 及以上超导转变，并通过氢氘同位素替换（转变温度降低约 72K）验证了氢原子振动的关键作用，为探索更高温超导材料提供新思路。 新华社 🌸 科技圈 · 茶馆 · 投稿",
-      "published_at": "2026-12-17T00:46:53.000Z",
-      "expires_at": null,
-      "relevance_score": 0,
-      "risk_score": 0,
-      "risk_flags": [],
-      "reasons": [
-        "未发现明确的免费、折扣、返现或赠送信号"
-      ],
-      "review_status": "queued"
-    },
-    {
-      "key": "telegram_cn_deals:https://t.me/zaihuapd/45822",
-      "source_id": "telegram_cn_deals",
-      "source_name": "Telegram 中文科技与羊毛",
-      "source_url": "https://t.me/zaihuapd/45822",
-      "title": "SpaceX 拟与博通开发自有 AI 芯片，或降低对英伟达依赖 SpaceX 正与博通开发一款 AI 芯片，知情人士称，此举或降低其对英伟达的依赖。该芯片计划最早于 2028 年中期投产，但芯片设计可能要到 2029 年才能准备好投入制造。芯片将用于 SpaceX 在地球上的数据中心，制造拟交由台积电代工，计划不包括使用特斯拉与 SpaceX 在建的得州芯片",
-      "summary": "SpaceX 拟与博通开发自有 AI 芯片，或降低对英伟达依赖 SpaceX 正与博通开发一款 AI 芯片，知情人士称，此举或降低其对英伟达的依赖。该芯片计划最早于 2028 年中期投产，但芯片设计可能要到 2029 年才能准备好投入制造。芯片将用于 SpaceX 在地球上的数据中心，制造拟交由台积电代工，计划不包括使用特斯拉与 SpaceX 在建的得州芯片厂 Terafab。上述计划仍处早期阶段，可能发生变化。 The Business Times 更新： 马斯克否认了 。 🌸 科技圈 · 茶馆 · 投稿",
-      "published_at": "2026-12-17T01:08:14.000Z",
       "expires_at": null,
       "relevance_score": 0,
       "risk_score": 0,
@@ -3941,8 +3818,8 @@
       "source_id": "telegram_cn_deals",
       "source_name": "Telegram 中文科技与羊毛",
       "source_url": "https://t.me/zaihuapd/45823",
-      "title": "Google 推出网络安全模型 Gemini Titanium Google 推出前沿网络安全模型 Gemini Titanium，称其在网络防御方面具备业界领先性能。该模型通过 Fairwind Program 新增的 Fairwind Beacon 层级，向经过额外审查的获批合作伙伴开放。 Google 表示，Titanium 已开始在部分内部团队部署，",
-      "summary": "Google 推出网络安全模型 Gemini Titanium Google 推出前沿网络安全模型 Gemini Titanium，称其在网络防御方面具备业界领先性能。该模型通过 Fairwind Program 新增的 Fairwind Beacon 层级，向经过额外审查的获批合作伙伴开放。 Google 表示，Titanium 已开始在部分内部团队部署，并与 Wiz、Mandiant 及 Google 安全运营团队等开展测试。早期测试中，五组安全研究人员在 48 小时内用它发现并报告了 100 多个零日漏洞，相关发现正按负责任披露流程处理。 Google 🌸 科技圈 · 茶馆 · 投稿",
+      "title": "🤖 Google 推出网络安全模型 Gemini Titanium Google 推出前沿网络安全模型 Gemini Titanium，称其在网络防御方面具备业界领先性能。该模型通过 Fairwind Program 新增的 Fairwind Beacon 层级，向经过额外审查的获批合作伙伴开放。 Google 表示，Titanium 已开始在部分内部团队",
+      "summary": "🤖 Google 推出网络安全模型 Gemini Titanium Google 推出前沿网络安全模型 Gemini Titanium，称其在网络防御方面具备业界领先性能。该模型通过 Fairwind Program 新增的 Fairwind Beacon 层级，向经过额外审查的获批合作伙伴开放。 Google 表示，Titanium 已开始在部分内部团队部署，并与 Wiz、Mandiant 及 Google 安全运营团队等开展测试。早期测试中，五组安全研究人员在 48 小时内用它发现并报告了 100 多个零日漏洞，相关发现正按负责任披露流程处理。 Google 🌸 科技圈 · 茶馆 · 投稿",
       "published_at": "2026-12-17T01:38:14.000Z",
       "expires_at": null,
       "relevance_score": 0,
@@ -3995,8 +3872,8 @@
       "source_id": "telegram_cn_deals",
       "source_name": "Telegram 中文科技与羊毛",
       "source_url": "https://t.me/zaihuapd/45826",
-      "title": "DeepSeek 语音通话功能开放 via Lucy 🌸 科技圈 · 茶馆 · 投稿",
-      "summary": "DeepSeek 语音通话功能开放 via Lucy 🌸 科技圈 · 茶馆 · 投稿",
+      "title": "🤖 DeepSeek 语音通话功能开放 via Lucy 🌸 科技圈 · 茶馆 · 投稿",
+      "summary": "🤖 DeepSeek 语音通话功能开放 via Lucy 🌸 科技圈 · 茶馆 · 投稿",
       "published_at": "2026-12-17T02:53:44.000Z",
       "expires_at": null,
       "relevance_score": 0,
@@ -4081,8 +3958,8 @@
       "source_id": "telegram_cn_deals",
       "source_name": "Telegram 中文科技与羊毛",
       "source_url": "https://t.me/zaihuapd/45833",
-      "title": "苹果缩减 Vision Pro 销售，美国 99% 门店无法网购自提 彭博新闻 12 月 16 日查阅发现，苹果已缩减 Vision Pro 头显销售，该产品在美国 99%的零售门店不再支持线上下单、到店自提。 Vision Pro 起售价 3699 美元，按存储容量最高 4199 美元，距离上市不到三年。 彭博社 🌸 科技圈 · 茶馆 · 投稿",
-      "summary": "苹果缩减 Vision Pro 销售，美国 99% 门店无法网购自提 彭博新闻 12 月 16 日查阅发现，苹果已缩减 Vision Pro 头显销售，该产品在美国 99%的零售门店不再支持线上下单、到店自提。 Vision Pro 起售价 3699 美元，按存储容量最高 4199 美元，距离上市不到三年。 彭博社 🌸 科技圈 · 茶馆 · 投稿",
+      "title": "🍎 苹果缩减 Vision Pro 销售，美国 99% 门店无法网购自提 彭博新闻 12 月 16 日查阅发现，苹果已缩减 Vision Pro 头显销售，该产品在美国 99%的零售门店不再支持线上下单、到店自提。 Vision Pro 起售价 3699 美元，按存储容量最高 4199 美元，距离上市不到三年。 彭博社 🌸 科技圈 · 茶馆 · 投稿",
+      "summary": "🍎 苹果缩减 Vision Pro 销售，美国 99% 门店无法网购自提 彭博新闻 12 月 16 日查阅发现，苹果已缩减 Vision Pro 头显销售，该产品在美国 99%的零售门店不再支持线上下单、到店自提。 Vision Pro 起售价 3699 美元，按存储容量最高 4199 美元，距离上市不到三年。 彭博社 🌸 科技圈 · 茶馆 · 投稿",
       "published_at": "2026-12-17T06:27:14.000Z",
       "expires_at": null,
       "relevance_score": 0,
@@ -4132,8 +4009,8 @@
       "source_id": "telegram_cn_deals",
       "source_name": "Telegram 中文科技与羊毛",
       "source_url": "https://t.me/zaihuapd/45836",
-      "title": "腾讯混元发布混元图像 3.5，面向专业视觉设计 腾讯混元发布专业级生图模型混元图像 3.5（Hy Image3.5），支持文生图、图生图、最高 2K 分辨率及多轮连续编辑。新增透明生成、组图生成、视觉指代三项能力，面向商业海报、剧集分镜、UI 设计及游戏视觉等场景。 腾讯内部盲测显示，正式版较 preview 综合能力提升超过 30%，中文文生图、中文图生图",
-      "summary": "腾讯混元发布混元图像 3.5，面向专业视觉设计 腾讯混元发布专业级生图模型混元图像 3.5（Hy Image3.5），支持文生图、图生图、最高 2K 分辨率及多轮连续编辑。新增透明生成、组图生成、视觉指代三项能力，面向商业海报、剧集分镜、UI 设计及游戏视觉等场景。 腾讯内部盲测显示，正式版较 preview 综合能力提升超过 30%，中文文生图、中文图生图、多轮一致性分别提升 20%、27% 和近 50%。模型已上线元宝、WorkBuddy 等应用，腾讯云 API 2K 图像价格为 0.20 元/张。 腾讯混元 🌸 科技圈 · 茶馆 · 投稿",
+      "title": "🤖 腾讯混元发布混元图像 3.5，面向专业视觉设计 腾讯混元发布专业级生图模型混元图像 3.5（Hy Image3.5），支持文生图、图生图、最高 2K 分辨率及多轮连续编辑。新增透明生成、组图生成、视觉指代三项能力，面向商业海报、剧集分镜、UI 设计及游戏视觉等场景。 腾讯内部盲测显示，正式版较 preview 综合能力提升超过 30%，中文文生图、中文",
+      "summary": "🤖 腾讯混元发布混元图像 3.5，面向专业视觉设计 腾讯混元发布专业级生图模型混元图像 3.5（Hy Image3.5），支持文生图、图生图、最高 2K 分辨率及多轮连续编辑。新增透明生成、组图生成、视觉指代三项能力，面向商业海报、剧集分镜、UI 设计及游戏视觉等场景。 腾讯内部盲测显示，正式版较 preview 综合能力提升超过 30%，中文文生图、中文图生图、多轮一致性分别提升 20%、27% 和近 50%。模型已上线元宝、WorkBuddy 等应用，腾讯云 API 2K 图像价格为 0.20 元/张。 腾讯混元 🌸 科技圈 · 茶馆 · 投稿",
       "published_at": "2026-12-17T08:59:41.000Z",
       "expires_at": null,
       "relevance_score": 0,
@@ -4150,8 +4027,8 @@
       "source_id": "telegram_cn_deals",
       "source_name": "Telegram 中文科技与羊毛",
       "source_url": "https://t.me/zaihuapd/45837",
-      "title": "谷歌搜索翻页要登录？不登不让你看更多 2026 年 12 月，谷歌正小范围测试新的真人验证方式：用户翻过搜索结果前几页后，不再弹验证码，而是弹出「登录以继续」，要求登录谷歌账号才能看更多结果。 提示语写明「登录验证你是真人并查看更多结果」。触发点只在翻页之后，前几页结果照常能看。此前谷歌遇到疑似机器人访问一直用验证码拦人，这次直接换成账号登录。测试目前仅限部",
-      "summary": "谷歌搜索翻页要登录？不登不让你看更多 2026 年 12 月，谷歌正小范围测试新的真人验证方式：用户翻过搜索结果前几页后，不再弹验证码，而是弹出「登录以继续」，要求登录谷歌账号才能看更多结果。 提示语写明「登录验证你是真人并查看更多结果」。触发点只在翻页之后，前几页结果照常能看。此前谷歌遇到疑似机器人访问一直用验证码拦人，这次直接换成账号登录。测试目前仅限部分用户，Chrome 无痕模式下已有人实测撞上这一提示；若大面积铺开，SEO 排名监测工具和搜索结果抓取服务将首当其冲。 Search Engine Land | Search Engine Roundtable 🌸 科技圈 · 茶馆 · 投稿",
+      "title": "📱 谷歌搜索翻页要登录？不登不让你看更多 2026 年 12 月，谷歌正小范围测试新的真人验证方式：用户翻过搜索结果前几页后，不再弹验证码，而是弹出「登录以继续」，要求登录谷歌账号才能看更多结果。 提示语写明「登录验证你是真人并查看更多结果」。触发点只在翻页之后，前几页结果照常能看。此前谷歌遇到疑似机器人访问一直用验证码拦人，这次直接换成账号登录。测试目前",
+      "summary": "📱 谷歌搜索翻页要登录？不登不让你看更多 2026 年 12 月，谷歌正小范围测试新的真人验证方式：用户翻过搜索结果前几页后，不再弹验证码，而是弹出「登录以继续」，要求登录谷歌账号才能看更多结果。 提示语写明「登录验证你是真人并查看更多结果」。触发点只在翻页之后，前几页结果照常能看。此前谷歌遇到疑似机器人访问一直用验证码拦人，这次直接换成账号登录。测试目前仅限部分用户，Chrome 无痕模式下已有人实测撞上这一提示；若大面积铺开，SEO 排名监测工具和搜索结果抓取服务将首当其冲。 Search Engine Land | Search Engine Roundtable 🌸 科技圈 · 茶馆 · 投稿",
       "published_at": "2026-12-17T09:29:41.000Z",
       "expires_at": null,
       "relevance_score": 0,
@@ -4177,6 +4054,58 @@
       "reasons": [
         "未发现明确的免费、折扣、返现或赠送信号",
         "内容更像资讯、问答、测评或普通软件更新"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "telegram_cn_deals:https://t.me/zaihuapd/45840",
+      "source_id": "telegram_cn_deals",
+      "source_name": "Telegram 中文科技与羊毛",
+      "source_url": "https://t.me/zaihuapd/45840",
+      "title": "IDC 报告称阿里以 47.6% 营收份额居中国 AI 编程市场第一，超第二至第五名总和 IDC 7 月 16 日发布的报告称，阿里巴巴以 47.6%的营收份额位居 2025 年中国 AI 编程市场第一，超过第二至第五名的总和。智谱 CodeGeeX、商汤科技 Raccoon、腾讯 CodeBuddy 和百度 Comate 分列二至五位，份额为 11.5%、",
+      "summary": "IDC 报告称阿里以 47.6% 营收份额居中国 AI 编程市场第一，超第二至第五名总和 IDC 7 月 16 日发布的报告称，阿里巴巴以 47.6%的营收份额位居 2025 年中国 AI 编程市场第一，超过第二至第五名的总和。智谱 CodeGeeX、商汤科技 Raccoon、腾讯 CodeBuddy 和百度 Comate 分列二至五位，份额为 11.5%、10.5%、6.9%和 6.0%。 报告称，2025 年该市场规模为 3.99 亿元人民币，预计 2026 年底增至 11.73 亿元。 搜狐网 🌸 科技圈 · 茶馆 · 投稿",
+      "published_at": "2026-12-17T12:16:40.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号",
+        "内容更像资讯、问答、测评或普通软件更新"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "telegram_cn_deals:https://t.me/zaihuapd/45841",
+      "source_id": "telegram_cn_deals",
+      "source_name": "Telegram 中文科技与羊毛",
+      "source_url": "https://t.me/zaihuapd/45841",
+      "title": "总台发布 2027 年春晚主题“绵绵吉祥 喜气洋洋”和主标识“绵绵吉祥纹” 中央广播电视总台 12 月 17 日发布《2027 年春节联欢晚会》主题和主标识，羊年春晚主题为“绵绵吉祥 喜气洋洋”。 总台称，主标识“绵绵吉祥纹”取羊角扶摇之姿，由三只羊角纹样环环相接组成，呼应“三阳开泰”。总台说，春晚将在除夕夜与全球受众见面。 央视新闻 🌸 科技圈· 茶馆 ",
+      "summary": "总台发布 2027 年春晚主题“绵绵吉祥 喜气洋洋”和主标识“绵绵吉祥纹” 中央广播电视总台 12 月 17 日发布《2027 年春节联欢晚会》主题和主标识，羊年春晚主题为“绵绵吉祥 喜气洋洋”。 总台称，主标识“绵绵吉祥纹”取羊角扶摇之姿，由三只羊角纹样环环相接组成，呼应“三阳开泰”。总台说，春晚将在除夕夜与全球受众见面。 央视新闻 🌸 科技圈· 茶馆 · 投稿",
+      "published_at": "2026-12-17T12:30:48.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
+      ],
+      "review_status": "queued"
+    },
+    {
+      "key": "telegram_cn_deals:https://t.me/zaihuapd/45842",
+      "source_id": "telegram_cn_deals",
+      "source_name": "Telegram 中文科技与羊毛",
+      "source_url": "https://t.me/zaihuapd/45842",
+      "title": "甘肃天水幼儿园铅中毒案宣判 10 月 16 日，兰州市中级人民法院一审公开宣判甘肃天水麦积区褐石培心幼儿园铅中毒案，6 名被告人因生产、销售有毒、有害食品罪获刑。 实际负责人李慧芳被判无期徒刑，执行园长朱敬琳获刑 15 年，4 名后厨工作人员分别被判 6 年至 8 年，并处罚金。 央视新闻 🌸 科技圈· 茶馆 · 投稿",
+      "summary": "甘肃天水幼儿园铅中毒案宣判 10 月 16 日，兰州市中级人民法院一审公开宣判甘肃天水麦积区褐石培心幼儿园铅中毒案，6 名被告人因生产、销售有毒、有害食品罪获刑。 实际负责人李慧芳被判无期徒刑，执行园长朱敬琳获刑 15 年，4 名后厨工作人员分别被判 6 年至 8 年，并处罚金。 央视新闻 🌸 科技圈· 茶馆 · 投稿",
+      "published_at": "2026-12-17T13:15:44.000Z",
+      "expires_at": null,
+      "relevance_score": 0,
+      "risk_score": 0,
+      "risk_flags": [],
+      "reasons": [
+        "未发现明确的免费、折扣、返现或赠送信号"
       ],
       "review_status": "queued"
     },
