@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T08:50:16.201Z",
+  "generated_at": "2026-12-22T10:47:25.622Z",
   "status": "partial",
   "sources_checked": 17,
   "candidates_found": 326,
   "verified_count": 1,
-  "pending_count": 67,
+  "pending_count": 63,
   "failures": [
     {
       "source_id": "reddit_freebies",
@@ -22,24 +22,24 @@
       "source_id": "linuxdo",
       "source_name": "LINUX DO 福利羊毛",
       "ok": true,
-      "count": 19,
+      "count": 20,
       "final_url": "https://r.jina.ai/https://linux.do/c/welfare/36.rss",
       "attempts": 1,
-      "response_ms": 875,
+      "response_ms": 777,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
       "source_id": "linuxdo_resource",
       "source_name": "LINUX DO 资源荟萃",
       "ok": true,
-      "count": 13,
+      "count": 11,
       "final_url": "https://r.jina.ai/https://linux.do/c/resource/14.rss",
       "attempts": 1,
-      "response_ms": 810,
+      "response_ms": 813,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -49,9 +49,9 @@
       "count": 50,
       "final_url": "https://www.v2ex.com/feed/promotions.xml",
       "attempts": 1,
-      "response_ms": 244,
+      "response_ms": 184,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -61,9 +61,9 @@
       "count": 10,
       "final_url": "https://www.v2ex.com/api/topics/show.json?node_name=free",
       "attempts": 1,
-      "response_ms": 187,
+      "response_ms": 163,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -73,9 +73,9 @@
       "count": 1,
       "final_url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=zh-CN&country=CN&allowCountries=CN",
       "attempts": 1,
-      "response_ms": 175,
+      "response_ms": 215,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -85,9 +85,9 @@
       "count": 20,
       "final_url": "https://rss.nodeseek.com/",
       "attempts": 1,
-      "response_ms": 302,
+      "response_ms": 318,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -97,21 +97,21 @@
       "count": 20,
       "final_url": "https://www.deepflood.com/rss.xml",
       "attempts": 1,
-      "response_ms": 647,
+      "response_ms": 630,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
       "source_id": "nodeloc",
       "source_name": "NodeLoc 中文羊毛与 VPS",
       "ok": true,
-      "count": 28,
+      "count": 29,
       "final_url": "https://www.nodeloc.com/latest.rss",
       "attempts": 1,
-      "response_ms": 384,
+      "response_ms": 637,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -121,9 +121,9 @@
       "count": 10,
       "final_url": "https://www.appinn.com/feed/",
       "attempts": 1,
-      "response_ms": 602,
+      "response_ms": 539,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -133,9 +133,9 @@
       "count": 10,
       "final_url": "https://www.ghxi.com/feed",
       "attempts": 1,
-      "response_ms": 1287,
+      "response_ms": 1783,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -145,9 +145,9 @@
       "count": 30,
       "final_url": "https://feed.iplaysoft.com/",
       "attempts": 1,
-      "response_ms": 656,
+      "response_ms": 844,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -157,9 +157,9 @@
       "count": 25,
       "final_url": "https://feeds.feedburner.com/SlickdealsnetFP",
       "attempts": 1,
-      "response_ms": 595,
+      "response_ms": 713,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -169,8 +169,8 @@
       "count": 0,
       "final_url": null,
       "attempts": 3,
-      "response_ms": 25455,
-      "consecutive_failures": 146,
+      "response_ms": 25333,
+      "consecutive_failures": 147,
       "last_success_at": "2026-11-17T15:56:31.255Z",
       "error": "HTTP 429"
     },
@@ -181,8 +181,8 @@
       "count": 0,
       "final_url": null,
       "attempts": 3,
-      "response_ms": 13741,
-      "consecutive_failures": 146,
+      "response_ms": 13571,
+      "consecutive_failures": 147,
       "last_success_at": "2026-11-17T15:56:31.255Z",
       "error": "HTTP 429"
     },
@@ -193,9 +193,9 @@
       "count": 50,
       "final_url": "https://www.producthunt.com/feed",
       "attempts": 1,
-      "response_ms": 511,
+      "response_ms": 526,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -205,9 +205,9 @@
       "count": 20,
       "final_url": "https://t.me/s/freegamesnews",
       "attempts": 1,
-      "response_ms": 1118,
+      "response_ms": 917,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     },
     {
@@ -217,9 +217,9 @@
       "count": 20,
       "final_url": "https://t.me/s/zaihuapd",
       "attempts": 1,
-      "response_ms": 1156,
+      "response_ms": 999,
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-22T08:50:16.201Z",
+      "last_success_at": "2026-12-22T10:47:25.622Z",
       "error": null
     }
   ],
@@ -251,7 +251,152 @@
       "confidence": 96,
       "risk_notes": "领取前确认结算价为 0；不要使用第三方代领或共享账号。",
       "first_seen_at": "2026-12-21T16:14:14.912Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 610044885,
+      "name": "【原创双语字幕】AI自动化FB广告，降本增效实战秘笈（AI驱动的Facebook广告与优惠活动实战课）",
+      "category": "ai",
+      "summary": "LINUX DO 资源荟萃 返回的公开线索；原始订阅未提供摘要。",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 52,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-22T09:08:39.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://linux.do/t/topic/3408203",
+      "source_url": "https://linux.do/t/topic/3408203",
+      "source_name": "LINUX DO 资源荟萃",
+      "source_type": "feed",
+      "source_subreddit": null,
+      "source_account": null,
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 1835740486,
+      "name": "DMIT没有圣诞，但这里有！圣诞节快乐！佬友们，抽一台VMISS，9929小杯9折月付款",
+      "category": "cloud",
+      "summary": "🎁圣诞节+频道人数666人！提前祝大家圣诞快乐!!!🔥本期奖品：VMISS-US-LA-9929-BASIC三网优化9折月付款包PUSH🎯中奖名额：1名⏰开奖时间：2026-12-2520:00自动开奖📌参与方式：关注频道领取专属抽奖口令💡开奖兑奖：开奖后频道将推送查询页面，凭专属口令即可查看中奖奖品",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 52,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-22T10:47:10.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://nodeseek.com/post-1148135-1",
+      "source_url": "https://nodeseek.com/post-1148135-1",
+      "source_name": "NodeSeek 福利情报",
+      "source_type": "feed",
+      "source_subreddit": null,
+      "source_account": null,
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 147164942,
+      "name": "电信话费羊毛",
+      "category": "cloud",
+      "summary": "登录中国电信APP，点击[我的】[我的奖券】[口令兑换】 输入口令码：电信年末福利 即刻兑换话费红包!",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 52,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-22T09:42:30.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://nodeloc.com/t/123632",
+      "source_url": "https://nodeloc.com/t/123632",
+      "source_name": "NodeLoc 中文羊毛与 VPS",
+      "source_type": "feed",
+      "source_subreddit": null,
+      "source_account": null,
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 1679507951,
+      "name": "又发现一个薅羊毛使用用DeepSeek V4.1 Flash的网站，居然还是支付宝家的",
+      "category": "cloud",
+      "summary": "本来冲着DeepSeek去的 看了眼模型列表，国模基本都有，还能语音、视频等特殊模型。 DeepSeek V4.1 Flash 1214 MiniMax M4、H3 Max GLM 5.4 Qwen4 Max Kimi K3.1 Pro 高速版 而且给的是API额度，可以直接拿去接自己的Agent 新用户免费领1000积分 每拉一个好友双方各得2000积分 #AFF https://maas.antdigital.com/invite/…",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 52,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-18T23:24:03.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://nodeloc.com/t/122997",
+      "source_url": "https://nodeloc.com/t/122997",
+      "source_name": "NodeLoc 中文羊毛与 VPS",
+      "source_type": "feed",
+      "source_subreddit": null,
+      "source_account": null,
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 214222320,
+      "name": "千问办公落地 Token 自由岛，上岛可领一年会员 12 月 22 日，千问办公宣布联合浙江嵊泗黄龙岛、阿里巴巴公益推出“Token 自由岛”，向登岛游客赠送一年千问办公会员，离岛后仍可使用。 游客需先在官网预约，再凭预约信息和指定住宿订单，到理想岛社区中心前台核验，领取年卡兑换码。长期旅居的创业者可申请专项 AI 权益，个人全年可免费申领约 10 亿 To",
+      "category": "ai",
+      "summary": "千问办公落地 Token 自由岛，上岛可领一年会员 12 月 22 日，千问办公宣布联合浙江嵊泗黄龙岛、阿里巴巴公益推出“Token 自由岛”，向登岛游客赠送一年千问办公会员，离岛后仍可使用。 游客需先在官网预约，再凭预约信息和指定住宿订单，到理想岛社区中心前台核验，领取年卡兑换码。长期旅居的创业者可申请专项 AI 权益，个人全年可免费申领约 10 亿 Token。岛上还开放小店视觉改造、公共空间微更新、文创设计等任务，验收通过可获额外 Token，上述三项各奖 1.5 万 Token，2027 年 3 月 31 日截止。 千问办公 QwenWork 🌸 科技圈 · 茶馆 · 投稿",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 52,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-22T09:00:44.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://t.me/zaihuapd/45935",
+      "source_url": "https://t.me/zaihuapd/45935",
+      "source_name": "Telegram 中文科技与羊毛",
+      "source_type": "community",
+      "source_subreddit": null,
+      "source_account": "zaihuapd",
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1288345753,
@@ -280,7 +425,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 180158477,
@@ -309,7 +454,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 885119027,
@@ -338,152 +483,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 67803258,
-      "name": "PixAI最高 297,500 免费积分",
-      "category": "cloud",
-      "summary": "频道 使用 PixAI 生成二次元图片与视频，包含 247,500 基础积分 + 50,000 额外邀请奖励。 1️⃣ 注册账号 - 打开链接并注册：https://pixai.art - 使用邮箱接收 OTP 验证码完成验证 2️⃣ 兑换礼包码 进入 Redeem 页面逐个输入（兑换码随时可能失效，建议优先兑换 10 万分）： HRVSDS7H — 100,000 D9PGZV5E3RHU — 10,000 W3P8CCCA8GU7 …",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 52,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-22T07:31:38.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://nodeloc.com/t/123610",
-      "source_url": "https://nodeloc.com/t/123610",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 1737820209,
-      "name": "获取完全免费的 Muse AI 账号！",
-      "category": "ai",
-      "summary": "我每天都会免费赠送一个 Muse AI 账号给有需要的人。欢迎加入并关注！ 账户接收者请更改密码和双重验证码，仅供私人使用。 为什么大家收了礼物却不点赞呢？礼物完全免费，而且点赞能激励我继续创作，继续给大家送礼物。请大家在帖子和评论区点赞哦！",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 52,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-22T01:50:32.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://nodeloc.com/t/123563",
-      "source_url": "https://nodeloc.com/t/123563",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 1706461637,
-      "name": "Lightning AI - Free Non-VPS",
-      "category": "ai",
-      "summary": "Website cung cấp 1 Non-VPS Ubuntu 4CPU miễn phí Máy miễn phí không phải VPS 24/7. Theo trang giá chính thức, Studio miễn phí phải restart mỗi 4 giờ và tự ngủ sau 10 phút không hoạt động. Không chạy dịch vụ công khai lâu …",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 52,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-21T08:31:34.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://nodeloc.com/t/123448",
-      "source_url": "https://nodeloc.com/t/123448",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 1316945352,
-      "name": "enzonic家的免费节点",
-      "category": "cloud",
-      "summary": "https://proxy.enzonic.com/",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 52,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-21T01:05:33.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://nodeloc.com/t/123371",
-      "source_url": "https://nodeloc.com/t/123371",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 770540891,
-      "name": "每月免费拿域名福利来了，本月福利多多",
-      "category": "cloud",
-      "summary": "又到了一个月一度的免费拿域名环节，本月因为 Vps8 的域名的迁移的缘故，我们的域名增加了很多很多。 所以，为了避免大家的额度受限，本身提供一个增加3个额度的优惠码，优惠码如下 这部分内容仅节点成员可见 同时，每月一度的优惠码依然遵循我们的规则，想必大家也猜到了，优惠码是 这部分内容仅节点成员可见 但是每月一度的仍然是限制只能使用一次，所以如果想要更多的免费域名，请努力攒能量吧。 :08-chong:",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 52,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-15T14:40:06.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://nodeloc.com/t/122438",
-      "source_url": "https://nodeloc.com/t/122438",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 715331094,
@@ -512,7 +512,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 968577673,
@@ -541,7 +541,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 627931532,
@@ -570,65 +570,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 1536194591,
-      "name": "muse送66个未填码号",
-      "category": "cloud",
-      "summary": "https://xiaobaibot.cv/gift 佬 冬至了，第五期送波大的。66个未填写邀请码号，每人限领2个。14点开放领取，需要的佬可以提前去蹲点。（限等级白银及以上领取！）",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 52,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-22T05:20:48.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://nodeloc.com/t/123587",
-      "source_url": "https://nodeloc.com/t/123587",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 1273931311,
-      "name": "Muse的新竞品，免费用 Claude Opus 5.5 🎁（含AFF）邀请链接已更新",
-      "category": "ai",
-      "summary": "美国版 WorkBuddy，免费用 Claude Opus 5.5 🎁 Hey Momo 目前是内测阶段，登录就送 5000 万 Token，背后的模型是 Claude Opus 5.5 邀请活动与 Muse 一模一样 每邀请 1 人，双方各得 5000 万 Token 每周可获得 10.5 亿 Token，邀请送的永久有效 邀请链接已更新，邀请机制有变化，官方改成了：朋友在候补名单报名，官方审核通过后即可加入。朋友的第一条报告通过后，…",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 52,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-21T07:23:39.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://nodeloc.com/t/123433",
-      "source_url": "https://nodeloc.com/t/123433",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 100760945,
@@ -657,7 +599,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1740016875,
@@ -686,7 +628,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T01:53:08.637Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1042178456,
@@ -715,7 +657,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T01:53:08.637Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 335217323,
@@ -744,7 +686,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T23:15:40.243Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 733353768,
@@ -773,7 +715,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T16:14:14.912Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 415432010,
@@ -802,11 +744,40 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-17T10:56:18.208Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 400261808,
+      "name": "免费小鸡大盘点：InstaBox / Altare / 魔搭 / Serv00 / Enzonic 实测对比（规格、到期、能不能当代理一张表）",
+      "category": "other",
+      "summary": "LINUX DO 福利羊毛 返回的公开线索；原始订阅未提供摘要。",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 42,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-22T09:31:00.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://linux.do/t/topic/3408392",
+      "source_url": "https://linux.do/t/topic/3408392",
+      "source_name": "LINUX DO 福利羊毛",
+      "source_type": "feed",
+      "source_subreddit": null,
+      "source_account": null,
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1534693243,
-      "name": "Grok Premium疑似免费？",
+      "name": "【拉闸】Grok Premium疑似免费？",
       "category": "other",
       "summary": "LINUX DO 福利羊毛 返回的公开线索；原始订阅未提供摘要。",
       "value_amount": null,
@@ -830,8 +801,124 @@
       "status": "active",
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 1092286986,
+      "name": "Bose QuietComfort Ultra 2nd Gen Bluetooth Headphones (Black) $299 + Free S&H",
+      "category": "other",
+      "summary": "Amazon [amazon.com] has *Bose QuietComfort Ultra Headphones (2nd Gen) (Black)* on sale for $349.00 - $50.00 off when you 'clip' the coupon [amazon.com] on the product page = *$299.00*. *Shipping is...",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 42,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-22T09:33:02.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://slickdeals.net/f/20566236-bose-quietcomfort-ultra-headphones-2nd-gen-black-299-00-w-coupon?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "source_url": "https://slickdeals.net/f/20566236-bose-quietcomfort-ultra-headphones-2nd-gen-black-299-00-w-coupon?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "source_name": "Slickdeals Frontpage",
+      "source_type": "feed",
+      "source_subreddit": null,
+      "source_account": null,
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 455934485,
+      "name": "Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 36GB RAM, 512GB SSD $1800 + Free Pickup",
+      "category": "software",
+      "summary": "Micro Center has a phenomenal deal on the entry level Mac Studio (36GB RAM + 512GB SSD). Lowest SD price has been $1999, retail price is $2499. https://www.microcenter.com/produ...p-computer",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 42,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-22T09:00:18.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://slickdeals.net/f/20572179-apple-studio-desktop-2026-m5-max-18-core-cpu-36gb-512gb-2026-1799-micro-center?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "source_url": "https://slickdeals.net/f/20572179-apple-studio-desktop-2026-m5-max-18-core-cpu-36gb-512gb-2026-1799-micro-center?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
+      "source_name": "Slickdeals Frontpage",
+      "source_type": "feed",
+      "source_subreddit": null,
+      "source_account": null,
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 1812051141,
+      "name": "T3 Air",
+      "category": "other",
+      "summary": "<p> Free cloud agents for T3 Code </p> <p> <a href=\"https://www.producthunt.com/products/t3-air?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374724?app_id=339\">Link</a> </p>",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 42,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-21T13:17:55.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://producthunt.com/products/t3-air",
+      "source_url": "https://producthunt.com/products/t3-air",
+      "source_name": "Product Hunt",
+      "source_type": "feed",
+      "source_subreddit": null,
+      "source_account": null,
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
+    },
+    {
+      "id": 1193324122,
+      "name": "[Steam] (DLC) The Gloaming Hand - First Light Pack 🎁 View Giveaway Available for a limited time 💬 View Post on Reddit for comments Join | Share @FreeGamesNews",
+      "category": "software",
+      "summary": "[Steam] (DLC) The Gloaming Hand - First Light Pack 🎁 View Giveaway Available for a limited time 💬 View Post on Reddit for comments Join | Share @FreeGamesNews",
+      "value_amount": null,
+      "value_currency": null,
+      "value_label": "待核实线索",
+      "value_score": 42,
+      "requirements": "需打开原文确认活动、资格、地区与有效期。",
+      "regions": "来源未注明",
+      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+      "starts_at": "2026-12-22T10:40:28.000Z",
+      "ends_at": null,
+      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
+      "official_url": "https://t.me/freegamesnews/13820",
+      "source_url": "https://t.me/freegamesnews/13820",
+      "source_name": "Telegram 免费游戏情报",
+      "source_type": "community",
+      "source_subreddit": null,
+      "source_account": "freegamesnews",
+      "source_official": false,
+      "verification_status": "pending",
+      "status": "active",
+      "confidence": 55,
+      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
+      "first_seen_at": "2026-12-22T10:47:25.622Z",
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 966896907,
@@ -860,65 +947,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 1610914753,
-      "name": "工商银行冬至福利",
-      "category": "cards",
-      "summary": "工行冬至享好礼抽奖路径任务中心-享活动-冬至享好礼抽三次，我中了1.88和两个2.88#工行立减金#立减金",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 42,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-22T08:47:21.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://nodeseek.com/post-1147867-1",
-      "source_url": "https://nodeseek.com/post-1147867-1",
-      "source_name": "NodeSeek 福利情报",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 260920507,
-      "name": "🎁免费领1GBNiuProxy动态住宅Plus流量，手把手教你用AdsPower注册Muse",
-      "category": "software",
-      "summary": "想试试Meta的个人AI智能体Muse？如果你打算用AdsPower配置住宅代理，可以先领1GB免费代理流量，无需购买套餐。 兑换码（CDK）：SDFXWXXFDNIU 谁能领？NiuProxy新用户，以及还没用过动态住宅Plus的老用户。 怎么领？必须使用Google账号注册或登录NiuProxy，才能兑换。 第一步｜在NiuProxy免费领1GB 打开NiuProxy官网，选择用Google账号注册或登录。 进入控制面板，点击右上角…",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 42,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-22T07:24:57.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://nodeloc.com/t/123608",
-      "source_url": "https://nodeloc.com/t/123608",
-      "source_name": "NodeLoc 中文羊毛与 VPS",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1073499,
@@ -947,36 +976,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 1688666314,
-      "name": "Heavy Rain (PC/Steam Digital Download) $1",
-      "category": "other",
-      "summary": "Steam has *Heavy Rain* (PC/Steam Digital Download) for *$0.99*. Thanks to Community Member *Slick_Drone* for sharing this deal. *About this game*:[LIST][*]Experience a gripping psychological...",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 42,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-22T08:09:16.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://slickdeals.net/f/20568318-heavy-rain-pc-digital-download-0-99-steam?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "source_url": "https://slickdeals.net/f/20568318-heavy-rain-pc-digital-download-0-99-steam?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "source_name": "Slickdeals Frontpage",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1719179889,
@@ -1005,7 +1005,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 44223396,
@@ -1034,13 +1034,13 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 907159392,
       "name": "Nike Men's Revolution 8 Road Running Shoes (Medium Ash/Total Orange/Off Noir/Black) $42.75 + Free S&H on $50+",
       "category": "other",
-      "summary": "Nike has *Nike Men's Revolution 8 Road Running Shoes* (Medium Ash/Total Orange/Off Noir/Black) on sale for $56.97 - $14.24 when you apply promo code FINISH in cart = *$42.73*. *Shipping is free* on...",
+      "summary": "Nike [nike.com] has *Nike Men's Revolution 8 Road Running Shoes (Medium Ash/Total Orange/Off Noir/Black)* on sale for $56.97 - 25% off when you apply promo code FINISH at checkout = *$42.73*....",
       "value_amount": null,
       "value_currency": null,
       "value_label": "待核实线索",
@@ -1063,7 +1063,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 160778483,
@@ -1092,7 +1092,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1809715939,
@@ -1121,7 +1121,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T08:50:16.201Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1649078778,
@@ -1150,7 +1150,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 53058457,
@@ -1179,7 +1179,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 643363883,
@@ -1208,7 +1208,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1285713420,
@@ -1237,7 +1237,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1268935801,
@@ -1266,36 +1266,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 76076056,
-      "name": "中国移动的话费羊毛",
-      "category": "other",
-      "summary": "LINUX DO 福利羊毛 返回的公开线索；原始订阅未提供摘要。",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 42,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-22T02:33:45.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://linux.do/t/topic/3405269",
-      "source_url": "https://linux.do/t/topic/3405269",
-      "source_name": "LINUX DO 福利羊毛",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1451870305,
@@ -1324,7 +1295,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 159921228,
@@ -1353,7 +1324,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1743832077,
@@ -1382,13 +1353,13 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 326294434,
       "name": "3-Pk Zhu Zhu Pets Aquarium Motorized Sea Creature Toys (Orca, Butterfly Fish & Narwhal) $5.10",
       "category": "other",
-      "summary": "Walmart has *3-Pack Zhu Zhu Pets Aquarium Motorized Sea Creature Toys* (Orca, Butterfly Fish & Narwhal) on sale for *$5.08*. *Shipping is free* with Walmart+ (30-day trial for $1) or on orders of...",
+      "summary": "Walmart [walmart.com] has *Zhu Zhu Pets Aquarium 3-Pack Motorized Sea Creatures (Orca, Butterfly Fish & Narwhal)* on sale for *$5.08*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com])...",
       "value_amount": null,
       "value_currency": null,
       "value_label": "待核实线索",
@@ -1411,7 +1382,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 674077220,
@@ -1440,7 +1411,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 478234528,
@@ -1469,13 +1440,13 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1047780140,
       "name": "Bosch 18V Brushless Cordless 1/2\" Hammer Drill (Bare Tool) $79 + Free S&H",
       "category": "other",
-      "summary": "Lowe's has *Bosch 18V Brushless Cordless 1/2\" Hammer Drill* (Bare Tool, GSB18V-800CN) on sale for *$79*. *Shipping is free* or select free store pickup where stock permits. *Note*: Availability...",
+      "summary": "Lowe's [lowes.com] has *Bosch 18V Brushless Cordless 1/2\" Hammer Drill (GSB18V-800CN)* on sale for *$79*. *Shipping is free.* *Features:*[LIST][*]Brushless motor: 565 in-lbs max torque[*]KickBack...",
       "value_amount": null,
       "value_currency": null,
       "value_label": "待核实线索",
@@ -1498,36 +1469,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 52338342,
-      "name": "Nike Men's Zoom Skylon 11 Shoes (2 Colors) $55.50 + Free S&H",
-      "category": "other",
-      "summary": "Nike [nike.com] has *Nike Men's Zoom Skylon 11 Shoes (Volt/ Black/ Light Smoke Grey/ Metallic Silver)* on sale for $73.97 - 25% off when you apply promo code FINISH at checkout = *$55.48*. Shipping...",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 42,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-22T04:43:42.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://slickdeals.net/f/20571306-nike-men-s-zoom-skylon-11-shoes-volt-black-light-smoke-grey-metallic-silver-55-48-free-shipping?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "source_url": "https://slickdeals.net/f/20571306-nike-men-s-zoom-skylon-11-shoes-volt-black-light-smoke-grey-metallic-silver-55-48-free-shipping?amp%3Butm_content=fp&amp%3Butm_medium=RSS2",
-      "source_name": "Slickdeals Frontpage",
-      "source_type": "feed",
-      "source_subreddit": null,
-      "source_account": null,
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-22T07:02:10.556Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1210621786,
@@ -1556,7 +1498,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-22T01:53:08.637Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 941512742,
@@ -1585,7 +1527,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T23:15:40.243Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 958290361,
@@ -1614,7 +1556,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T23:15:40.243Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1109288932,
@@ -1643,7 +1585,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T23:15:40.243Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1757112511,
@@ -1672,7 +1614,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T19:27:17.060Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1126066551,
@@ -1701,7 +1643,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T19:27:17.060Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1159621789,
@@ -1730,7 +1672,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T19:27:17.060Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1816207136,
@@ -1759,36 +1701,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T19:27:17.060Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 301945278,
-      "name": "🤖 DeepSeek 将首次向网页和 App 普通用户收费，采用按量计费而非包月 《晚点 LatePost》独家获悉，DeepSeek 即将在网页和 App 端推出付费功能，采用按量计费而非订阅制。这是该公司首次向网页和 App 端普通用户收费，此前主要靠 API 向开发者收费。 网页和 App 端默认免费，用户用完免费额度后可自行开启付费，收费标准参考 ",
-      "category": "software",
-      "summary": "🤖 DeepSeek 将首次向网页和 App 普通用户收费，采用按量计费而非包月 《晚点 LatePost》独家获悉，DeepSeek 即将在网页和 App 端推出付费功能，采用按量计费而非订阅制。这是该公司首次向网页和 App 端普通用户收费，此前主要靠 API 向开发者收费。 网页和 App 端默认免费，用户用完免费额度后可自行开启付费，收费标准参考 DeepSeek API 价格。付费用户后续还可获得其他权益。 晚点 LatePost 🌸 科技圈 · 茶馆 · 投稿",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 42,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-21T12:05:35.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://t.me/zaihuapd/45915",
-      "source_url": "https://t.me/zaihuapd/45915",
-      "source_name": "Telegram 中文科技与羊毛",
-      "source_type": "community",
-      "source_subreddit": null,
-      "source_account": "zaihuapd",
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-21T19:27:17.060Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 576713939,
@@ -1817,7 +1730,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T16:14:14.912Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 267641347,
@@ -1846,7 +1759,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T16:14:14.912Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 50998886,
@@ -1875,7 +1788,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T16:14:14.912Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1448478007,
@@ -1904,7 +1817,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T16:14:14.912Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1092511313,
@@ -1933,7 +1846,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T16:14:14.912Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 397966469,
@@ -1962,7 +1875,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T08:49:46.281Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 330855993,
@@ -1991,7 +1904,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T08:49:46.281Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1319420953,
@@ -2020,7 +1933,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T08:49:46.281Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 164352372,
@@ -2049,7 +1962,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-21T06:19:43.266Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1075586599,
@@ -2078,7 +1991,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-20T17:16:59.855Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 857477552,
@@ -2107,7 +2020,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-20T14:52:36.561Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1058808980,
@@ -2136,7 +2049,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-20T04:54:02.765Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     },
     {
       "id": 1109141837,
@@ -2165,36 +2078,7 @@
       "confidence": 55,
       "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
       "first_seen_at": "2026-12-20T01:26:30.279Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
-    },
-    {
-      "id": 1042031361,
-      "name": "[Steam] (DLC) HITMAN WOA - The Undying Pack 🏷️ Expired 🎁 View Giveaway 💬 View Post on Reddit for comments Join | Share @FreeGamesNews",
-      "category": "software",
-      "summary": "[Steam] (DLC) HITMAN WOA - The Undying Pack 🏷️ Expired 🎁 View Giveaway 💬 View Post on Reddit for comments Join | Share @FreeGamesNews",
-      "value_amount": null,
-      "value_currency": null,
-      "value_label": "待核实线索",
-      "value_score": 42,
-      "requirements": "需打开原文确认活动、资格、地区与有效期。",
-      "regions": "来源未注明",
-      "hidden_conditions": "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
-      "starts_at": "2026-12-18T18:10:28.000Z",
-      "ends_at": null,
-      "steps": "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",
-      "official_url": "https://t.me/freegamesnews/13803",
-      "source_url": "https://t.me/freegamesnews/13803",
-      "source_name": "Telegram 免费游戏情报",
-      "source_type": "community",
-      "source_subreddit": null,
-      "source_account": "freegamesnews",
-      "source_official": false,
-      "verification_status": "pending",
-      "status": "active",
-      "confidence": 55,
-      "risk_notes": "未完成官方交叉验证；不要转账、授权钱包、提供验证码、助记词或私钥。",
-      "first_seen_at": "2026-12-19T21:41:32.223Z",
-      "last_verified_at": "2026-12-22T08:50:16.201Z"
+      "last_verified_at": "2026-12-22T10:47:25.622Z"
     }
   ]
 }
