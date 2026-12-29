@@ -100,6 +100,19 @@ jobs:
           git commit -m "chore(data): refresh deal scan"
           git pull --rebase origin main
           git push origin HEAD:main
+      - name: Close recovered missed-scan alerts
+        if: steps.freshness.outputs.should_scan == 'true' && steps.freshness.outputs.stale == 'true' && success()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner, repo: context.repo.repo, state: "open", labels: "scan-watchdog"
+            });
+            for (const issue of issues) {
+              const body = `The compensation scan completed successfully. Recovered by run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+              await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body });
+              await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, state: "closed" });
+            }
       - name: Open or update source-health alert
         if: steps.freshness.outputs.should_scan == 'true' && steps.health.outcome == 'failure'
         uses: actions/github-script@v7
@@ -138,18 +151,5 @@ jobs:
             });
             for (const issue of issues) {
               await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body: "All monitored sources are below the consecutive-failure alert threshold. Closing automatically." });
-              await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, state: "closed" });
-            }
-      - name: Close recovered missed-scan alerts
-        if: steps.freshness.outputs.should_scan == 'true' && steps.freshness.outputs.stale == 'true' && success()
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const { data: issues } = await github.rest.issues.listForRepo({
-              owner: context.repo.owner, repo: context.repo.repo, state: "open", labels: "scan-watchdog"
-            });
-            for (const issue of issues) {
-              const body = `The compensation scan completed successfully. Recovered by run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
-              await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body });
               await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, state: "closed" });
             }
