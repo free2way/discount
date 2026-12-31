@@ -88,62 +88,81 @@ test("feed publishing and review queue reject future and stale entries", () => {
   assert.deepEqual(feedResultsToReviewCandidates([result], now).map((candidate) => candidate.title), ["当前限时免费"]);
 });
 
-const redditCredentials = { clientId: "fixture-id", clientSecret: "fixture-secret", username: "fixture-user" };
+const monidKey = "fixture-monid-key";
 
-test("Reddit uses shared OAuth and keeps only approved subreddit permalinks", async () => {
+test("Monid reads five subreddit listings for the two Reddit sources at zero max cost", async () => {
   const now = Date.parse("2026-12-31T12:00:00Z");
   const requests: string[] = [];
   const fetchImpl: typeof fetch = async (input, init) => {
-    const url = new URL(String(input));
-    requests.push(url.pathname);
-    const headers = new Headers(init?.headers);
+    assert.equal(String(input), "https://api.monid.ai/v1/run");
     assert.equal(init?.redirect, "error");
-    assert.match(headers.get("user-agent") ?? "", /by \/u\/fixture-user/);
-    if (url.hostname === "www.reddit.com") {
-      assert.equal(init?.method, "POST");
-      assert.equal(String(init?.body), "grant_type=client_credentials");
-      assert.match(headers.get("authorization") ?? "", /^Basic /);
-      return Response.json({ access_token: "fixture-access-token" });
-    }
-    assert.equal(url.hostname, "oauth.reddit.com");
-    assert.equal(headers.get("authorization"), "Bearer fixture-access-token");
-    const subreddit = url.pathname.includes("/freebies/") ? "freebies" : "VPS";
-    const fields = { title: "Free annual plan", selftext: "Post body", created_utc: now / 1_000 };
-    return Response.json({ kind: "Listing", data: { children: [
-      { kind: "t3", data: { ...fields, permalink: `/r/${subreddit}/comments/abc/free_post/` } },
-      { kind: "t3", data: { ...fields, permalink: "/r/unrelated/comments/abc/free_post/" } },
-      { kind: "t3", data: { ...fields, permalink: `/r/${subreddit}/comments/def/deleted_post/`, removed_by_category: "deleted" } },
-      { kind: "t3", data: { ...fields, permalink: "https://evil.example/free_post" } },
+    assert.equal(init?.method, "POST");
+    assert.equal(new Headers(init?.headers).get("authorization"), `Bearer ${monidKey}`);
+    const request = JSON.parse(String(init?.body));
+    const { subreddit } = request.input.body;
+    requests.push(subreddit);
+    assert.deepEqual(request, {
+      provider: "sft",
+      endpoint: "/free/reddit/subreddit-posts",
+      maxCost: 0,
+      input: { body: { subreddit, sort: "new", limit: 25 } },
+    });
+    const fields = { title: "Free annual plan", text: "Post body", postedAt: new Date(now).toISOString() };
+    const url = `https://www.reddit.com/r/${subreddit}/comments/abc/free_post/`;
+    return Response.json({ status: "COMPLETED", providerResponse: { httpStatus: 200 }, output: { subreddit, posts: [
+      { ...fields, url },
+      { ...fields, url: `${url}?utm_source=test` },
+      { ...fields, url: "https://www.reddit.com/r/unrelated/comments/abc/free_post/" },
+      { ...fields, url: `https://www.reddit.com/r/${subreddit}/comments/def/deleted_post/`, text: "[deleted]" },
+      { ...fields, url: `https://evil.reddit.com/r/${subreddit}/comments/abc/free_post/` },
     ] } });
   };
-  const results = await loadRedditSources(now, fetchImpl, redditCredentials);
-  assert.deepEqual(requests, ["/api/v1/access_token", "/r/freebies/new", "/r/selfhosted+VPS+webhosting+CryptoAirdrops/new"]);
+  const results = await loadRedditSources(now, fetchImpl, monidKey);
+  assert.deepEqual(requests, ["freebies", "selfhosted", "VPS", "webhosting", "CryptoAirdrops"]);
   assert.deepEqual(results.map((result) => [result.source.id, result.ok, result.items.map(({ url, summary }) => [url, summary])]), [
     ["reddit_freebies", true, [["https://reddit.com/r/freebies/comments/abc/free_post", ""]]],
-    ["reddit_tech_deals", true, [["https://reddit.com/r/VPS/comments/abc/free_post", ""]]],
+    ["reddit_tech_deals", true, requests.slice(1).map((name) => [`https://reddit.com/r/${name}/comments/abc/free_post`, ""])],
   ]);
 });
 
-test("Reddit 404 is reported, while a 429 cooldown stops future requests until Retry-After", async () => {
+test("Monid reports a provider 404 and honors HTTP 429 Retry-After across scans", async () => {
   const now = Date.parse("2026-12-31T12:00:00Z");
   let requests = 0;
   const fetchImpl: typeof fetch = async () => {
     requests++;
-    if (requests === 1) return Response.json({ access_token: "fixture-access-token" });
-    if (requests === 2) return new Response(null, { status: 404 });
+    if (requests === 1) return Response.json({ status: "COMPLETED", providerResponse: { httpStatus: 404 } });
     return new Response(null, { status: 429, headers: { "retry-after": "14400" } });
   };
-  const [freebies, tech] = await loadRedditSources(now, fetchImpl, redditCredentials);
+  const [freebies, tech] = await loadRedditSources(now, fetchImpl, monidKey);
   assert.match(freebies!.error ?? "", /404/);
   assert.match(tech!.error ?? "", /429/);
   assert.ok(tech!.retryAt && tech!.retryAt >= now + 4 * 60 * 60_000);
-  const coolingDown = await loadRedditSources(now + 2 * 60 * 60_000, fetchImpl, redditCredentials, tech!.retryAt);
-  assert.equal(requests, 3);
+  const coolingDown = await loadRedditSources(now + 2 * 60 * 60_000, fetchImpl, monidKey, tech!.retryAt);
+  assert.equal(requests, 2);
   assert.ok(coolingDown.every((result) => !result.ok && result.attempts === 0 && result.retryAt === tech!.retryAt));
 
-  const unconfigured = await loadRedditSources(now, fetchImpl, {});
-  assert.equal(requests, 3);
-  assert.ok(unconfigured.every((result) => !result.ok && /待授权/.test(result.error ?? "")));
+  const unconfigured = await loadRedditSources(now, fetchImpl, undefined);
+  assert.equal(requests, 2);
+  assert.ok(unconfigured.every((result) => !result.ok && /MONID_API_KEY/.test(result.error ?? "")));
+});
+
+test("A failed tech subreddit retains successful items and doesn't mark the source healthy", async () => {
+  const now = Date.parse("2026-12-31T12:00:00Z");
+  const fetchImpl: typeof fetch = async (_input, init) => {
+    const { subreddit } = JSON.parse(String(init?.body)).input.body;
+    if (subreddit === "selfhosted") return new Response(null, { status: 404 });
+    return Response.json({
+      status: "COMPLETED",
+      providerResponse: { httpStatus: 200 },
+      output: { subreddit, posts: [{ title: "Limited-time VPS deal $20 off", url: `https://www.reddit.com/r/${subreddit}/comments/abc/free_post/`, postedAt: new Date(now).toISOString() }] },
+    });
+  };
+  const [freebies, tech] = await loadRedditSources(now, fetchImpl, monidKey);
+  assert.equal(freebies?.ok, true);
+  assert.equal(tech?.ok, false);
+  assert.match(tech?.error ?? "", /selfhosted.*404/);
+  assert.equal(tech?.items.length, 3);
+  assert.equal(feedResultsToDeals([tech!], new Date(now).toISOString()).length, 3);
 });
 
 test("Slickdeals RSS fixture keeps allowed links and dates", async () => {

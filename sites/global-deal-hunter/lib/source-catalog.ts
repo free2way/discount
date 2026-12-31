@@ -7,7 +7,7 @@ export type SourceCatalogEntry = {
   group: SourceGroup;
   format: string;
   trust: "官方" | "社区" | "聚合";
-  credential: "无需密钥" | "Jina 密钥" | "登录态连接器" | "Reddit OAuth";
+  credential: "无需密钥" | "Jina 密钥" | "登录态连接器" | "Monid 密钥";
   homepage: string;
   description: string;
   categories: string[];
@@ -171,22 +171,22 @@ export const SOURCE_CATALOG: SourceCatalogEntry[] = [
     id: "reddit_freebies",
     name: "Reddit r/freebies",
     group: "social",
-    format: "官方 Data API",
+    format: "Monid 免费 API",
     trust: "社区",
-    credential: "Reddit OAuth",
+    credential: "Monid 密钥",
     homepage: "https://www.reddit.com/r/freebies/",
-    description: "通过获准的 Reddit OAuth 读取最新免费资源线索；按 Reddit 的限流窗口暂停请求。",
+    description: "通过 Monid 免费接口读取 r/freebies 最新公开帖子，按限流窗口暂停请求。",
     categories: ["免费资源", "全球优惠"],
   },
   {
     id: "reddit_tech_deals",
     name: "Reddit IT / VPS / Crypto / Hosting",
     group: "social",
-    format: "官方 Data API",
+    format: "Monid 免费 API",
     trust: "社区",
-    credential: "Reddit OAuth",
+    credential: "Monid 密钥",
     homepage: "https://www.reddit.com/r/selfhosted+VPS+webhosting+CryptoAirdrops/",
-    description: "合并 IT、VPS、主机与 Crypto 社区线索，统一限速并按子版块分类。",
+    description: "通过 Monid 免费接口合并 selfhosted、VPS、webhosting 和 CryptoAirdrops 的最新公开帖子。",
     categories: ["VPS", "主机", "Crypto"],
   },
   {

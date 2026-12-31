@@ -1,3 +1,4 @@
+import { setTimeout as delay } from "node:timers/promises";
 import { XMLParser } from "fast-xml-parser";
 import type { Deal } from "@/components/deal-dashboard";
 import { assessDealQuality } from "./deal-quality.mts";
@@ -7,11 +8,11 @@ export type FeedSourceDefinition = {
   id: string;
   name: string;
   url: string;
-  format: "linuxdo_markdown" | "feed" | "epic_json" | "v2ex_json" | "telegram_html" | "reddit_json";
+  format: "linuxdo_markdown" | "feed" | "epic_json" | "v2ex_json" | "telegram_html" | "reddit_monid";
   allowedHosts: string[];
   categoryHint?: Deal["category"];
   sourceType?: Deal["source_type"];
-  sourceSubreddit?: string;
+  subreddits?: readonly string[];
   sourceAccount?: string;
 };
 
@@ -144,20 +145,20 @@ const FIXED_FEED_SOURCE_DEFINITIONS: FeedSourceDefinition[] = [
   {
     id: "reddit_freebies",
     name: "Reddit r/freebies",
-    url: "https://oauth.reddit.com/r/freebies/new?limit=25",
-    format: "reddit_json",
-    allowedHosts: ["reddit.com", "redd.it"],
+    url: "https://www.reddit.com/r/freebies/",
+    format: "reddit_monid",
+    allowedHosts: ["reddit.com"],
     sourceType: "reddit",
-    sourceSubreddit: "freebies",
+    subreddits: ["freebies"],
   },
   {
     id: "reddit_tech_deals",
     name: "Reddit IT / VPS / Crypto / Hosting",
-    url: "https://oauth.reddit.com/r/selfhosted+VPS+webhosting+CryptoAirdrops/new?limit=50",
-    format: "reddit_json",
-    allowedHosts: ["reddit.com", "redd.it"],
+    url: "https://www.reddit.com/r/selfhosted+VPS+webhosting+CryptoAirdrops/",
+    format: "reddit_monid",
+    allowedHosts: ["reddit.com"],
     sourceType: "reddit",
-    sourceSubreddit: "selfhosted+VPS+webhosting+CryptoAirdrops",
+    subreddits: ["selfhosted", "VPS", "webhosting", "CryptoAirdrops"],
   },
   {
     id: "producthunt",
@@ -547,124 +548,131 @@ export async function loadFeedSource(source: FeedSourceDefinition, now: number, 
   return { source, ok: false, finalUrl: null, items: [], error: lastError, attempts: 3, responseMs: Date.now() - startedAt };
 }
 
-function parseRedditListing(body: string, source: FeedSourceDefinition, now: number): FeedItem[] {
-  const payload = JSON.parse(body) as { kind?: string; data?: { children?: unknown[] } };
-  if (payload?.kind !== "Listing" || !Array.isArray(payload.data?.children)) {
-    throw new Error("Reddit 响应缺少帖子列表");
+function parseMonidRedditPosts(output: unknown, source: FeedSourceDefinition, subreddit: string, now: number): FeedItem[] {
+  const listing = output as { subreddit?: unknown; posts?: unknown } | null;
+  if (typeof listing?.subreddit !== "string" || listing.subreddit.toLowerCase() !== subreddit.toLowerCase() || !Array.isArray(listing.posts)) {
+    throw new MonidResponseError("Monid 返回的 Reddit 帖子列表无效");
   }
-  const subreddits = source.sourceSubreddit?.toLowerCase().split("+") ?? [];
   const posts = new Map<string, FeedItem>();
-  for (const child of payload.data.children) {
-    const post = child as { kind?: string; data?: Record<string, unknown> } | null;
-    const data = post?.data;
-    if (post?.kind !== "t3" || !data || data.over_18 === true || data.removed_by_category || data.selftext === "[deleted]" || data.selftext === "[removed]") continue;
-    const permalink = typeof data.permalink === "string" ? data.permalink : "";
-    const subreddit = /^\/r\/([\w]+)\/comments\/[a-z0-9]+(?:\/[^/?#\\]+)?\/?$/i.exec(permalink)?.[1];
-    if (!subreddit || !subreddits.includes(subreddit.toLowerCase())) continue;
-    const publishedAt = typeof data.created_utc === "number" ? data.created_utc * 1_000 : Number.NaN;
-    const title = typeof data.title === "string" ? cleanText(data.title, 300) : "";
-    const url = onAllowedHost(`https://www.reddit.com${permalink}`, source);
-    if (!title || !url || !Number.isFinite(publishedAt) || publishedAt < MIN_PUBLISH_TIME || publishedAt > now) continue;
+  for (const row of listing.posts.slice(0, 25)) {
+    const post = row as Record<string, unknown> | null;
+    if (typeof post?.url !== "string" || post.text === "[deleted]" || post.text === "[removed]") continue;
+    const url = onAllowedHost(post.url, source);
+    if (!url) continue;
+    const parsed = new URL(url);
+    const community = /^\/r\/([\w]+)\/comments\/[a-z0-9]+(?:\/[^/?#\\]+)?$/i.exec(parsed.pathname)?.[1];
+    if (parsed.protocol !== "https:" || parsed.host !== "reddit.com" || community?.toLowerCase() !== subreddit.toLowerCase()) continue;
+    const publishedAt = safeTime(post.postedAt);
+    const title = typeof post.title === "string" ? cleanText(post.title, 300) : "";
+    if (!title || publishedAt === null || publishedAt > now) continue;
     posts.set(url, { url, title, summary: "", publishedAt, expiresAt: null });
   }
+  if (listing.posts.length && !posts.size) throw new MonidResponseError("Monid 返回的帖子均未通过 Reddit 链接和日期检查");
   return [...posts.values()];
 }
 
-function redditRetryAt(response: Response, now: number): number | undefined {
-  const resetHeader = response.headers.get("x-ratelimit-reset");
-  const resetSeconds = resetHeader === null ? Number.NaN : Number(resetHeader);
-  const resetMs = Number.isFinite(resetSeconds) && resetSeconds >= 0 ? (resetSeconds + 1) * 1_000 : 0;
-  if (response.status === 429) {
-    const retryMs = Math.max(retryAfterMs(response, now) ?? 0, resetMs);
-    return now + (retryMs || 15 * 60_000);
+const MONID_API_URL = "https://api.monid.ai/v1";
+const MONID_REDDIT_ENDPOINT = "/free/reddit/subreddit-posts";
+
+class MonidResponseError extends Error {}
+
+async function fetchMonidRedditPosts(subreddit: string, key: string, fetchImpl: typeof fetch, signal: AbortSignal): Promise<unknown> {
+  const headers = { authorization: `Bearer ${key}`, "content-type": "application/json", accept: "application/json" };
+  const request = async (path: string, init?: RequestInit) => {
+    const response = await fetchImpl(`${MONID_API_URL}${path}`, { ...init, headers, redirect: "error", signal });
+    if (!response.ok) throw new HttpStatusError(response.status, retryAfterMs(response));
+    return JSON.parse(await readLimitedResponse(response)) as {
+      runId?: string;
+      status?: string;
+      providerResponse?: { httpStatus?: number };
+      output?: unknown;
+    } | null;
+  };
+  let run = await request("/run", {
+    method: "POST",
+    body: JSON.stringify({
+      provider: "sft",
+      endpoint: MONID_REDDIT_ENDPOINT,
+      maxCost: 0,
+      input: { body: { subreddit, sort: "new", limit: 25 } },
+    }),
+  });
+  const runId = run?.runId;
+  while (run?.status === "READY" || run?.status === "RUNNING") {
+    if (typeof runId !== "string" || !/^[0-9A-Z]{26}$/.test(runId)) throw new MonidResponseError("Monid 未返回有效的运行 ID");
+    await delay(2_000, undefined, { signal });
+    run = await request(`/runs/${runId}`);
   }
-  const remaining = response.headers.get("x-ratelimit-remaining");
-  if (remaining !== null && Number(remaining) === 0) return now + (resetMs || 60_000);
-  return undefined;
+  if (run?.status !== "COMPLETED") {
+    const status = run?.status;
+    throw new MonidResponseError(status === "BLOCKED" || status === "FAILED" || status === "TIMED_OUT" || status === "STOPPED"
+      ? `Monid 运行状态：${status}`
+      : "Monid 返回了无效的运行状态");
+  }
+  const status = run.providerResponse?.httpStatus;
+  if (typeof status !== "number" || !Number.isInteger(status)) throw new MonidResponseError("Monid 未返回数据提供方的 HTTP 状态");
+  if (status < 200 || status >= 300) throw new HttpStatusError(status, null);
+  return run.output;
 }
 
 export async function loadRedditSources(
   now: number,
   fetchImpl: typeof fetch,
-  credentials: { clientId?: string; clientSecret?: string; username?: string },
+  apiKey: string | undefined,
   previousRetryAt = 0,
 ): Promise<FeedSourceResult[]> {
   const startedAt = Date.now();
   const currentTime = () => now + (Date.now() - startedAt);
-  const sources = FEED_SOURCE_DEFINITIONS.filter((source) => source.format === "reddit_json");
-  const failure = (source: FeedSourceDefinition, error: string, attempts = 0, responseMs = 0, retryAt?: number): FeedSourceResult =>
-    ({ source, ok: false, finalUrl: null, items: [], error, attempts, responseMs, retryAt });
-  const failureForBoth = (error: string, retryAt?: number) => sources.map((source) => failure(source, error, 0, 0, retryAt));
-  const cooldown = (retryAt: number) => `Reddit 限流，等待至 ${new Date(retryAt).toISOString()}`;
-  const clientId = credentials.clientId?.trim();
-  const clientSecret = credentials.clientSecret?.trim();
-  const username = credentials.username?.trim();
-  if (!clientId || !clientSecret || !username || !/^[\w-]+$/.test(username)) {
-    return failureForBoth("待授权：需配置获准的 Reddit Data API OAuth 凭据");
-  }
-  if (previousRetryAt > now) return failureForBoth(cooldown(previousRetryAt), previousRetryAt);
-
-  const userAgent = `node:com.github.free2way.discount:1.0 (by /u/${username})`;
-  let token: string;
-  try {
-    const response = await fetchImpl("https://www.reddit.com/api/v1/access_token", {
-      method: "POST",
-      headers: {
-        "user-agent": userAgent,
-        authorization: `Basic ${Buffer.from(`${clientId}:${clientSecret}`).toString("base64")}`,
-      },
-      body: new URLSearchParams({ grant_type: "client_credentials" }),
-      redirect: "error",
-      signal: AbortSignal.timeout(25_000),
-    });
-    if (!response.ok) return failureForBoth(`Reddit OAuth HTTP ${response.status}`, redditRetryAt(response, currentTime()));
-    const payload = JSON.parse(await readLimitedResponse(response)) as { access_token?: unknown };
-    if (typeof payload?.access_token !== "string" || !payload.access_token) {
-      return failureForBoth("Reddit OAuth 未返回访问令牌；请检查授权和凭据");
-    }
-    token = payload.access_token;
-  } catch {
-    return failureForBoth("Reddit OAuth 请求或响应异常");
-  }
-
+  const key = apiKey?.trim();
+  const sources = FEED_SOURCE_DEFINITIONS.filter((source) => source.format === "reddit_monid");
+  const cooldown = (retryAt: number) => `Monid Reddit 限流，等待至 ${new Date(retryAt).toISOString()}`;
   const results: FeedSourceResult[] = [];
-  let retryAt: number | undefined;
+  let retryAt = previousRetryAt > now ? previousRetryAt : undefined;
   for (const source of sources) {
-    if (retryAt !== undefined) {
-      results.push(failure(source, cooldown(retryAt), 0, 0, retryAt));
+    if (retryAt !== undefined || !key) {
+      const error = retryAt !== undefined ? cooldown(retryAt) : "待配置：GitHub Actions Secret MONID_API_KEY";
+      results.push({ source, ok: false, finalUrl: null, items: [], error, attempts: 0, responseMs: 0, retryAt });
       continue;
     }
     const requestStartedAt = Date.now();
-    try {
-      const response = await fetchImpl(source.url, {
-        headers: { accept: "application/json", "user-agent": userAgent, authorization: `Bearer ${token}` },
-        redirect: "error",
-        signal: AbortSignal.timeout(25_000),
-      });
-      retryAt = redditRetryAt(response, currentTime());
-      if (!response.ok) {
-        results.push(failure(source, `Reddit Data API HTTP ${response.status}`, 1, Date.now() - requestStartedAt, retryAt));
-        continue;
+    const items = new Map<string, FeedItem>();
+    const errors: string[] = [];
+    let completed = 0;
+    for (const subreddit of source.subreddits ?? []) {
+      try {
+        const output = await fetchMonidRedditPosts(subreddit, key, fetchImpl, AbortSignal.timeout(55_000));
+        for (const item of parseMonidRedditPosts(output, source, subreddit, currentTime())) items.set(item.url, item);
+        completed++;
+      } catch (error) {
+        const message = error instanceof HttpStatusError ? `Monid HTTP ${error.status}`
+          : error instanceof MonidResponseError ? error.message : "Monid 请求或响应异常";
+        errors.push(`r/${subreddit}：${message}`);
+        if (error instanceof HttpStatusError && error.status === 429) {
+          const nextAttempt = currentTime() + (error.retryAfterMs ?? 60 * 60_000);
+          retryAt = Number.isFinite(new Date(nextAttempt).getTime()) ? nextAttempt : currentTime() + 60 * 60_000;
+          break;
+        }
       }
-      const items = parseRedditListing(await readLimitedResponse(response), source, now);
-      results.push({ source, ok: true, finalUrl: source.url, items, error: null, attempts: 1, responseMs: Date.now() - requestStartedAt, retryAt });
-    } catch (error) {
-      const message = error instanceof SyntaxError ? "Reddit Data API 响应不是 JSON" : "Reddit Data API 请求或列表响应异常";
-      results.push(failure(source, message, 1, Date.now() - requestStartedAt, retryAt));
     }
+    results.push({
+      source,
+      ok: errors.length === 0,
+      finalUrl: completed > 0 ? source.url : null,
+      items: [...items.values()],
+      error: errors.length ? errors.join("；") : null,
+      attempts: 1,
+      responseMs: Date.now() - requestStartedAt,
+      retryAt,
+    });
   }
   return results;
 }
 
 export async function scanFeedSources(now = Date.now(), fetchImpl: typeof fetch = fetch, redditRetryAt = 0): Promise<FeedSourceResult[]> {
-  const otherSources = FEED_SOURCE_DEFINITIONS.filter((source) => source.format !== "reddit_json");
+  const otherSources = FEED_SOURCE_DEFINITIONS.filter((source) => source.format !== "reddit_monid");
   const [otherResults, redditResults] = await Promise.all([
     Promise.all(otherSources.map((source) => loadFeedSource(source, now, fetchImpl))),
-    loadRedditSources(now, fetchImpl, {
-      clientId: process.env.REDDIT_CLIENT_ID,
-      clientSecret: process.env.REDDIT_CLIENT_SECRET,
-      username: process.env.REDDIT_USERNAME,
-    }, redditRetryAt),
+    loadRedditSources(now, fetchImpl, process.env.MONID_API_KEY, redditRetryAt),
   ]);
   const collected = new Map([...otherResults, ...redditResults].map((result) => [result.source.id, result]));
   return FEED_SOURCE_DEFINITIONS.flatMap((source) => collected.get(source.id) ?? []);
@@ -692,11 +700,6 @@ function categoryFor(title: string, source: FeedSourceDefinition, itemUrl: strin
   return source.categoryHint ?? "other";
 }
 
-function subredditFromUrl(itemUrl: string, fallback: string | undefined) {
-  const match = /\/r\/([^/]+)/i.exec(itemUrl);
-  return match?.[1] ?? fallback ?? null;
-}
-
 export function feedResultsToDeals(
   results: FeedSourceResult[],
   scannedAt: string,
@@ -705,7 +708,6 @@ export function feedResultsToDeals(
   const now = Date.parse(scannedAt);
   const cutoff = now - SEVEN_DAYS_MS;
   return results.flatMap((result) => {
-    if (!result.ok) return [];
     return result.items
       .filter((item) => (item.expiresAt == null || item.expiresAt > now)
         && (item.publishedAt == null || (item.publishedAt >= cutoff && item.publishedAt <= now)))
@@ -737,7 +739,7 @@ export function feedResultsToDeals(
           source_name: result.source.name,
           source_type: official ? "official" : result.source.sourceType ?? "feed",
           source_subreddit: result.source.sourceType === "reddit"
-            ? subredditFromUrl(item.url, result.source.sourceSubreddit)
+            ? /\/r\/([^/]+)/i.exec(new URL(item.url).pathname)?.[1] ?? null
             : null,
           source_account: result.source.sourceAccount ?? null,
           source_official: official,

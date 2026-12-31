@@ -16,7 +16,7 @@
 - Epic：只收录当前处于 `start <= now < end` 促销窗口、折扣价为 0 且折扣百分比为 0 或 100 的项目。
 - DeepFlood、NodeLoc、NodeSeek、小众软件、果核剥壳、异次元软件世界：解析 RSS/Atom，只保留来源允许域名内、最近 7 天的条目；异次元允许跟随重定向。
 - Slickdeals Frontpage、Product Hunt：只保留各自允许域名内的 RSS/Atom 条目；失败时保留上次仍有效的数据。
-- Reddit r/freebies 和 Reddit IT/VPS/Crypto/Hosting：旧 RSS 已停用。已取得 Reddit 对本项目的外部 API 授权时，在 GitHub Actions Secrets 中配置 `REDDIT_CLIENT_ID`、`REDDIT_CLIENT_SECRET`，在 Variables 中配置应用登记的 `REDDIT_USERNAME`。扫描共享一次应用 OAuth 授权，串行读取 `/new` 列表，按 `Retry-After` 和限流窗口延后请求。两源只保留原帖链接、标题和时间，失败时不沿用旧 Reddit 快照条目。没有授权时，来源标记为待授权，跳过网络请求。Reddit 已停止接受新的公共 Data API 访问申请，具体迁移与支持路径见 [Reddit 官方公告](https://www.reddit.com/r/redditdev/comments/1xulk8k/data_api_migration_reminder_register_your_apps/)。
+- Reddit r/freebies 和 Reddit IT/VPS/Crypto/Hosting：在 GitHub Actions 的 Repository Secrets 中配置 `MONID_API_KEY`。扫描通过 [Monid 免费接口](https://monid.ai/lp/free-social-api) 串行读取五个公开子版块，每版最多 25 条，按最新排序并限定每次调用费用为 0。按每两小时一轮约使用 60 次/天，与同一 Monid 工作区的其他免费社交调用共享额度。遇到 429 按 `Retry-After` 推迟后续请求。两源只保留原帖链接、标题和时间；单个子版失败时，仍保留同轮已成功抓到的数据，并显示故障。缺少密钥时显示「待配置」。
 - Telegram：只解析 `t.me/s/<channel>` 公开预览页，不使用用户账号、Cookie 或私聊内容；当前固定监控 `freegamesnews` 与 `zaihuapd`。
 - 小红书：仅当配置 `XHS_RSS_URL` 私有登录态桥接器时启用；桥接器只允许输出 `xiaohongshu.com` / `xhslink.com` 公开笔记链接。未配置时不计入来源数、不标记失败。
 - 除 Epic 外，上述订阅源都是发现线索，默认 `pending`；必须回溯官方活动页后才能升级为 `verified`。

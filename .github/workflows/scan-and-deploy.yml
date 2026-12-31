@@ -80,9 +80,7 @@ jobs:
         env:
           JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
           XHS_RSS_URL: ${{ secrets.XHS_RSS_URL }}
-          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
-          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
-          REDDIT_USERNAME: ${{ vars.REDDIT_USERNAME }}
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
         run: npm run scan:feeds
       - name: Evaluate consecutive failures
         if: steps.freshness.outputs.should_scan == 'true'
