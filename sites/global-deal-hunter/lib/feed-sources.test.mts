@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { FEED_SOURCE_DEFINITIONS, canonicalFeedUrl, feedResultsToDeals, feedResultsToReviewCandidates, loadFeedSource, parseEpicFreePromotions, parseLinuxDoMarkdown, parseSyndicationFeed, parseTelegramPreview, parseV2exTopics } from "./feed-sources.mts";
+import { FEED_SOURCE_DEFINITIONS, canonicalFeedUrl, feedResultsToDeals, feedResultsToReviewCandidates, loadFeedSource, loadRedditSources, parseEpicFreePromotions, parseLinuxDoMarkdown, parseSyndicationFeed, parseTelegramPreview, parseV2exTopics } from "./feed-sources.mts";
 
 test("LINUX DO Markdown parses title, topic link, and RFC822 date", () => {
   const input = "### [免费工具](https://linux.do/t/topic/12345)\n\nhttps://linux.do/t/topic/12345\n\nMon, 09 Nov 2026 06:00:00 +0000";
@@ -88,17 +88,62 @@ test("feed publishing and review queue reject future and stale entries", () => {
   assert.deepEqual(feedResultsToReviewCandidates([result], now).map((candidate) => candidate.title), ["当前限时免费"]);
 });
 
-test("international RSS sources parse entries and reject off-domain links", async () => {
-  const now = Date.parse("2026-11-12T06:00:00.000Z");
-  const source = FEED_SOURCE_DEFINITIONS.find((item) => item.id === "reddit_freebies")!;
-  const xml = `<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom">
-    <entry><title>Free trial: 3 months</title><link href="https://www.reddit.com/r/freebies/comments/abc/free_trial/"/><updated>2026-11-12T05:00:00Z</updated></entry>
-    <entry><title>Limited-time giveaway</title><link href="https://evil.example/phishing"/><updated>2026-11-12T05:00:00Z</updated></entry>
-  </feed>`;
-  const fetchImpl = async () => new Response(xml, { status: 200, headers: { "content-type": "application/atom+xml" } });
-  const result = await loadFeedSource(source, now, fetchImpl as typeof fetch);
-  assert.equal(result.ok, true);
-  assert.deepEqual(result.items.map((item) => item.url), ["https://reddit.com/r/freebies/comments/abc/free_trial"]);
+const redditCredentials = { clientId: "fixture-id", clientSecret: "fixture-secret", username: "fixture-user" };
+
+test("Reddit uses shared OAuth and keeps only approved subreddit permalinks", async () => {
+  const now = Date.parse("2026-12-31T12:00:00Z");
+  const requests: string[] = [];
+  const fetchImpl: typeof fetch = async (input, init) => {
+    const url = new URL(String(input));
+    requests.push(url.pathname);
+    const headers = new Headers(init?.headers);
+    assert.equal(init?.redirect, "error");
+    assert.match(headers.get("user-agent") ?? "", /by \/u\/fixture-user/);
+    if (url.hostname === "www.reddit.com") {
+      assert.equal(init?.method, "POST");
+      assert.equal(String(init?.body), "grant_type=client_credentials");
+      assert.match(headers.get("authorization") ?? "", /^Basic /);
+      return Response.json({ access_token: "fixture-access-token" });
+    }
+    assert.equal(url.hostname, "oauth.reddit.com");
+    assert.equal(headers.get("authorization"), "Bearer fixture-access-token");
+    const subreddit = url.pathname.includes("/freebies/") ? "freebies" : "VPS";
+    const fields = { title: "Free annual plan", selftext: "Post body", created_utc: now / 1_000 };
+    return Response.json({ kind: "Listing", data: { children: [
+      { kind: "t3", data: { ...fields, permalink: `/r/${subreddit}/comments/abc/free_post/` } },
+      { kind: "t3", data: { ...fields, permalink: "/r/unrelated/comments/abc/free_post/" } },
+      { kind: "t3", data: { ...fields, permalink: `/r/${subreddit}/comments/def/deleted_post/`, removed_by_category: "deleted" } },
+      { kind: "t3", data: { ...fields, permalink: "https://evil.example/free_post" } },
+    ] } });
+  };
+  const results = await loadRedditSources(now, fetchImpl, redditCredentials);
+  assert.deepEqual(requests, ["/api/v1/access_token", "/r/freebies/new", "/r/selfhosted+VPS+webhosting+CryptoAirdrops/new"]);
+  assert.deepEqual(results.map((result) => [result.source.id, result.ok, result.items.map(({ url, summary }) => [url, summary])]), [
+    ["reddit_freebies", true, [["https://reddit.com/r/freebies/comments/abc/free_post", ""]]],
+    ["reddit_tech_deals", true, [["https://reddit.com/r/VPS/comments/abc/free_post", ""]]],
+  ]);
+});
+
+test("Reddit 404 is reported, while a 429 cooldown stops future requests until Retry-After", async () => {
+  const now = Date.parse("2026-12-31T12:00:00Z");
+  let requests = 0;
+  const fetchImpl: typeof fetch = async () => {
+    requests++;
+    if (requests === 1) return Response.json({ access_token: "fixture-access-token" });
+    if (requests === 2) return new Response(null, { status: 404 });
+    return new Response(null, { status: 429, headers: { "retry-after": "14400" } });
+  };
+  const [freebies, tech] = await loadRedditSources(now, fetchImpl, redditCredentials);
+  assert.match(freebies!.error ?? "", /404/);
+  assert.match(tech!.error ?? "", /429/);
+  assert.ok(tech!.retryAt && tech!.retryAt >= now + 4 * 60 * 60_000);
+  const coolingDown = await loadRedditSources(now + 2 * 60 * 60_000, fetchImpl, redditCredentials, tech!.retryAt);
+  assert.equal(requests, 3);
+  assert.ok(coolingDown.every((result) => !result.ok && result.attempts === 0 && result.retryAt === tech!.retryAt));
+
+  const unconfigured = await loadRedditSources(now, fetchImpl, {});
+  assert.equal(requests, 3);
+  assert.ok(unconfigured.every((result) => !result.ok && /待授权/.test(result.error ?? "")));
 });
 
 test("Slickdeals RSS fixture keeps allowed links and dates", async () => {

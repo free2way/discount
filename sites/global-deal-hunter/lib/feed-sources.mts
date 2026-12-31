@@ -7,7 +7,7 @@ export type FeedSourceDefinition = {
   id: string;
   name: string;
   url: string;
-  format: "linuxdo_markdown" | "feed" | "epic_json" | "v2ex_json" | "telegram_html";
+  format: "linuxdo_markdown" | "feed" | "epic_json" | "v2ex_json" | "telegram_html" | "reddit_json";
   allowedHosts: string[];
   categoryHint?: Deal["category"];
   sourceType?: Deal["source_type"];
@@ -31,6 +31,7 @@ export type FeedSourceResult = {
   error: string | null;
   attempts: number;
   responseMs: number;
+  retryAt?: number;
 };
 
 export type ReviewCandidate = {
@@ -143,8 +144,8 @@ const FIXED_FEED_SOURCE_DEFINITIONS: FeedSourceDefinition[] = [
   {
     id: "reddit_freebies",
     name: "Reddit r/freebies",
-    url: "https://www.reddit.com/r/freebies/.rss",
-    format: "feed",
+    url: "https://oauth.reddit.com/r/freebies/new?limit=25",
+    format: "reddit_json",
     allowedHosts: ["reddit.com", "redd.it"],
     sourceType: "reddit",
     sourceSubreddit: "freebies",
@@ -152,8 +153,8 @@ const FIXED_FEED_SOURCE_DEFINITIONS: FeedSourceDefinition[] = [
   {
     id: "reddit_tech_deals",
     name: "Reddit IT / VPS / Crypto / Hosting",
-    url: "https://www.reddit.com/r/selfhosted+VPS+webhosting+CryptoAirdrops/hot.rss",
-    format: "feed",
+    url: "https://oauth.reddit.com/r/selfhosted+VPS+webhosting+CryptoAirdrops/new?limit=50",
+    format: "reddit_json",
     allowedHosts: ["reddit.com", "redd.it"],
     sourceType: "reddit",
     sourceSubreddit: "selfhosted+VPS+webhosting+CryptoAirdrops",
@@ -485,13 +486,13 @@ class HttpStatusError extends Error {
   }
 }
 
-function retryAfterMs(response: Response): number | null {
+function retryAfterMs(response: Response, now = Date.now()): number | null {
   const value = response.headers.get("retry-after")?.trim();
   if (!value) return null;
   const seconds = Number(value);
-  if (Number.isFinite(seconds)) return Math.min(Math.max(seconds * 1_000, 1_000), 30_000);
+  if (Number.isFinite(seconds)) return Math.max(seconds * 1_000, 1_000);
   const timestamp = Date.parse(value);
-  return Number.isFinite(timestamp) ? Math.min(Math.max(timestamp - Date.now(), 1_000), 30_000) : null;
+  return Number.isFinite(timestamp) ? Math.max(timestamp - now, 1_000) : null;
 }
 
 export async function loadFeedSource(source: FeedSourceDefinition, now: number, fetchImpl: typeof fetch = fetch): Promise<FeedSourceResult> {
@@ -537,7 +538,7 @@ export async function loadFeedSource(source: FeedSourceDefinition, now: number, 
     lastError = (error instanceof Error ? error.message : String(error)).slice(0, 180) || "抓取失败";
     if (attempt < 3) {
       const waitMs = error instanceof HttpStatusError && error.status === 429
-        ? error.retryAfterMs ?? attempt * 12_000
+        ? Math.min(error.retryAfterMs ?? attempt * 12_000, 30_000)
         : attempt * 750;
       await new Promise((resolve) => setTimeout(resolve, waitMs));
     }
@@ -546,18 +547,127 @@ export async function loadFeedSource(source: FeedSourceDefinition, now: number, 
   return { source, ok: false, finalUrl: null, items: [], error: lastError, attempts: 3, responseMs: Date.now() - startedAt };
 }
 
-export async function scanFeedSources(now = Date.now(), fetchImpl: typeof fetch = fetch): Promise<FeedSourceResult[]> {
-  const redditSources = FEED_SOURCE_DEFINITIONS.filter((source) => new URL(source.url).hostname.endsWith("reddit.com"));
-  const otherSources = FEED_SOURCE_DEFINITIONS.filter((source) => !redditSources.includes(source));
-  const collected = new Map<string, FeedSourceResult>();
-  const otherPromise = Promise.all(otherSources.map((source) => loadFeedSource(source, now, fetchImpl)));
-
-  for (const [index, source] of redditSources.entries()) {
-    collected.set(source.id, await loadFeedSource(source, now, fetchImpl));
-    if (index < redditSources.length - 1) await new Promise((resolve) => setTimeout(resolve, 8_000));
+function parseRedditListing(body: string, source: FeedSourceDefinition, now: number): FeedItem[] {
+  const payload = JSON.parse(body) as { kind?: string; data?: { children?: unknown[] } };
+  if (payload?.kind !== "Listing" || !Array.isArray(payload.data?.children)) {
+    throw new Error("Reddit 响应缺少帖子列表");
   }
-  for (const result of await otherPromise) collected.set(result.source.id, result);
-  return FEED_SOURCE_DEFINITIONS.map((source) => collected.get(source.id)!).filter(Boolean);
+  const subreddits = source.sourceSubreddit?.toLowerCase().split("+") ?? [];
+  const posts = new Map<string, FeedItem>();
+  for (const child of payload.data.children) {
+    const post = child as { kind?: string; data?: Record<string, unknown> } | null;
+    const data = post?.data;
+    if (post?.kind !== "t3" || !data || data.over_18 === true || data.removed_by_category || data.selftext === "[deleted]" || data.selftext === "[removed]") continue;
+    const permalink = typeof data.permalink === "string" ? data.permalink : "";
+    const subreddit = /^\/r\/([\w]+)\/comments\/[a-z0-9]+(?:\/[^/?#\\]+)?\/?$/i.exec(permalink)?.[1];
+    if (!subreddit || !subreddits.includes(subreddit.toLowerCase())) continue;
+    const publishedAt = typeof data.created_utc === "number" ? data.created_utc * 1_000 : Number.NaN;
+    const title = typeof data.title === "string" ? cleanText(data.title, 300) : "";
+    const url = onAllowedHost(`https://www.reddit.com${permalink}`, source);
+    if (!title || !url || !Number.isFinite(publishedAt) || publishedAt < MIN_PUBLISH_TIME || publishedAt > now) continue;
+    posts.set(url, { url, title, summary: "", publishedAt, expiresAt: null });
+  }
+  return [...posts.values()];
+}
+
+function redditRetryAt(response: Response, now: number): number | undefined {
+  const resetHeader = response.headers.get("x-ratelimit-reset");
+  const resetSeconds = resetHeader === null ? Number.NaN : Number(resetHeader);
+  const resetMs = Number.isFinite(resetSeconds) && resetSeconds >= 0 ? (resetSeconds + 1) * 1_000 : 0;
+  if (response.status === 429) {
+    const retryMs = Math.max(retryAfterMs(response, now) ?? 0, resetMs);
+    return now + (retryMs || 15 * 60_000);
+  }
+  const remaining = response.headers.get("x-ratelimit-remaining");
+  if (remaining !== null && Number(remaining) === 0) return now + (resetMs || 60_000);
+  return undefined;
+}
+
+export async function loadRedditSources(
+  now: number,
+  fetchImpl: typeof fetch,
+  credentials: { clientId?: string; clientSecret?: string; username?: string },
+  previousRetryAt = 0,
+): Promise<FeedSourceResult[]> {
+  const startedAt = Date.now();
+  const currentTime = () => now + (Date.now() - startedAt);
+  const sources = FEED_SOURCE_DEFINITIONS.filter((source) => source.format === "reddit_json");
+  const failure = (source: FeedSourceDefinition, error: string, attempts = 0, responseMs = 0, retryAt?: number): FeedSourceResult =>
+    ({ source, ok: false, finalUrl: null, items: [], error, attempts, responseMs, retryAt });
+  const failureForBoth = (error: string, retryAt?: number) => sources.map((source) => failure(source, error, 0, 0, retryAt));
+  const cooldown = (retryAt: number) => `Reddit 限流，等待至 ${new Date(retryAt).toISOString()}`;
+  const clientId = credentials.clientId?.trim();
+  const clientSecret = credentials.clientSecret?.trim();
+  const username = credentials.username?.trim();
+  if (!clientId || !clientSecret || !username || !/^[\w-]+$/.test(username)) {
+    return failureForBoth("待授权：需配置获准的 Reddit Data API OAuth 凭据");
+  }
+  if (previousRetryAt > now) return failureForBoth(cooldown(previousRetryAt), previousRetryAt);
+
+  const userAgent = `node:com.github.free2way.discount:1.0 (by /u/${username})`;
+  let token: string;
+  try {
+    const response = await fetchImpl("https://www.reddit.com/api/v1/access_token", {
+      method: "POST",
+      headers: {
+        "user-agent": userAgent,
+        authorization: `Basic ${Buffer.from(`${clientId}:${clientSecret}`).toString("base64")}`,
+      },
+      body: new URLSearchParams({ grant_type: "client_credentials" }),
+      redirect: "error",
+      signal: AbortSignal.timeout(25_000),
+    });
+    if (!response.ok) return failureForBoth(`Reddit OAuth HTTP ${response.status}`, redditRetryAt(response, currentTime()));
+    const payload = JSON.parse(await readLimitedResponse(response)) as { access_token?: unknown };
+    if (typeof payload?.access_token !== "string" || !payload.access_token) {
+      return failureForBoth("Reddit OAuth 未返回访问令牌；请检查授权和凭据");
+    }
+    token = payload.access_token;
+  } catch {
+    return failureForBoth("Reddit OAuth 请求或响应异常");
+  }
+
+  const results: FeedSourceResult[] = [];
+  let retryAt: number | undefined;
+  for (const source of sources) {
+    if (retryAt !== undefined) {
+      results.push(failure(source, cooldown(retryAt), 0, 0, retryAt));
+      continue;
+    }
+    const requestStartedAt = Date.now();
+    try {
+      const response = await fetchImpl(source.url, {
+        headers: { accept: "application/json", "user-agent": userAgent, authorization: `Bearer ${token}` },
+        redirect: "error",
+        signal: AbortSignal.timeout(25_000),
+      });
+      retryAt = redditRetryAt(response, currentTime());
+      if (!response.ok) {
+        results.push(failure(source, `Reddit Data API HTTP ${response.status}`, 1, Date.now() - requestStartedAt, retryAt));
+        continue;
+      }
+      const items = parseRedditListing(await readLimitedResponse(response), source, now);
+      results.push({ source, ok: true, finalUrl: source.url, items, error: null, attempts: 1, responseMs: Date.now() - requestStartedAt, retryAt });
+    } catch (error) {
+      const message = error instanceof SyntaxError ? "Reddit Data API 响应不是 JSON" : "Reddit Data API 请求或列表响应异常";
+      results.push(failure(source, message, 1, Date.now() - requestStartedAt, retryAt));
+    }
+  }
+  return results;
+}
+
+export async function scanFeedSources(now = Date.now(), fetchImpl: typeof fetch = fetch, redditRetryAt = 0): Promise<FeedSourceResult[]> {
+  const otherSources = FEED_SOURCE_DEFINITIONS.filter((source) => source.format !== "reddit_json");
+  const [otherResults, redditResults] = await Promise.all([
+    Promise.all(otherSources.map((source) => loadFeedSource(source, now, fetchImpl))),
+    loadRedditSources(now, fetchImpl, {
+      clientId: process.env.REDDIT_CLIENT_ID,
+      clientSecret: process.env.REDDIT_CLIENT_SECRET,
+      username: process.env.REDDIT_USERNAME,
+    }, redditRetryAt),
+  ]);
+  const collected = new Map([...otherResults, ...redditResults].map((result) => [result.source.id, result]));
+  return FEED_SOURCE_DEFINITIONS.flatMap((source) => collected.get(source.id) ?? []);
 }
 
 function stableId(value: string): number {
@@ -618,7 +728,7 @@ export function feedResultsToDeals(
           value_score: official ? 78 : category === "ai" || category === "cloud" ? 52 : 42,
           requirements: official ? "在 Epic Games 账户所在地区可领取；以商店页显示为准。" : "需打开原文确认活动、资格、地区与有效期。",
           regions: official ? "Epic 支持地区" : "来源未注明",
-          hidden_conditions: official ? "仅收录当前促销窗口内折扣价为 0 的项目；地区库存可能不同。" : "RSS/Atom/社区标题只代表发现线索，不证明免费、折扣或仍然有效。",
+          hidden_conditions: official ? "仅收录当前促销窗口内折扣价为 0 的项目；地区库存可能不同。" : "来源标题只代表发现线索，需核实价格、折扣及有效期。",
           starts_at: item.publishedAt == null ? null : new Date(item.publishedAt).toISOString(),
           ends_at: item.expiresAt == null ? null : new Date(item.expiresAt).toISOString(),
           steps: official ? "打开 Epic 官方商品页，登录后核对价格为 0，再完成领取。" : "打开原始来源；回溯品牌或项目官方页面；核对条件后再参与。",

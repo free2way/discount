@@ -22,6 +22,7 @@ type FeedSnapshot = {
     response_ms: number;
     consecutive_failures: number;
     last_success_at: string | null;
+    retry_at?: number;
     error: string | null;
   }[];
   deals: Deal[];
@@ -58,13 +59,16 @@ async function readPreviousReview(): Promise<ReviewSnapshot | null> {
 const previous = await readPrevious();
 const previousReview = await readPreviousReview();
 const scannedAt = new Date().toISOString();
-const results = await scanFeedSources(Date.parse(scannedAt));
+const redditRetryAt = Math.max(0, ...(previous?.source_results ?? [])
+  .filter((source) => source.source_id.startsWith("reddit_"))
+  .map((source) => source.retry_at ?? 0));
+const results = await scanFeedSources(Date.parse(scannedAt), fetch, redditRetryAt);
 const firstSeen = new Map((previous?.deals ?? []).map((deal) => [canonicalKey(deal.official_url, deal.name), deal.first_seen_at]));
 const freshDeals = feedResultsToDeals(results, scannedAt, firstSeen);
 const failedNames = new Set(results.filter((result) => !result.ok).map((result) => result.source.name));
 const cutoff = Date.parse(scannedAt) - 7 * 24 * 60 * 60 * 1000;
 const carriedDeals = (previous?.deals ?? []).filter((deal) => {
-  if (!failedNames.has(deal.source_name)) return false;
+  if (deal.source_type === "reddit" || !failedNames.has(deal.source_name)) return false;
   const expires = deal.ends_at ? Date.parse(deal.ends_at) : Number.POSITIVE_INFINITY;
   const published = deal.starts_at ? Date.parse(deal.starts_at) : Date.parse(deal.first_seen_at);
   return expires > Date.parse(scannedAt) && published >= cutoff;
@@ -96,6 +100,7 @@ const snapshot: FeedSnapshot = {
     response_ms: result.responseMs,
     consecutive_failures: result.ok ? 0 : (previousHealth.get(result.source.id)?.consecutive_failures ?? 0) + 1,
     last_success_at: result.ok ? scannedAt : previousHealth.get(result.source.id)?.last_success_at ?? null,
+    retry_at: result.retryAt,
     error: result.error,
   })),
   deals,
@@ -114,6 +119,7 @@ for (const candidate of feedResultsToReviewCandidates(results, Date.parse(scanne
 }
 const failedSourceIds = new Set(results.filter((result) => !result.ok).map((result) => result.source.id));
 for (const candidate of previousReview?.candidates ?? []) {
+  if (candidate.source_id.startsWith("reddit_")) continue;
   if (failedSourceIds.has(candidate.source_id) && !publishedUrls.has(dealUrlKey(candidate.source_url)) && !candidateMap.has(candidate.key)) {
     candidateMap.set(candidate.key, candidate);
   }

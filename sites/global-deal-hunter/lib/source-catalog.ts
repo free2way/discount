@@ -7,7 +7,7 @@ export type SourceCatalogEntry = {
   group: SourceGroup;
   format: string;
   trust: "官方" | "社区" | "聚合";
-  credential: "无需密钥" | "Jina 密钥" | "登录态连接器";
+  credential: "无需密钥" | "Jina 密钥" | "登录态连接器" | "Reddit OAuth";
   homepage: string;
   description: string;
   categories: string[];
@@ -171,20 +171,20 @@ export const SOURCE_CATALOG: SourceCatalogEntry[] = [
     id: "reddit_freebies",
     name: "Reddit r/freebies",
     group: "social",
-    format: "RSS",
+    format: "官方 Data API",
     trust: "社区",
-    credential: "无需密钥",
+    credential: "Reddit OAuth",
     homepage: "https://www.reddit.com/r/freebies/",
-    description: "全球免费资源线索；串行限速并在 429 后退避重试。",
+    description: "通过获准的 Reddit OAuth 读取最新免费资源线索；按 Reddit 的限流窗口暂停请求。",
     categories: ["免费资源", "全球优惠"],
   },
   {
     id: "reddit_tech_deals",
     name: "Reddit IT / VPS / Crypto / Hosting",
     group: "social",
-    format: "RSS",
+    format: "官方 Data API",
     trust: "社区",
-    credential: "无需密钥",
+    credential: "Reddit OAuth",
     homepage: "https://www.reddit.com/r/selfhosted+VPS+webhosting+CryptoAirdrops/",
     description: "合并 IT、VPS、主机与 Crypto 社区线索，统一限速并按子版块分类。",
     categories: ["VPS", "主机", "Crypto"],

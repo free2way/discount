@@ -15,8 +15,8 @@
 - V2EX：推广区固定使用复数 `promotions.xml` 并删除链接中的 `#reply0`；免费赠送节点使用公开 JSON API `node_name=free`。
 - Epic：只收录当前处于 `start <= now < end` 促销窗口、折扣价为 0 且折扣百分比为 0 或 100 的项目。
 - DeepFlood、NodeLoc、NodeSeek、小众软件、果核剥壳、异次元软件世界：解析 RSS/Atom，只保留来源允许域名内、最近 7 天的条目；异次元允许跟随重定向。
-- Slickdeals Frontpage、Reddit r/freebies、Product Hunt：作为英文优惠发现源，统一携带明确 `User-Agent`，只保留各自允许域名内的 RSS/Atom 条目；频控或失败时保留上次仍有效的数据。
-- Reddit IT/VPS/Crypto/Hosting：使用 `selfhosted+VPS+webhosting+CryptoAirdrops` 聚合 RSS，和 r/freebies 串行抓取，源间至少间隔 8 秒；HTTP 429 按响应头或退避策略重试。
+- Slickdeals Frontpage、Product Hunt：只保留各自允许域名内的 RSS/Atom 条目；失败时保留上次仍有效的数据。
+- Reddit r/freebies 和 Reddit IT/VPS/Crypto/Hosting：旧 RSS 已停用。已取得 Reddit 对本项目的外部 API 授权时，在 GitHub Actions Secrets 中配置 `REDDIT_CLIENT_ID`、`REDDIT_CLIENT_SECRET`，在 Variables 中配置应用登记的 `REDDIT_USERNAME`。扫描共享一次应用 OAuth 授权，串行读取 `/new` 列表，按 `Retry-After` 和限流窗口延后请求。两源只保留原帖链接、标题和时间，失败时不沿用旧 Reddit 快照条目。没有授权时，来源标记为待授权，跳过网络请求。Reddit 已停止接受新的公共 Data API 访问申请，具体迁移与支持路径见 [Reddit 官方公告](https://www.reddit.com/r/redditdev/comments/1xulk8k/data_api_migration_reminder_register_your_apps/)。
 - Telegram：只解析 `t.me/s/<channel>` 公开预览页，不使用用户账号、Cookie 或私聊内容；当前固定监控 `freegamesnews` 与 `zaihuapd`。
 - 小红书：仅当配置 `XHS_RSS_URL` 私有登录态桥接器时启用；桥接器只允许输出 `xiaohongshu.com` / `xhslink.com` 公开笔记链接。未配置时不计入来源数、不标记失败。
 - 除 Epic 外，上述订阅源都是发现线索，默认 `pending`；必须回溯官方活动页后才能升级为 `verified`。
@@ -25,6 +25,8 @@
 ## 每次扫描
 
 自动化采用三层触发：偶数小时 `:17` 主扫描、偶数小时 `:47` 补偿扫描、奇数小时 `:43` 漏跑巡检（GitHub cron 使用 UTC，与北京时间小时奇偶一致）。触发后先检查快照新鲜度；距离上次扫描不足 105 分钟时跳过重复抓取，达到 105 分钟才执行扫描。超过 180 分钟会创建带 `scan-watchdog` 标签的 GitHub Issue，补偿扫描成功后自动关闭，失败则保留告警。
+
+定时任务在开始执行时检出最新 `main`，手动任务使用触发时的提交。部分来源持续失败时，快照仍可发布，`source-health` Issue 只在故障来源集合变化时更新；所有来源成功后自动关闭。全源失败或校验、提交等关键步骤失败仍会使 GitHub Actions 报错。
 
 Vercel 使用 ISR，每 10 分钟从 `SNAPSHOT_SOURCE_URL`（默认 GitHub Raw 主分支快照）重新验证数据；远端不可达或格式异常时回退到构建时打包快照。Sites 版本继续优先合并更新时间更新的 D1 数据。
 
