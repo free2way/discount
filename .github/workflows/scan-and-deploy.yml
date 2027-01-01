@@ -78,7 +78,6 @@ jobs:
         if: steps.freshness.outputs.should_scan == 'true'
         working-directory: sites/global-deal-hunter
         env:
-          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
           XHS_RSS_URL: ${{ secrets.XHS_RSS_URL }}
           MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
         run: npm run scan:feeds

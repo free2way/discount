@@ -10,7 +10,8 @@ test("source center documents every active scanner source", () => {
 });
 
 test("source names and legacy aliases resolve to stable ids", () => {
-  assert.equal(sourceIdForName("LINUX DO 福利羊毛"), "linuxdo");
+  assert.equal(sourceIdForName("LINUX DO 福利羊毛"), "linuxdo_telegram");
+  assert.equal(sourceIdForName("LINUX DO 资源荟萃"), "linuxdo_telegram");
   assert.equal(sourceIdForName("NodeSeek"), "nodeseek");
   assert.equal(sourceIdForName("unknown"), null);
 });

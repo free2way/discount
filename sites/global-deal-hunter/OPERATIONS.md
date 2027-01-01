@@ -11,7 +11,7 @@
 
 ## 固定订阅源
 
-- LINUX DO 福利羊毛与资源荟萃：分别监控分类 36 与 14，固定走 Jina Markdown 地址，解析主题标题、`linux.do/t/topic/<id>` 链接和 RFC822 日期；不得改成绕过站点挑战的直连抓取。若 Jina 返回 401，需在运行环境配置 `JINA_API_KEY`，不得把密钥写入仓库。
+- LINUX DO：通过 [官方 Telegram](https://t.me/s/linux_do_channel) 的公开预览采集新帖通知，替代原先的「福利羊毛」和「资源荟萃」Jina 采集。保留标题、原帖链接和通知时间，按主题去重。为覆盖两小时扫描间隔，向前读取到 150 分钟前或最多 8 页。频道覆盖其实际推送的公开新帖。
 - V2EX：推广区固定使用复数 `promotions.xml` 并删除链接中的 `#reply0`；免费赠送节点使用公开 JSON API `node_name=free`。
 - Epic：只收录当前处于 `start <= now < end` 促销窗口、折扣价为 0 且折扣百分比为 0 或 100 的项目。
 - DeepFlood、NodeLoc、NodeSeek、小众软件、果核剥壳、异次元软件世界：解析 RSS/Atom，只保留来源允许域名内、最近 7 天的条目；异次元允许跟随重定向。

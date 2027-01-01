@@ -8,7 +8,7 @@ export type FeedSourceDefinition = {
   id: string;
   name: string;
   url: string;
-  format: "linuxdo_markdown" | "feed" | "epic_json" | "v2ex_json" | "telegram_html" | "reddit_monid";
+  format: "linuxdo_telegram" | "feed" | "epic_json" | "v2ex_json" | "telegram_html" | "reddit_monid";
   allowedHosts: string[];
   categoryHint?: Deal["category"];
   sourceType?: Deal["source_type"];
@@ -57,18 +57,13 @@ export type ReviewCandidate = {
 // scanner into an arbitrary network fetcher.
 const FIXED_FEED_SOURCE_DEFINITIONS: FeedSourceDefinition[] = [
   {
-    id: "linuxdo",
-    name: "LINUX DO 福利羊毛",
-    url: "https://r.jina.ai/https://linux.do/c/welfare/36.rss",
-    format: "linuxdo_markdown",
+    id: "linuxdo_telegram",
+    name: "LINUX DO 官方 Telegram",
+    url: "https://t.me/s/linux_do_channel",
+    format: "linuxdo_telegram",
     allowedHosts: ["linux.do"],
-  },
-  {
-    id: "linuxdo_resource",
-    name: "LINUX DO 资源荟萃",
-    url: "https://r.jina.ai/https://linux.do/c/resource/14.rss",
-    format: "linuxdo_markdown",
-    allowedHosts: ["linux.do"],
+    sourceType: "community",
+    sourceAccount: "linux_do_channel",
   },
   {
     id: "v2ex",
@@ -221,7 +216,6 @@ const xmlParser = new XMLParser({
   processEntities: false,
 });
 
-const RFC822_DATE = /\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun), \d{2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4} \d{2}:\d{2}:\d{2} [+-]\d{4}\b/;
 const SEVEN_DAYS_MS = 7 * 24 * 60 * 60 * 1000;
 const MAX_RESPONSE_CHARS = 1_500_000;
 const MAX_FEED_ITEMS = 2_000;
@@ -309,23 +303,6 @@ function onAllowedHost(rawUrl: string, source: FeedSourceDefinition): string | n
   }
 }
 
-export function parseLinuxDoMarkdown(markdown: string): FeedItem[] {
-  if (!markdown.includes("linux.do/t/topic/")) throw new Error("返回内容不是 LINUX DO 福利列表，可能被阻断");
-  const items: FeedItem[] = [];
-  for (const chunk of markdown.split(/^### \[/m).slice(1)) {
-    const titleEnd = chunk.indexOf("](");
-    if (titleEnd < 0) continue;
-    const title = cleanText(chunk.slice(0, titleEnd), 300);
-    const urlMatch = /^\]\((https?:\/\/linux\.do\/t\/topic\/\d+)\)/.exec(chunk.slice(titleEnd));
-    const dateMatch = RFC822_DATE.exec(chunk);
-    const publishedAt = dateMatch ? Date.parse(dateMatch[0]) : Number.NaN;
-    if (!title || !urlMatch || !Number.isFinite(publishedAt)) continue;
-    items.push({ url: urlMatch[1], title, summary: "", publishedAt, expiresAt: null });
-  }
-  if (!items.length) throw new Error("未能从 LINUX DO Markdown 解析出条目");
-  return items;
-}
-
 type V2exTopic = {
   id?: number;
   title?: string;
@@ -354,26 +331,63 @@ export function parseV2exTopics(payload: unknown, now: number): FeedItem[] {
   });
 }
 
-export function parseTelegramPreview(html: string, account: string): FeedItem[] {
-  if (!html.includes("tgme_widget_message_wrap")) throw new Error("Telegram 公开页没有可解析消息");
-  const items: FeedItem[] = [];
+function telegramMessages(html: string, account: string) {
+  const messages: { id: number; text: string; publishedAt: number | null }[] = [];
   for (const block of html.split('class="tgme_widget_message_wrap').slice(1)) {
     const idMatch = /data-post="([^"/]+)\/(\d+)"/.exec(block);
     const textMatch = /<div class="tgme_widget_message_text[^"]*"[^>]*>([\s\S]*?)<\/div>/.exec(block);
     const timeMatch = /<time[^>]*datetime="([^"]+)"/.exec(block);
-    if (!idMatch?.[2] || !textMatch?.[1]) continue;
-    const content = cleanText(textMatch[1].replace(/<br\s*\/?>/gi, " "), 600);
+    if (!idMatch || idMatch[1].toLowerCase() !== account.toLowerCase()) continue;
+    const id = Number(idMatch[2]);
+    if (!Number.isSafeInteger(id) || id < 1) continue;
+    messages.push({ id, text: textMatch?.[1] ?? "", publishedAt: timeMatch ? safeTime(timeMatch[1]) : null });
+  }
+  if (!messages.length) throw new Error("Telegram 公开页没有可解析的频道消息");
+  return messages;
+}
+
+export function parseTelegramPreview(html: string, account: string): FeedItem[] {
+  const items: FeedItem[] = [];
+  for (const { id, text, publishedAt } of telegramMessages(html, account)) {
+    const content = cleanText(text.replace(/<br\s*\/?>/gi, " "), 600);
     if (!content) continue;
     items.push({
-      url: `https://t.me/${account}/${idMatch[2]}`,
+      url: `https://t.me/${account}/${id}`,
       title: content.slice(0, 180),
       summary: content.slice(0, 320),
-      publishedAt: timeMatch?.[1] ? safeTime(timeMatch[1]) : null,
+      publishedAt,
       expiresAt: null,
     });
   }
   if (!items.length) throw new Error("Telegram 公开页消息结构已变化或频道不可用");
   return items.slice(-30);
+}
+
+async function loadLinuxDoTelegramPageSet(firstPage: string, source: FeedSourceDefinition, now: number, fetchPage: (url: string) => Promise<string>) {
+  const cutoff = now - 150 * 60_000;
+  const topics = new Map<string, FeedItem>();
+  let html = firstPage;
+  let previousCursor = Number.POSITIVE_INFINITY;
+  for (let page = 0; page < 8; page += 1) {
+    const messages = telegramMessages(html, source.sourceAccount ?? "");
+    const cursor = Math.min(...messages.map(({ id }) => id));
+    if (cursor >= previousCursor) break;
+    for (const { text, publishedAt } of messages) {
+      if (publishedAt === null || publishedAt > now) continue;
+      const notification = /<a\b[^>]*\bhref="https:\/\/linux\.do\/t\/(?:[^"/?#]+\/)?(\d+)(?:\/1)?(?:\?[^"#]*)?"[^>]*>([\s\S]*?)<\/a>\s*中发帖/i.exec(text.split(/<br\s*\/?>/i, 1)[0]);
+      if (!notification) continue;
+      const url = `https://linux.do/t/topic/${notification[1]}`;
+      const title = cleanText(notification[2], 300);
+      if (title && !topics.has(url)) topics.set(url, { url, title, summary: "", publishedAt, expiresAt: null });
+    }
+    if (messages.some(({ publishedAt }) => publishedAt !== null && publishedAt <= cutoff) || page === 7) break;
+    previousCursor = cursor;
+    const older = new URL(source.url);
+    older.searchParams.set("before", String(cursor));
+    html = await fetchPage(older.toString());
+  }
+  if (!topics.size) throw new Error("LINUX DO 官方 Telegram 未返回可验证的原帖链接");
+  return [...topics.values()];
 }
 
 export function parseSyndicationFeed(xml: string, now: number): FeedItem[] {
@@ -505,15 +519,17 @@ export async function loadFeedSource(source: FeedSourceDefinition, now: number, 
       accept: "application/rss+xml, application/atom+xml, application/xml, application/json, text/markdown, text/plain, */*",
       "user-agent": "Mozilla/5.0 (compatible; GlobalDealHunter/1.0; +https://github.com/free2way/discount)",
     };
-    if (new URL(source.url).hostname === "r.jina.ai" && process.env.JINA_API_KEY?.trim()) {
-      headers.authorization = `Bearer ${process.env.JINA_API_KEY.trim()}`;
-    }
     const response = await fetchImpl(source.url, { headers, redirect: "follow", signal: AbortSignal.timeout(25_000) });
     if (!response.ok) throw new HttpStatusError(response.status, retryAfterMs(response));
     const body = await readLimitedResponse(response);
     let parsed: FeedItem[];
-    if (source.format === "linuxdo_markdown") parsed = parseLinuxDoMarkdown(body);
-    else if (source.format === "epic_json") {
+    if (source.format === "linuxdo_telegram") {
+      parsed = await loadLinuxDoTelegramPageSet(body, source, now, async (url) => {
+        const page = await fetchImpl(url, { headers, redirect: "error", signal: AbortSignal.timeout(15_000) });
+        if (!page.ok) throw new HttpStatusError(page.status, retryAfterMs(page));
+        return readLimitedResponse(page);
+      });
+    } else if (source.format === "epic_json") {
       try {
         parsed = parseEpicFreePromotions(JSON.parse(body), now);
       } catch (error) {
@@ -723,7 +739,7 @@ export function feedResultsToDeals(
           id: stableId(item.url),
           name: item.title,
           category,
-          summary: item.summary || `${result.source.name} 返回的公开线索；原始订阅未提供摘要。`,
+          summary: item.summary || `${result.source.name} 返回的公开线索，详情请查看原帖。`,
           value_amount: official ? 0 : null,
           value_currency: official ? "USD" : null,
           value_label: official ? "当前免费（0元）" : "待核实线索",

@@ -7,7 +7,7 @@ export type SourceCatalogEntry = {
   group: SourceGroup;
   format: string;
   trust: "官方" | "社区" | "聚合";
-  credential: "无需密钥" | "Jina 密钥" | "登录态连接器" | "Monid 密钥";
+  credential: "无需密钥" | "登录态连接器" | "Monid 密钥";
   homepage: string;
   description: string;
   categories: string[];
@@ -24,26 +24,16 @@ export const SOURCE_GROUP_LABELS: Record<SourceGroup, string> = {
 
 export const SOURCE_CATALOG: SourceCatalogEntry[] = [
   {
-    id: "linuxdo",
-    name: "LINUX DO 福利羊毛",
+    id: "linuxdo_telegram",
+    name: "LINUX DO 官方 Telegram",
+    aliases: ["LINUX DO 福利羊毛", "LINUX DO 资源荟萃"],
     group: "community",
-    format: "Jina Markdown",
+    format: "公开预览页",
     trust: "社区",
-    credential: "Jina 密钥",
-    homepage: "https://linux.do/c/welfare/36",
-    description: "福利羊毛分区；解析主题标题、原始链接和发布时间。",
-    categories: ["AI", "云服务", "软件"],
-  },
-  {
-    id: "linuxdo_resource",
-    name: "LINUX DO 资源荟萃",
-    group: "community",
-    format: "Jina Markdown",
-    trust: "社区",
-    credential: "Jina 密钥",
-    homepage: "https://linux.do/c/resource/14",
-    description: "资源荟萃分区；补充开发者资源、教程和免费工具线索。",
-    categories: ["开发者", "AI", "软件"],
+    credential: "无需密钥",
+    homepage: "https://t.me/s/linux_do_channel",
+    description: "采集官方频道的公开新帖通知，按论坛主题链接去重。频道混合多个版块，覆盖范围以频道实际推送为准。",
+    categories: ["福利", "开发者", "AI", "软件"],
   },
   {
     id: "v2ex",

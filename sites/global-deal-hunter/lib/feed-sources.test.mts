@@ -1,13 +1,32 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { FEED_SOURCE_DEFINITIONS, canonicalFeedUrl, feedResultsToDeals, feedResultsToReviewCandidates, loadFeedSource, loadRedditSources, parseEpicFreePromotions, parseLinuxDoMarkdown, parseSyndicationFeed, parseTelegramPreview, parseV2exTopics } from "./feed-sources.mts";
+import { FEED_SOURCE_DEFINITIONS, canonicalFeedUrl, feedResultsToDeals, feedResultsToReviewCandidates, loadFeedSource, loadRedditSources, parseEpicFreePromotions, parseSyndicationFeed, parseTelegramPreview, parseV2exTopics } from "./feed-sources.mts";
 
-test("LINUX DO Markdown parses title, topic link, and RFC822 date", () => {
-  const input = "### [免费工具](https://linux.do/t/topic/12345)\n\nhttps://linux.do/t/topic/12345\n\nMon, 09 Nov 2026 06:00:00 +0000";
-  const [item] = parseLinuxDoMarkdown(input);
-  assert.equal(item?.title, "免费工具");
-  assert.equal(item?.url, "https://linux.do/t/topic/12345");
-  assert.equal(item?.publishedAt, Date.parse("Mon, 09 Nov 2026 06:00:00 +0000"));
+test("LINUX DO Telegram collects original topic links across pages and ignores reply and body links", async () => {
+  const source = FEED_SOURCE_DEFINITIONS.find((item) => item.id === "linuxdo_telegram")!;
+  const now = Date.parse("2027-01-01T10:00:00Z");
+  const message = (id: number, href: string, title: string, time: string, body = "") =>
+    `<div class="tgme_widget_message_wrap"><div data-post="linux_do_channel/${id}"><div class="tgme_widget_message_text js-message_text"><a href="https://t.me/account">author</a> 在 <a href="${href}">${title}</a> 中发帖<br/><br/><pre>${body}</pre></div><time datetime="2027-01-01T${time}:00+00:00"></time></div></div>`;
+  const pages = [
+    message(42, "https://linux.do/t/topic/12345/1", "限时免费 &amp; 新人福利", "09:44", '<a href="https://linux.do/t/topic/999">Unrelated</a>') +
+      message(43, "https://linux.do/t/topic/12347/2", "Reply", "09:45"),
+    message(40, "https://linux.do/t/another-title/12346/1", "免费工具", "07:15") +
+      message(41, "https://linux.do/t/topic/12345", "Duplicate announcement", "08:00"),
+  ];
+  const requests: string[] = [];
+  const fetchImpl: typeof fetch = async (input) => {
+    requests.push(String(input));
+    return new Response(pages[requests.length - 1]);
+  };
+  const result = await loadFeedSource(source, now, fetchImpl);
+  assert.deepEqual(requests, [source.url, `${source.url}?before=42`]);
+  assert.equal(result.ok, true);
+  assert.deepEqual(result.items.map(({ url, title, summary }) => [url, title, summary]), [
+    ["https://linux.do/t/topic/12345", "限时免费 & 新人福利", ""],
+    ["https://linux.do/t/topic/12346", "免费工具", ""],
+  ]);
+  assert.equal(result.items[0]?.publishedAt, Date.parse("2027-01-01T09:44:00Z"));
+  assert.equal(feedResultsToDeals([result], new Date(now).toISOString())[0]?.verification_status, "pending");
 });
 
 test("V2EX Atom parses entries and canonical URL removes reply hash", () => {
@@ -179,8 +198,7 @@ test("Slickdeals RSS fixture keeps allowed links and dates", async () => {
 test("new community source registry includes requested public sources", () => {
   const ids = new Set(FEED_SOURCE_DEFINITIONS.map((source) => source.id));
   for (const id of [
-    "linuxdo",
-    "linuxdo_resource",
+    "linuxdo_telegram",
     "deepflood",
     "nodeloc",
     "nodeseek",
