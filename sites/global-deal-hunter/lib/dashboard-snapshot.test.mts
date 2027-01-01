@@ -81,8 +81,26 @@ test("remote loader falls back to the bundled snapshot on HTTP errors", async ()
 
 test("remote loader builds a live snapshot when fetch succeeds", async () => {
   const fallback = buildFromSnapshot(snapshot());
-  const live = snapshot({ generated_at: scanTimeAfterManual(2) });
-  const fetchImpl = async () => Response.json(live);
-  const result = await loadRemoteDashboard({ fallback, fetchImpl: fetchImpl as typeof fetch });
+  const live = snapshot({
+    generated_at: scanTimeAfterManual(2),
+    source_results: [{ source_id: "linuxdo_telegram", source_name: "LINUX DO 官方 Telegram", ok: true, count: 100 }],
+  });
+  const fetchImpl: typeof fetch = async (_url, options) => {
+    assert.equal(options?.cache, "no-store");
+    assert.equal(new Headers(options.headers).get("cache-control"), "no-cache");
+    return Response.json(live);
+  };
+  const result = await loadRemoteDashboard({ fallback, fetchImpl });
   assert.equal(result.latestScan.finished_at, live.generated_at);
+  assert.equal(result.sourceHealth[0]?.count, 100);
+});
+
+test("remote loader keeps the newer bundled snapshot when the remote returns older data", async () => {
+  const fallback = buildFromSnapshot(snapshot({
+    generated_at: scanTimeAfterManual(2),
+    source_results: [{ source_id: "linuxdo_telegram", source_name: "LINUX DO 官方 Telegram", ok: true, count: 100 }],
+  }));
+  const result = await loadRemoteDashboard({ fallback, fetchImpl: async () => Response.json(snapshot()) });
+  assert.equal(result, fallback);
+  assert.equal(result.sourceHealth[0]?.count, 100);
 });

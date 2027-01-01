@@ -10,7 +10,7 @@ GitHub Actions 运行 `npm run scan:feeds` 刷新 16 个固定来源并原子更
 
 看板内置“数据源中心”，可查看来源健康度、响应耗时、重试与密钥边界，并在本设备设置重点或隐藏来源。产品能力对照与后续路线见 [`docs/FREEBIE-RADAR-COMPARISON.md`](docs/FREEBIE-RADAR-COMPARISON.md)。
 
-Vercel 页面每 10 分钟从 GitHub Raw 重新验证最新快照，拉取失败时自动使用构建内快照，不会白屏。可通过 `SNAPSHOT_SOURCE_URL` 覆盖默认公开仓库地址。
+Vercel 首页按请求读取 GitHub 最新扫描快照。远端数据较旧、不可达或格式异常时使用构建内快照。打开的页面每两分钟检查新数据，回到已离开的标签页时也会检查。可通过 `SNAPSHOT_SOURCE_URL` 覆盖默认公开仓库地址。
 
 `.github/workflows/scan-and-deploy.yml` 每两小时更新公开快照、候选审核队列与连续失败计数。来源连续失败三次会创建或更新带 `source-health` 标签的 GitHub Issue。快照提交到 `main` 后，由仓库现有的 Vercel Git 集成自动部署。
 
